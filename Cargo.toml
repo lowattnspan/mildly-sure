@@ -1,0 +1,29 @@
+[package]
+name = "anyjev-rs"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Typed yes/no, choice and score decisions with real probabilities from any local LLM server. A Rust port of AnyJev's training-free readout (Nokia Applied Research). Not affiliated with TypeSafe AI or Nokia."
+repository = "https://github.com/lowattnspan/anyjev-rs"
+readme = "README.md"
+keywords = ["llm", "calibration", "decision", "llama-cpp", "jev"]
+categories = ["science", "command-line-utilities"]
+publish = false
+
+[lib]
+name = "anyjev"
+path = "src/lib.rs"
+
+[[bin]]
+name = "anyjev"
+path = "src/bin/anyjev.rs"
+
+[dependencies]
+anyhow = "1"
+serde_json = "1"
+ureq = { version = "2", features = ["json"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

@@ -1,0 +1,11 @@
+anyjev-rs
+Copyright 2026 Carl Kho (lowattnspan)
+
+This product is a Rust port of the training-free readout of AnyJev
+(https://github.com/nokia-applied-research/AnyJev), Copyright its authors at Nokia Applied Research,
+licensed under the Apache License, Version 2.0. The prompt text in src/readout.rs, the permutation
+marginalization and prior correction in src/calibrate.rs and src/decider.rs, and the test cases in
+src/calibrate.rs follow AnyJev's anyjev/readout.py, anyjev/calibrate/, anyjev/decider.py and
+tests/test_calibrate.py (commit 35311c5, 2026-10-21). The code is a new implementation in Rust.
+
+AnyJev is not affiliated with TypeSafe AI, and neither is this port. "Jev" is TypeSafe AI's model.

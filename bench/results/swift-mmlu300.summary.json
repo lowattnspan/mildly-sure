@@ -1,0 +1,34 @@
+{
+  "base": "http://127.0.0.1:18021/v1",
+  "calls": 1200,
+  "data": "bench/mmlu300.jsonl",
+  "l0": {
+    "accuracy": 0.8067,
+    "brier": 0.2725,
+    "ece": 0.0728,
+    "mean_first_option": 0.2426,
+    "n": 300
+  },
+  "labels_missing_from_top20": 0,
+  "model": "swift-dot",
+  "ms_per_call": 717.4058333333334,
+  "order_flip_l0": 0.1367,
+  "order_flip_raw": 0.1356,
+  "perm_only": {
+    "accuracy": 0.81,
+    "brier": 0.2712,
+    "ece": 0.0758,
+    "mean_first_option": 0.2436,
+    "n": 300
+  },
+  "prior": "Batch",
+  "raw": {
+    "accuracy": 0.7833,
+    "brier": 0.3024,
+    "ece": 0.0775,
+    "mean_first_option": 0.2399,
+    "n": 300
+  },
+  "seconds": 862.0,
+  "strength": 0.75
+}
