@@ -13,6 +13,9 @@ const LETTERS: &str = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 pub fn answer_labels(q: &Question) -> Vec<String> {
     match q.kind {
         Kind::Noul => vec!["Yes".into(), "No".into()],
+        // "10" is two tokens on tokenizers that split digits (Qwen), and one token is read: bin 10 would be read as
+        // bin 1. Past nine bins the labels are letters, as upstream does when digits are not single tokens. 2026-12-05
+        Kind::Score if q.k() > 9 => LETTERS.chars().take(q.k()).map(String::from).collect(),
         Kind::Score => (1..=q.k()).map(|i| i.to_string()).collect(),
         Kind::Choice => LETTERS.chars().take(q.k()).map(String::from).collect(),
     }
@@ -80,6 +83,23 @@ mod tests {
         assert_eq!(build_prompt("", &q, &[2, 0, 1], &l),
                    "State:\n(empty)\n\nQuestion: Which team?\nOptions:\nA. sales\nB. billing\nC. tech\nAnswer with the letter only.");
         assert_eq!(labels_for_perm(&q, &l, &[2, 0, 1]), vec!["A", "B", "C"], "choice labels name positions");
+    }
+
+    #[test]
+    fn ten_bins_use_single_token_labels() {
+        let q = Question::score("How urgent?", 10, (0.0, 1.0)).unwrap();
+        let l = answer_labels(&q);
+        assert_eq!(l.len(), 10);
+        assert!(l.iter().all(|x| x.chars().count() == 1), "every label must be one character: {l:?}");
+        assert_eq!(l[9], "J");
+        let perm: Vec<usize> = (0..10).collect();
+        let p = build_prompt("x", &q, &perm, &l);
+        assert!(p.contains("
+J. 0.9 to 1
+"), "{p}");
+        assert!(p.ends_with("Answer with the letter only."), "{p}");
+        let nine = Question::score("How urgent?", 9, (0.0, 9.0)).unwrap();
+        assert_eq!(answer_labels(&nine)[8], "9", "nine bins keep digits, as before");
     }
 
     #[test]
