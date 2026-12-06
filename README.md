@@ -1,9 +1,12 @@
-# anyjev-rs
+# mildly-sure
 
-Ask a local model a yes/no, choice or score question and get a real probability back, in Rust.
+Ask a local model a yes/no, choice or score question and get a real probability back, in Rust. It tells you how
+sure the model is, and most of the time the honest answer is mildly.
+
+(Until 2026-12-05 this was called anyjev-rs. The old link still lands here.)
 
 ```
-$ anyjev ask --base http://127.0.0.1:8080/v1 --state "From: Dana. Can you confirm Friday at 3?" \
+$ mildly-sure ask --base http://127.0.0.1:8080/v1 --state "From: Dana. Can you confirm Friday at 3?" \
     --choice "What does this email need?" --option "a reply" --option "nothing" --option "a payment"
 { "probs": [0.9916, 0.0081, 0.0003], "level": "L0", "calls": 3, ... }
 ```
@@ -116,11 +119,11 @@ python3 bench/table.py
 As a command:
 
 ```
-anyjev ask --base URL [--model M] --state TEXT --noul "Is this a refund?"
-anyjev ask --base URL --state TEXT --choice "Which team?" --option billing --option tech --option sales
-anyjev ask --base URL --state TEXT --score "How urgent?" --bins 5
+mildly-sure ask --base URL [--model M] --state TEXT --noul "Is this a refund?"
+mildly-sure ask --base URL --state TEXT --choice "Which team?" --option billing --option tech --option sales
+mildly-sure ask --base URL --state TEXT --score "How urgent?" --bins 5
            [--level raw|l0] [--prior batch|cf|none]
-anyjev bench --base URL --model M --data rows.jsonl --out results.json
+mildly-sure bench --base URL --model M --data rows.jsonl --out results.json
            [--parallel N] [--retries N]
 ```
 
@@ -131,7 +134,7 @@ a timeout, or a 429, 500, 502, 503 or 504, which is what llama-server says while
 As a library:
 
 ```rust
-use anyjev::{Decider, OpenAiChat, Prior, Question};
+use mildly_sure::{Decider, OpenAiChat, Prior, Question};
 
 let mut chat = OpenAiChat::new("http://127.0.0.1:8080/v1", "qwen4");
 chat.expect_model = Some("qwen4".into());
@@ -174,7 +177,7 @@ What it does when things go wrong, each with a test:
   left out when loading, and a prior of the wrong shape starts over.
 - The table of running priors stops at 4,096 questions (`max_questions`) and drops the one seen least, so a
   program that builds its question text from its input can't grow it forever.
-- `anyjev bench` checks it can write its output before the first model call, and writes the file whole or not at
+- `mildly-sure bench` checks it can write its output before the first model call, and writes the file whole or not at
   all.
 
 ## What this port leaves out

@@ -55,7 +55,7 @@ def main():
     top = max(max(a, b) for _, _, a, b in lines)
     ax.set_ylim(0, top * 1.18)
     ax.set_xticks([0, 1])
-    ax.set_xticklabels(["one order\n(plain readout)", "every order\n(anyjev-rs)"], fontsize=11, color=INK2)
+    ax.set_xticklabels(["one order\n(plain readout)", "every order\n(mildly-sure)"], fontsize=11, color=INK2)
     ax.set_ylabel("calibration error (ECE), lower is better", fontsize=11, color=INK2)
     ax.tick_params(axis="y", colors=INK2, labelsize=10)
     ax.grid(axis="y", color="#e6e5e0", linewidth=0.8)
@@ -74,7 +74,7 @@ def main():
                 for k in SETS]
     fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.06, 0.835), ncol=2, frameon=False, fontsize=9.5,
                labelcolor=INK2, handlelength=2.2, columnspacing=1.2)
-    fig.text(0.07, 0.025, "300 questions per set, Q4 GGUFs on llama.cpp. github.com/lowattnspan/anyjev-rs",
+    fig.text(0.07, 0.025, "300 questions per set, Q4 GGUFs on llama.cpp. github.com/lowattnspan/mildly-sure",
              fontsize=9.5, color=INK2, ha="left")
     fig.tight_layout(rect=(0.02, 0.05, 0.98, 0.76))
     fig.savefig(out, facecolor=SURFACE)

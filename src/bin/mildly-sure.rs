@@ -1,15 +1,15 @@
-//! anyjev: ask one typed question, or measure raw against L0 on a labelled set.
+//! mildly-sure: ask one typed question, or measure raw against L0 on a labelled set.
 //!
-//!   anyjev ask   --base URL --model M --state TEXT (--noul Q | --choice Q --option A --option B ... | --score Q [--bins 5])
+//!   mildly-sure ask   --base URL --model M --state TEXT (--noul Q | --choice Q --option A --option B ... | --score Q [--bins 5])
 //!                [--level raw|l0] [--prior batch|cf|none]
-//!   anyjev bench --base URL --model M --data FILE.jsonl --out FILE.json [--chunk 25] [--limit N]
+//!   mildly-sure bench --base URL --model M --data FILE.jsonl --out FILE.json [--chunk 25] [--limit N]
 //!   both take [--parallel N] (requests in flight at once; match the server's slots) and [--retries N] (default 2)
 //!
 //! A bench row: {"id": "...", "kind": "noul"|"choice", "state": "...", "question": "...", "options": [...], "answer": 0}
 //! (for noul, answer 0 means yes). Exit 0 on success, 2 on bad arguments, 1 on a failure.
 
 use anyhow::{bail, Context, Result};
-use anyjev::{calibrate::argmax, Decider, Decision, Kind, Level, OpenAiChat, Prior, Question};
+use mildly_sure::{calibrate::argmax, Decider, Decision, Kind, Level, OpenAiChat, Prior, Question};
 use serde_json::{json, Value};
 use std::io::{BufRead, Write};
 
@@ -19,12 +19,12 @@ fn main() {
         Some("ask") => ask(&args[1..]),
         Some("bench") => bench(&args[1..]),
         _ => {
-            eprintln!("usage: anyjev ask ... | anyjev bench ...   (see the top of src/bin/anyjev.rs or README.md)");
+            eprintln!("usage: mildly-sure ask ... | mildly-sure bench ...   (see the top of src/bin/mildly-sure.rs or README.md)");
             std::process::exit(2);
         }
     };
     if let Err(e) = r {
-        eprintln!("anyjev: {e:#}");
+        eprintln!("mildly-sure: {e:#}");
         std::process::exit(1);
     }
 }
