@@ -105,7 +105,8 @@ What I take from it:
   whole vocabulary. A label outside them gets the lowest probability the server did report and is counted. That
   happened on 79 of 18,000 label reads.
 
-Every number above is printed by `bench/table.py` from the files in `bench/results/`. To run it again:
+Every number above is printed by `bench/table.py` from the files in `bench/results/`. The same files are on Hugging Face at
+[lowattnspan/mildly-sure-results](https://huggingface.co/datasets/lowattnspan/mildly-sure-results). To run it again:
 
 ```
 python3 bench/prepare.py          # builds both sets from Hugging Face's datasets-server, prints their SHA-256
