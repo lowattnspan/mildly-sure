@@ -1,6 +1,6 @@
 [package]
 name = "anyjev-rs"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "Apache-2.0"
 description = "Typed yes/no, choice and score decisions with real probabilities from any local LLM server. A Rust port of AnyJev's training-free readout (Nokia Applied Research). Not affiliated with TypeSafe AI or Nokia."

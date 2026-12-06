@@ -3,6 +3,7 @@
 //!   anyjev ask   --base URL --model M --state TEXT (--noul Q | --choice Q --option A --option B ... | --score Q [--bins 5])
 //!                [--level raw|l0] [--prior batch|cf|none]
 //!   anyjev bench --base URL --model M --data FILE.jsonl --out FILE.json [--chunk 25] [--limit N]
+//!   both take [--parallel N] (requests in flight at once; match the server's slots) and [--retries N] (default 2)
 //!
 //! A bench row: {"id": "...", "kind": "noul"|"choice", "state": "...", "question": "...", "options": [...], "answer": 0}
 //! (for noul, answer 0 means yes). Exit 0 on success, 2 on bad arguments, 1 on a failure.
@@ -43,7 +44,14 @@ impl Opts {
 }
 
 fn decider(o: &Opts) -> Result<Decider<OpenAiChat>> {
-    let mut d = Decider::new(OpenAiChat::new(&o.need("--base")?, &o.one("--model").unwrap_or_default()));
+    let mut chat = OpenAiChat::new(&o.need("--base")?, &o.one("--model").unwrap_or_default());
+    if let Some(n) = o.one("--parallel") {
+        chat.parallel = n.parse().ok().filter(|n| (1..=64).contains(n)).context("--parallel must be 1 to 64")?;
+    }
+    if let Some(n) = o.one("--retries") {
+        chat.retries = n.parse().ok().filter(|n| *n <= 10).context("--retries must be 0 to 10")?;
+    }
+    let mut d = Decider::new(chat);
     d.level = match o.one("--level").as_deref() {
         None | Some("l0") | Some("L0") => Level::L0,
         Some("raw") => Level::Raw,
@@ -117,15 +125,23 @@ fn bench(a: &[String]) -> Result<()> {
     let o = Opts(a.to_vec());
     let mut d = decider(&o)?;
     let chunk: usize = o.one("--chunk").map_or(Ok(25), |c| c.parse())?;
+    // asked for before any model call: a run that cannot be saved should fail now, not after the last row
+    let out_path = o.need("--out")?;
+    std::fs::OpenOptions::new().create(true).append(true).open(&out_path).with_context(|| format!("cannot write {out_path}"))?;
     let limit: usize = o.one("--limit").map_or(Ok(usize::MAX), |c| c.parse())?;
     let data = o.need("--data")?;
     let rows: Vec<Value> = std::io::BufReader::new(std::fs::File::open(&data).with_context(|| format!("open {data}"))?)
         .lines()
-        .map_while(Result::ok)
+        .collect::<Result<Vec<String>, _>>()
+        .with_context(|| format!("read {data}"))?
+        .iter()
         .filter(|l| !l.trim().is_empty())
-        .map(|l| serde_json::from_str(&l))
+        .map(|l| serde_json::from_str(l))
         .collect::<Result<_, _>>()
         .context("a data row is not JSON")?;
+    if rows.is_empty() {
+        bail!("{data} has no rows");
+    }
     let rows: Vec<Value> = rows.into_iter().take(limit).collect();
     let question = |r: &Value| -> Result<Question> {
         let text = r["question"].as_str().context("row without question")?;
@@ -149,10 +165,13 @@ fn bench(a: &[String]) -> Result<()> {
         while j < rows.len() && j - i < chunk && question(&rows[j])? == q {
             j += 1;
         }
-        let states: Vec<&str> = rows[i..j].iter().map(|r| r["state"].as_str().unwrap_or("")).collect();
+        let states: Vec<&str> = rows[i..j].iter().map(|r| r["state"].as_str().context("row without state")).collect::<Result<_>>()?;
         let out: Vec<Decision> = d.decide_batch(&states, &q)?;
         for (r, x) in rows[i..j].iter().zip(out) {
             let ans = r["answer"].as_u64().context("row without answer")? as usize;
+            if ans >= x.probs.len() {
+                bail!("row {} says answer {ans}, but the question has {} options", r["id"], x.probs.len());
+            }
             raw.add(&x.raw, ans);
             perm.add(&x.perm_only, ans);
             l0.add(&x.probs, ans);
@@ -169,13 +188,17 @@ fn bench(a: &[String]) -> Result<()> {
     let n = items.len() as f64;
     let res = json!({
         "model": o.one("--model"), "base": o.one("--base"), "data": data, "prior": format!("{:?}", d.prior),
-        "strength": d.strength(), "calls": d.backend.calls, "seconds": t0.elapsed().as_secs_f64().round(),
+        "strength": d.strength(), "calls": d.backend.calls, "seconds": (t0.elapsed().as_secs_f64() * 10.0).round() / 10.0,
+        "parallel": d.backend.parallel, "retried": d.backend.retried,
         "ms_per_call": if d.backend.calls > 0 { d.backend.millis as f64 / d.backend.calls as f64 } else { 0.0 },
         "raw": raw.json(), "perm_only": perm.json(), "l0": l0.json(),
         "order_flip_raw": (flips_raw / n * 1e4).round() / 1e4, "order_flip_l0": (flips_l0 / n * 1e4).round() / 1e4,
         "labels_missing_from_top20": missing, "items": items,
     });
-    std::fs::write(o.need("--out")?, serde_json::to_string_pretty(&res)?)?;
+    // written beside the target and renamed, so a crash mid-write never leaves half a results file
+    let tmp = format!("{out_path}.tmp");
+    std::fs::write(&tmp, serde_json::to_string_pretty(&res)?).with_context(|| format!("write {tmp}"))?;
+    std::fs::rename(&tmp, &out_path).with_context(|| format!("rename {tmp} to {out_path}"))?;
     let mut summary = res.clone();
     summary.as_object_mut().unwrap().remove("items");
     println!("{}", serde_json::to_string_pretty(&summary)?);

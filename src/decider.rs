@@ -4,7 +4,7 @@
 //!   L0   every permutation (both phrasings for yes/no, every cyclic shift for a choice), each divided by the model's
 //!        label prior (batch by default, strength 0.75), combined by the geometric mean. Zero labels needed.
 
-use crate::backend::{Backend, LabelRead};
+use crate::backend::{Ask, Backend, LabelRead};
 use crate::calibrate::{apply_contextual, cyclic_shifts, flip_rate, marginalize, mean_prior, softmax, Combine};
 use crate::question::{Kind, Question};
 use crate::readout::{answer_labels, build_prompt, labels_for_perm, DEFAULT_SYSTEM};
@@ -89,6 +89,9 @@ pub struct Decider<B: Backend> {
     pub max_permutations: Option<usize>,
     pub missing: Missing,
     pub cf_probes: Vec<String>,
+    /// The most questions to keep a running prior for. A daemon that builds its question text from its input would
+    /// otherwise grow this table for ever; past the limit the question seen least is dropped.
+    pub max_questions: usize,
     /// question key -> (sum of position-space distributions [P][K], count)
     running: HashMap<String, (Vec<Vec<f64>>, usize)>,
     cf_cache: HashMap<String, Vec<Vec<f64>>>,
@@ -107,6 +110,7 @@ impl<B: Backend> Decider<B> {
             max_permutations: None,
             missing: Missing::Floor,
             cf_probes: vec!["N/A".into(), String::new(), "[MASK]".into()],
+            max_questions: 4096,
             running: HashMap::new(),
             cf_cache: HashMap::new(),
         }
@@ -130,42 +134,65 @@ impl<B: Backend> Decider<B> {
         cyclic_shifts(q.k(), self.max_permutations)
     }
 
-    /// One request: the label log-probabilities in position order, and how many were filled from the floor.
-    fn read(&mut self, state: &str, q: &Question, perm: &[usize], labels: &[String]) -> Result<(Vec<f64>, usize)> {
-        let in_pos = labels_for_perm(q, labels, perm);
-        let LabelRead { logprobs, floor } = self.backend.label_logprobs(&self.system, &build_prompt(state, q, perm, labels), &in_pos)?;
-        let missing = logprobs.iter().filter(|x| x.is_none()).count();
-        if missing == logprobs.len() {
-            bail!("the model put none of the labels {in_pos:?} among its top tokens");
+    /// Every (state, permutation) pair as one request each, sent through the backend together: for each state, the
+    /// label log-probabilities in position order per permutation, and how many were filled from the floor.
+    fn read_all(&mut self, states: &[&str], q: &Question, perms: &[Vec<usize>], labels: &[String]) -> Result<Vec<(Vec<Vec<f64>>, usize)>> {
+        let asks: Vec<Ask> = states
+            .iter()
+            .flat_map(|st| perms.iter().map(move |perm| Ask { user: build_prompt(st, q, perm, labels), labels: labels_for_perm(q, labels, perm) }))
+            .collect();
+        let mut answers = self.backend.label_logprobs_many(&self.system, &asks).into_iter();
+        let mut out = Vec::with_capacity(states.len());
+        let mut asks = asks.iter();
+        for _ in states {
+            let (mut lps, mut missing_all) = (Vec::with_capacity(perms.len()), 0);
+            for _ in perms {
+                let in_pos = &asks.next().expect("one ask per state and permutation").labels;
+                let LabelRead { logprobs, floor } = match answers.next() {
+                    Some(r) => r?,
+                    None => bail!("the backend answered fewer requests than were asked"),
+                };
+                if logprobs.len() != in_pos.len() {
+                    bail!("the backend answered {} labels for {} asked", logprobs.len(), in_pos.len());
+                }
+                let missing = logprobs.iter().filter(|x| x.is_none()).count();
+                if missing == logprobs.len() {
+                    bail!("the model put none of the labels {in_pos:?} among its top tokens");
+                }
+                if missing > 0 && self.missing == Missing::Error {
+                    bail!("{missing} label(s) of {in_pos:?} missing from the server's top tokens");
+                }
+                let floor = floor.filter(|f| f.is_finite()).unwrap_or(-30.0);
+                lps.push(logprobs.iter().map(|x| x.filter(|v| v.is_finite()).unwrap_or(floor)).collect());
+                missing_all += missing;
+            }
+            out.push((lps, missing_all));
         }
-        if missing > 0 && self.missing == Missing::Error {
-            bail!("{missing} label(s) of {in_pos:?} missing from the server's top tokens");
-        }
-        let floor = floor.unwrap_or(-30.0);
-        Ok((logprobs.iter().map(|x| x.unwrap_or(floor)).collect(), missing))
+        Ok(out)
     }
 
     fn cf_prior(&mut self, q: &Question, perms: &[Vec<usize>], labels: &[String]) -> Result<Vec<Vec<f64>>> {
         if let Some(p) = self.cf_cache.get(&q.key()) {
-            if p.len() == perms.len() {
+            if p.len() == perms.len() && p.iter().all(|row| row.len() == q.k()) {
                 return Ok(p.clone());
             }
         }
         let probes = self.cf_probes.clone();
-        let mut out = Vec::new();
-        for perm in perms {
-            let mut rows = Vec::new();
-            for probe in &probes {
-                rows.push(softmax(&self.read(probe, q, perm, labels)?.0));
-            }
-            out.push(mean_prior(&rows));
+        if probes.is_empty() {
+            bail!("the content-free prior needs at least one probe");
+        }
+        let refs: Vec<&str> = probes.iter().map(String::as_str).collect();
+        let reads = self.read_all(&refs, q, perms, labels)?;
+        let out: Vec<Vec<f64>> = (0..perms.len()).map(|s| mean_prior(&reads.iter().map(|(lps, _)| softmax(&lps[s])).collect::<Vec<_>>())).collect();
+        if self.cf_cache.len() >= self.max_questions.max(1) {
+            self.cf_cache.clear();
         }
         self.cf_cache.insert(q.key(), out.clone());
         Ok(out)
     }
 
     pub fn decide(&mut self, state: &str, q: &Question) -> Result<Decision> {
-        Ok(self.decide_batch(&[state], q)?.remove(0))
+        self.decide_batch(&[state], q)?.pop().ok_or_else(|| anyhow::anyhow!("no decision came back"))
     }
 
     /// Every state is read first and folded into the question's running prior, so all of them are corrected by the
@@ -174,23 +201,23 @@ impl<B: Backend> Decider<B> {
         let level = self.level;
         let labels = answer_labels(q);
         let perms = self.perms(q, level);
-        let mut reads = Vec::new();
-        for st in states {
-            let mut lps = Vec::new();
-            let mut missing = 0;
-            for perm in &perms {
-                let (lp, m) = self.read(st, q, perm, &labels)?;
-                lps.push(lp);
-                missing += m;
-            }
-            reads.push((lps, missing));
+        if states.is_empty() {
+            return Ok(Vec::new());
         }
+        let reads = self.read_all(states, q, &perms, &labels)?;
         let mut prior_used = None;
         if level == Level::L0 {
             let (p, k) = (perms.len(), q.k());
-            let entry = self.running.entry(q.key()).or_insert_with(|| (vec![vec![0.0; k]; p], 0));
-            if entry.0.len() != p {
-                *entry = (vec![vec![0.0; k]; p], 0); // the permutation count changed: start the prior again
+            let key = q.key();
+            if !self.running.contains_key(&key) && self.running.len() >= self.max_questions.max(1) {
+                // full: drop the question seen least (a scan, but only when a new question arrives at the limit)
+                if let Some(least) = self.running.iter().min_by_key(|(_, e)| e.1).map(|(k, _)| k.clone()) {
+                    self.running.remove(&least);
+                }
+            }
+            let entry = self.running.entry(key).or_insert_with(|| (vec![vec![0.0; k]; p], 0));
+            if entry.0.len() != p || entry.0.iter().any(|row| row.len() != k) {
+                *entry = (vec![vec![0.0; k]; p], 0); // the shape changed (or a loaded prior was wrong): start again
             }
             for (lps, _) in &reads {
                 for (s, lp) in lps.iter().enumerate() {
@@ -238,7 +265,13 @@ impl<B: Backend> Decider<B> {
             for (k, e) in m {
                 let sum: Option<Vec<Vec<f64>>> = serde_json::from_value(e["sum"].clone()).ok();
                 if let (Some(sum), Some(n)) = (sum, e["n"].as_u64()) {
-                    self.running.insert(k.clone(), (sum, n as usize));
+                    // a prior is sums of probabilities: a rectangle of finite numbers from 0 to n. Anything else
+                    // (a file cut short, edited by hand, written by another program) is left out, not trusted.
+                    let cols = sum.first().map_or(0, Vec::len);
+                    let sane = n > 0 && cols >= 2 && sum.iter().all(|row| row.len() == cols && row.iter().all(|x| x.is_finite() && *x >= 0.0 && *x <= n as f64 + 1e-6));
+                    if sane && self.running.len() < self.max_questions.max(1) {
+                        self.running.insert(k.clone(), (sum, n as usize));
+                    }
                 }
             }
         }
@@ -315,6 +348,54 @@ mod tests {
         e.load_priors_json(&saved);
         assert_eq!(e.seen(&q), 8);
         assert!(e.decide("s8", &q).unwrap().prior.is_some());
+    }
+
+    #[test]
+    fn a_damaged_saved_prior_is_left_out() {
+        let q = Question::noul("Is it?");
+        let mut d = Decider::new(Leaning { content: |_| 1.0, first_bias: 0.0, calls: 0 });
+        let bad = [
+            json!({"sum": [[4.0, 4.0], [4.0]], "n": 8}),        // not a rectangle
+            json!({"sum": [[4.0, 4.0], [4.0, 4.0]], "n": 0}),   // no inputs behind it
+            json!({"sum": [[-1.0, 9.0], [4.0, 4.0]], "n": 8}),  // not probabilities
+            json!({"sum": [[900.0, 4.0], [4.0, 4.0]], "n": 8}), // more than was ever seen
+            json!({"sum": "x", "n": 8}),
+        ];
+        for b in bad {
+            d.load_priors_json(&json!({ q.key(): b }));
+            assert_eq!(d.seen(&q), 0, "{b}");
+        }
+        // a prior saved for a three-option question under this question's key: loaded, then reset on first use
+        d.load_priors_json(&json!({ q.key(): {"sum": [[3.0, 3.0, 2.0], [3.0, 3.0, 2.0]], "n": 8} }));
+        let x = d.decide("s", &q).unwrap();
+        assert!(x.prior.is_none() && d.seen(&q) == 1 && x.probs.len() == 2, "{x:?}");
+    }
+
+    #[test]
+    fn the_prior_table_stops_growing_and_an_empty_batch_is_empty() {
+        let mut d = Decider::new(Leaning { content: |_| 1.0, first_bias: 0.0, calls: 0 });
+        d.max_questions = 3;
+        let keep = Question::noul("kept");
+        for _ in 0..5 {
+            d.decide("s", &keep).unwrap();
+        }
+        for i in 0..20 {
+            d.decide("s", &Question::noul(&format!("q{i}"))).unwrap();
+        }
+        assert_eq!(d.priors_json().as_object().unwrap().len(), 3);
+        assert_eq!(d.seen(&keep), 5, "the question seen most stays");
+        assert!(d.decide_batch(&[], &keep).unwrap().is_empty());
+    }
+
+    #[test]
+    fn a_backend_that_answers_short_is_an_error_not_a_panic() {
+        struct Short;
+        impl Backend for Short {
+            fn label_logprobs(&mut self, _: &str, _: &str, _: &[String]) -> Result<LabelRead> {
+                Ok(LabelRead { logprobs: vec![Some(-0.1)], floor: None })
+            }
+        }
+        assert!(Decider::new(Short).decide("s", &Question::noul("Is it?")).is_err());
     }
 
     #[test]

@@ -14,6 +14,10 @@ pub fn softmax(lp: &[f64]) -> Vec<f64> {
     let m = lp.iter().cloned().fold(f64::NEG_INFINITY, f64::max);
     let e: Vec<f64> = lp.iter().map(|x| (x - m).exp()).collect();
     let s: f64 = e.iter().sum();
+    if !s.is_finite() || s <= 0.0 {
+        // nothing usable came in (all minus infinity, or a NaN): say "no preference", never NaN
+        return vec![1.0 / lp.len().max(1) as f64; lp.len()];
+    }
     e.iter().map(|x| x / s).collect()
 }
 
@@ -103,6 +107,13 @@ mod tests {
         let p_raw = softmax(&content.iter().zip(&bias).map(|(c, b)| c + b).collect::<Vec<_>>());
         let prior = mean_prior(&vec![softmax(&bias); 3]);
         assert!(close(&apply_contextual(&p_raw, &prior, 1.0), &softmax(&content), 1e-9));
+    }
+
+    #[test]
+    fn softmax_of_nothing_usable_is_no_preference() {
+        assert_eq!(softmax(&[f64::NEG_INFINITY, f64::NEG_INFINITY]), vec![0.5, 0.5]);
+        assert_eq!(softmax(&[f64::NAN, 0.0]), vec![0.5, 0.5]);
+        assert!(close(&softmax(&[0.0, f64::NEG_INFINITY]), &[1.0, 0.0], 1e-12));
     }
 
     #[test]

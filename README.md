@@ -121,7 +121,12 @@ anyjev ask --base URL --state TEXT --choice "Which team?" --option billing --opt
 anyjev ask --base URL --state TEXT --score "How urgent?" --bins 5
            [--level raw|l0] [--prior batch|cf|none]
 anyjev bench --base URL --model M --data rows.jsonl --out results.json
+           [--parallel N] [--retries N]
 ```
+
+`--parallel N` keeps N requests in flight at once, each on its own connection, and the answers still come back in
+the order asked. `--retries N` (2 unless you say otherwise) tries again after a failure that may pass: no connection,
+a timeout, or a 429, 500, 502, 503 or 504, which is what llama-server says while it's still loading a model.
 
 As a library:
 
@@ -141,6 +146,37 @@ if x.p_yes() >= 0.5 { /* skip it */ }
 probability sat on the labels at all, and how often the order changed the raw answer, so you can see what each
 correction did on your own data.
 
+## Speed, memory and what goes wrong
+
+The time is the model's. On 400 calls the program itself peaked at about 5 MB of memory, and the release binary is
+2.5 MB. Each call here took 0.3 to 0.7 seconds, nearly all of it the server reading the prompt.
+
+I tried two ways to make it faster and neither one worked on my machine, so here's what happened.
+
+- **Two requests at once.** `--parallel 2` against a llama-server with two slots on one RTX 5090: 400 MMLU calls took
+  152 seconds, against 148 one at a time, and 200 BoolQ calls took 92 against 87. The card was already busy, so
+  each request just ran at half speed. The option is still there for a server with room to spare, and I haven't
+  measured one.
+- **The state as a message of its own.** My server only picks its prompt cache back up at a message boundary, so
+  it re-reads the whole state for every ordering. Putting the state in its own message cut the second ordering
+  from 222 tokens read to 26. But the full 300 BoolQ questions took 243 seconds that way against 200, and
+  calibration got a little worse (ECE 0.048 to 0.058 with every order). So I took it back out.
+
+Another job was interrupting that server while I timed it, so read those seconds as rough. On a shared server the
+same question can also come back up to 0.03 different from one run to the next.
+
+What it does when things go wrong, each with a test:
+
+- A server that's unreachable, times out, or says 429, 500, 502, 503 or 504 is tried again (twice unless you say
+  otherwise, waiting 0.25 seconds and then double). A 400 isn't. When it gives up, the error says how many tries.
+- A server that sends no log-probabilities, or names a different model than `expect_model`, is refused.
+- A saved prior that isn't a clean table of probabilities (cut short, edited, written for another question) is
+  left out when loading, and a prior of the wrong shape starts over.
+- The table of running priors stops at 4,096 questions (`max_questions`) and drops the one seen least, so a
+  program that builds its question text from its input can't grow it forever.
+- `anyjev bench` checks it can write its output before the first model call, and writes the file whole or not at
+  all.
+
 ## What this port leaves out
 
 AnyJev also has an adaptive mode that stops reading shifts early, the L1 and L2 levels (calibration from labelled
@@ -150,9 +186,12 @@ count as one answer), where AnyJev reads exact token ids.
 
 ## Tests
 
-`cargo test` runs 18 tests with no model and no network, including the cases in AnyJev's own
+`cargo test` runs 27 tests with no model and nothing beyond a loopback port, including the cases in AnyJev's own
 `tests/test_calibrate.py` (the prior removes an additive bias exactly, the geometric mean removes an additive
-position bias exactly and ignores the original listing order, the README's worked example gives 0.41).
+position bias exactly and ignores the original listing order, the README's worked example gives 0.41). The rest
+are the ways it can go wrong: a server that says 503 and then answers, one that never does, one that sends no
+log-probabilities, one that swapped models, a saved prior file that was cut short or edited, and a backend that
+answers fewer labels than it was asked for.
 
 ## License
 

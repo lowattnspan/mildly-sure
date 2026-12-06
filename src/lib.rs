@@ -24,7 +24,7 @@ pub mod decider;
 pub mod question;
 pub mod readout;
 
-pub use backend::{Backend, LabelRead, OpenAiChat};
+pub use backend::{Ask, Backend, LabelRead, OpenAiChat};
 pub use calibrate::Combine;
 pub use decider::{Decider, Decision, Level, Missing, Prior};
 pub use question::{Kind, Question};
