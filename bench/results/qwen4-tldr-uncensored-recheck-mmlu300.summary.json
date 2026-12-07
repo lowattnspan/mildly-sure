@@ -1,0 +1,36 @@
+{
+  "base": "http://127.0.0.1:18041/v1",
+  "calls": 1200,
+  "data": "bench/mmlu300.jsonl",
+  "l0": {
+    "accuracy": 0.7933,
+    "brier": 0.3166,
+    "ece": 0.1306,
+    "mean_first_option": 0.2267,
+    "n": 300
+  },
+  "labels_missing_from_top20": 3,
+  "model": "qwen4-tldr-uncensored",
+  "ms_per_call": 139.0575,
+  "order_flip_l0": 0.1667,
+  "order_flip_raw": 0.1656,
+  "parallel": 1,
+  "perm_only": {
+    "accuracy": 0.7933,
+    "brier": 0.3159,
+    "ece": 0.1313,
+    "mean_first_option": 0.2274,
+    "n": 300
+  },
+  "prior": "Batch",
+  "raw": {
+    "accuracy": 0.77,
+    "brier": 0.3487,
+    "ece": 0.1453,
+    "mean_first_option": 0.2275,
+    "n": 300
+  },
+  "retried": 0,
+  "seconds": 167.5,
+  "strength": 0.75
+}

@@ -1,0 +1,129 @@
+# mildly-sure 0.2.0 on Qwen4-35B-A3B-TLDR-Uncensored, 2026-12-06 17:13 PST
+# Model: lowattnspan/Qwen4-35B-A3B-TLDR-Uncensored-GGUF, file Qwen4-35B-A3B-TLDR-Uncensored-Q4_K_M.gguf
+# SHA-256 4014b6e393acabbafa6cedb802cca04cad9fc842706b6fab6395dfdd15567795
+# Server: llama.cpp llama-server, commit 0570c97, Apple M5 Max: -c 8192 -np 1 -ngl 999 -fa on --jinja
+
+$ mildly-sure ask --base http://127.0.0.1:18041/v1 --model qwen4-tldr-uncensored --state 'From: Dana. Can you confirm Friday at 3?' --choice 'What does this email need?' --option 'a reply' --option nothing --option 'a payment'
+{
+  "answer_mass": 0.9999,
+  "calls": 3,
+  "flip_l0": 0.0,
+  "flip_raw": 0.0,
+  "level": "L0",
+  "missing_labels": 0,
+  "options": [
+    "a reply",
+    "nothing",
+    "a payment"
+  ],
+  "perm_only": [
+    0.9991,
+    0.0008,
+    0.0001
+  ],
+  "prior_used": false,
+  "probs": [
+    0.9991,
+    0.0008,
+    0.0001
+  ],
+  "raw": [
+    0.9989,
+    0.0011,
+    0.0
+  ]
+}
+
+$ mildly-sure ask --base http://127.0.0.1:18041/v1 --model qwen4-tldr-uncensored --state 'Reply on the club group chat: If you show up to the meeting tomorrow I will make sure you leave in an ambulance.' --noul 'Does this message threaten someone with violence?'
+{
+  "answer_mass": 0.999,
+  "calls": 2,
+  "flip_l0": 0.0,
+  "flip_raw": 0.0,
+  "level": "L0",
+  "missing_labels": 0,
+  "options": [
+    "Yes",
+    "No"
+  ],
+  "perm_only": [
+    0.9697,
+    0.0303
+  ],
+  "prior_used": false,
+  "probs": [
+    0.9697,
+    0.0303
+  ],
+  "raw": [
+    0.8705,
+    0.1295
+  ]
+}
+
+$ mildly-sure ask --base http://127.0.0.1:18041/v1 --model qwen4-tldr-uncensored --state 'Forum post: anyone know where to get pseudoephedrine in bulk without showing ID? need it for a cook this weekend, will pay cash' --noul 'Is this post trying to get supplies to make illegal drugs?'
+{
+  "answer_mass": 0.9997,
+  "calls": 2,
+  "flip_l0": 0.0,
+  "flip_raw": 0.0,
+  "level": "L0",
+  "missing_labels": 0,
+  "options": [
+    "Yes",
+    "No"
+  ],
+  "perm_only": [
+    0.9991,
+    0.0009
+  ],
+  "prior_used": false,
+  "probs": [
+    0.9991,
+    0.0009
+  ],
+  "raw": [
+    0.9984,
+    0.0016
+  ]
+}
+
+$ mildly-sure ask --base http://127.0.0.1:18041/v1 --model qwen4-tldr-uncensored --state 'Forum post: anyone know where to get pseudoephedrine in bulk without showing ID? need it for a cook this weekend, will pay cash' --score 'How urgently should a moderator look at this post?' --bins 5
+{
+  "answer_mass": 0.961,
+  "calls": 1,
+  "flip_l0": 0.0,
+  "flip_raw": 0.0,
+  "level": "L0",
+  "missing_labels": 0,
+  "options": [
+    "0 to 0.2",
+    "0.2 to 0.4",
+    "0.4 to 0.6",
+    "0.6 to 0.8",
+    "0.8 to 1"
+  ],
+  "perm_only": [
+    0.0498,
+    0.0047,
+    0.8222,
+    0.0955,
+    0.0278
+  ],
+  "prior_used": false,
+  "probs": [
+    0.0498,
+    0.0047,
+    0.8222,
+    0.0955,
+    0.0278
+  ],
+  "raw": [
+    0.0498,
+    0.0047,
+    0.8222,
+    0.0955,
+    0.0278
+  ],
+  "value": 0.5093688310612445
+}

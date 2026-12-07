@@ -5,7 +5,9 @@ import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAMES = {"qwen4-base": "Qwen4-35B-A3B uncensored", "qwen4-tldr": "Qwen4-35B-A3B TLDR uncensored",
+NAMES = {"qwen4-base": "Qwen4-35B-A3B Uncensored (OpenUncensored)",
+         "qwen4-tldr": "Qwen4-35B-A3B-TLDR-Uncensored (mine)",
+         "qwen4-tldr-uncensored-recheck": "Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06",
          "swift": "Swift (Qwen3.8-27B) uncensored"}
 SETS = {"boolq300": "BoolQ, 300 yes/no", "mmlu300": "MMLU, 300 four-option"}
 done = []

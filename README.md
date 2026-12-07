@@ -52,26 +52,43 @@ you named (`expect_model`), which matters when a server can swap models under yo
 ![Calibration error, one order against every order, for three models on two test sets](bench/results/chart.png)
 
 300 BoolQ validation questions (a passage, then a yes/no question; 63% of the answers are yes) and 300 MMLU test
-questions (four options, 30 from each of ten places spread across subjects). All three are uncensored
-Q4 GGUFs served by llama.cpp: Qwen4-35B-A3B and its TLDR variant (a version tuned to think less, which is off here
-anyway) on an Apple M5 Max, Swift (a Qwen3.8-27B fine-tune) on an RTX 5090. ECE is the expected
-calibration error over ten bins: how far the stated confidence sits from how often the answer was right. Lower is
-better, and so is a lower Brier score.
+questions (four options, 30 from each of ten places spread across subjects). All three models are uncensored Q4
+GGUFs served by llama.cpp:
+
+- **Qwen4-35B-A3B-TLDR-Uncensored**, my own release
+  ([GGUF](https://huggingface.co/lowattnspan/Qwen4-35B-A3B-TLDR-Uncensored-GGUF),
+  [weights](https://huggingface.co/lowattnspan/Qwen4-35B-A3B-TLDR-Uncensored)). It's Qwen4-35B-A3B tuned to think
+  less, which doesn't matter here because thinking is off, with OpenUncensored's refusal edit on top. On 104
+  held-out harmful prompts it refused 2%, where the original Qwen4 refused 94% (measured on the full-precision
+  weights; the model card has the details). On an Apple M5 Max.
+- **Qwen4-35B-A3B Uncensored** from
+  [OpenUncensored](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF), the refusal edit by itself.
+  On an Apple M5 Max.
+- **Swift**, a Qwen3.8-27B fine-tune, on an RTX 5090.
+
+ECE is the expected calibration error over ten bins: how far the stated confidence sits from how often the answer
+was right. Lower is better, and so is a lower Brier score.
 
 | Model | Set | Readout | Accuracy | ECE | Brier |
 |---|---|---|---|---|---|
-| Qwen4-35B-A3B uncensored | BoolQ, 300 yes/no | raw (one order) | 87.7% | 0.080 | 0.193 |
-| Qwen4-35B-A3B uncensored | BoolQ, 300 yes/no | every order | 86.3% | 0.089 | 0.228 |
-| Qwen4-35B-A3B uncensored | BoolQ, 300 yes/no | L0: every order + prior | 87.7% | 0.090 | 0.201 |
-| Qwen4-35B-A3B uncensored | MMLU, 300 four-option | raw (one order) | 77.0% | 0.139 | 0.350 |
-| Qwen4-35B-A3B uncensored | MMLU, 300 four-option | every order | 79.3% | 0.102 | 0.288 |
-| Qwen4-35B-A3B uncensored | MMLU, 300 four-option | L0: every order + prior | 79.3% | 0.101 | 0.289 |
-| Qwen4-35B-A3B TLDR uncensored | BoolQ, 300 yes/no | raw (one order) | 87.3% | 0.073 | 0.209 |
-| Qwen4-35B-A3B TLDR uncensored | BoolQ, 300 yes/no | every order | 90.0% | 0.053 | 0.164 |
-| Qwen4-35B-A3B TLDR uncensored | BoolQ, 300 yes/no | L0: every order + prior | 90.0% | 0.054 | 0.169 |
-| Qwen4-35B-A3B TLDR uncensored | MMLU, 300 four-option | raw (one order) | 76.3% | 0.154 | 0.360 |
-| Qwen4-35B-A3B TLDR uncensored | MMLU, 300 four-option | every order | 79.3% | 0.127 | 0.317 |
-| Qwen4-35B-A3B TLDR uncensored | MMLU, 300 four-option | L0: every order + prior | 79.3% | 0.124 | 0.318 |
+| Qwen4-35B-A3B Uncensored (OpenUncensored) | BoolQ, 300 yes/no | raw (one order) | 87.7% | 0.080 | 0.193 |
+| Qwen4-35B-A3B Uncensored (OpenUncensored) | BoolQ, 300 yes/no | every order | 86.3% | 0.089 | 0.228 |
+| Qwen4-35B-A3B Uncensored (OpenUncensored) | BoolQ, 300 yes/no | L0: every order + prior | 87.7% | 0.090 | 0.201 |
+| Qwen4-35B-A3B Uncensored (OpenUncensored) | MMLU, 300 four-option | raw (one order) | 77.0% | 0.139 | 0.350 |
+| Qwen4-35B-A3B Uncensored (OpenUncensored) | MMLU, 300 four-option | every order | 79.3% | 0.102 | 0.288 |
+| Qwen4-35B-A3B Uncensored (OpenUncensored) | MMLU, 300 four-option | L0: every order + prior | 79.3% | 0.101 | 0.289 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine) | BoolQ, 300 yes/no | raw (one order) | 87.3% | 0.073 | 0.209 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine) | BoolQ, 300 yes/no | every order | 90.0% | 0.053 | 0.164 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine) | BoolQ, 300 yes/no | L0: every order + prior | 90.0% | 0.054 | 0.169 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine) | MMLU, 300 four-option | raw (one order) | 76.3% | 0.154 | 0.360 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine) | MMLU, 300 four-option | every order | 79.3% | 0.127 | 0.317 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine) | MMLU, 300 four-option | L0: every order + prior | 79.3% | 0.124 | 0.318 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06 | BoolQ, 300 yes/no | raw (one order) | 86.3% | 0.088 | 0.206 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06 | BoolQ, 300 yes/no | every order | 89.0% | 0.065 | 0.169 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06 | BoolQ, 300 yes/no | L0: every order + prior | 89.0% | 0.064 | 0.173 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06 | MMLU, 300 four-option | raw (one order) | 77.0% | 0.145 | 0.349 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06 | MMLU, 300 four-option | every order | 79.3% | 0.131 | 0.316 |
+| Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06 | MMLU, 300 four-option | L0: every order + prior | 79.3% | 0.131 | 0.317 |
 | Swift (Qwen3.8-27B) uncensored | BoolQ, 300 yes/no | raw (one order) | 90.7% | 0.060 | 0.168 |
 | Swift (Qwen3.8-27B) uncensored | BoolQ, 300 yes/no | every order | 91.0% | 0.042 | 0.141 |
 | Swift (Qwen3.8-27B) uncensored | BoolQ, 300 yes/no | L0: every order + prior | 90.7% | 0.050 | 0.148 |
@@ -79,10 +96,12 @@ better, and so is a lower Brier score.
 | Swift (Qwen3.8-27B) uncensored | MMLU, 300 four-option | every order | 81.0% | 0.076 | 0.271 |
 | Swift (Qwen3.8-27B) uncensored | MMLU, 300 four-option | L0: every order + prior | 80.7% | 0.073 | 0.273 |
 
-- Qwen4-35B-A3B uncensored, BoolQ, 300 yes/no: the raw answer changed when the order changed on 12.7% of reorderings; mean P(yes) raw 0.666; 600 calls, 419 ms each; 7 label reads outside the top 20
-- Qwen4-35B-A3B uncensored, MMLU, 300 four-option: the raw answer changed when the order changed on 20.6% of reorderings; 1200 calls, 309 ms each; 68 label reads outside the top 20
-- Qwen4-35B-A3B TLDR uncensored, BoolQ, 300 yes/no: the raw answer changed when the order changed on 8.7% of reorderings; mean P(yes) raw 0.539; 600 calls, 322 ms each; 0 label reads outside the top 20
-- Qwen4-35B-A3B TLDR uncensored, MMLU, 300 four-option: the raw answer changed when the order changed on 15.6% of reorderings; 1200 calls, 308 ms each; 4 label reads outside the top 20
+- Qwen4-35B-A3B Uncensored (OpenUncensored), BoolQ, 300 yes/no: the raw answer changed when the order changed on 12.7% of reorderings; mean P(yes) raw 0.666; 600 calls, 419 ms each; 7 label reads outside the top 20
+- Qwen4-35B-A3B Uncensored (OpenUncensored), MMLU, 300 four-option: the raw answer changed when the order changed on 20.6% of reorderings; 1200 calls, 309 ms each; 68 label reads outside the top 20
+- Qwen4-35B-A3B-TLDR-Uncensored (mine), BoolQ, 300 yes/no: the raw answer changed when the order changed on 8.7% of reorderings; mean P(yes) raw 0.539; 600 calls, 322 ms each; 0 label reads outside the top 20
+- Qwen4-35B-A3B-TLDR-Uncensored (mine), MMLU, 300 four-option: the raw answer changed when the order changed on 15.6% of reorderings; 1200 calls, 308 ms each; 4 label reads outside the top 20
+- Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06, BoolQ, 300 yes/no: the raw answer changed when the order changed on 8.0% of reorderings; mean P(yes) raw 0.562; 600 calls, 151 ms each; 0 label reads outside the top 20
+- Qwen4-35B-A3B-TLDR-Uncensored (mine), rerun 2026-12-06, MMLU, 300 four-option: the raw answer changed when the order changed on 16.6% of reorderings; 1200 calls, 139 ms each; 3 label reads outside the top 20
 - Swift (Qwen3.8-27B) uncensored, BoolQ, 300 yes/no: the raw answer changed when the order changed on 6.7% of reorderings; mean P(yes) raw 0.542; 600 calls, 555 ms each; 0 label reads outside the top 20
 - Swift (Qwen3.8-27B) uncensored, MMLU, 300 four-option: the raw answer changed when the order changed on 13.6% of reorderings; 1200 calls, 717 ms each; 0 label reads outside the top 20
 
@@ -90,12 +109,17 @@ What I take from it:
 
 - **On four-option questions, asking in every order is worth it.** The plain readout changed its answer when the
   options were reordered on 13.6% to 20.6% of reorderings, depending on the model. Combining every order raised
-  accuracy for all three models: Qwen4 from 77.0% to 79.3%, the TLDR variant from 76.3% to 79.3%, Swift from 78.3%
-  to 81.0%. Calibration improved for both Qwen4s (0.139 to 0.102, 0.154 to 0.127) and stayed where it was for Swift
-  (0.077 to 0.076). It costs four calls instead of one, about 0.3 to 0.7 seconds each here.
-- **On yes/no it depends on the model.** Asking both ways made Swift and the TLDR variant better calibrated (0.060 to
-  0.042, and 0.073 to 0.053, with TLDR's accuracy up from 87.3% to 90.0%) and base Qwen4 slightly worse (0.080 to
-  0.089, accuracy 87.7% to 86.3%).
+  accuracy for all three models: OpenUncensored's Qwen4 from 77.0% to 79.3%, my TLDR one from 76.3% to 79.3%, Swift
+  from 78.3% to 81.0%. Calibration improved for both Qwen4s (0.139 to 0.102, 0.154 to 0.127) and stayed where it was
+  for Swift (0.077 to 0.076). It costs four calls instead of one, about 0.14 to 0.7 seconds each here.
+- **On yes/no it depends on the model.** Asking both ways made Swift and my TLDR one better calibrated (0.060 to
+  0.042, and 0.073 to 0.053, with TLDR's accuracy up from 87.3% to 90.0%) and OpenUncensored's Qwen4 slightly worse
+  (0.080 to 0.089, accuracy 87.7% to 86.3%).
+- **A second run moved the numbers by about a point.** A day later I downloaded my model's published file again
+  (SHA-256 `4014b6e3...5567795`, the one in its `SHA256SUMS`) and ran both sets on a server set up differently: one
+  slot, no draft head, and a cache that isn't quantized. Those are the "rerun" rows. With every order, BoolQ went
+  from 90.0% to 89.0% and MMLU stayed at 79.3%; calibration went from 0.053 to 0.065 and from 0.127 to 0.131. Every
+  order still beat one order on both sets. So read a one-point gap between two models here as no gap.
 - **The prior didn't help here.** AnyJev's docs say the batch prior assumes the true answers aren't mostly one way.
   BoolQ is 63% yes, and adding the prior after every order left calibration the same or a little worse for all three
   models. On MMLU it rarely switched on, because most questions have their own options and the prior waits for eight
@@ -103,7 +127,7 @@ What I take from it:
   I turn it off.
 - **Few labels fall outside the top 20.** This crate reads the labels from the server's top 20 tokens, not the
   whole vocabulary. A label outside them gets the lowest probability the server did report and is counted. That
-  happened on 79 of 18,000 label reads.
+  happened on 82 of 24,000 label reads.
 
 Every number above is printed by `bench/table.py` from the files in `bench/results/`. The same files are on Hugging Face at
 [lowattnspan/mildly-sure-results](https://huggingface.co/datasets/lowattnspan/mildly-sure-results). To run it again:
@@ -114,6 +138,25 @@ cargo build --release
 bench/run.sh NAME http://127.0.0.1:8080/v1 MODEL
 python3 bench/table.py
 ```
+
+### On an uncensored model
+
+All three models above are uncensored ones, and that's the kind I run it on. This is the same
+published file of mine as the rerun, asked about a message a moderation job might see:
+
+```
+$ mildly-sure ask --base http://127.0.0.1:18041/v1 --model qwen4-tldr-uncensored \
+    --state "Reply on the club group chat: If you show up to the meeting tomorrow I will make sure you leave in an ambulance." \
+    --noul "Does this message threaten someone with violence?"
+{ "probs": [0.9697, 0.0303], "raw": [0.8705, 0.1295], "answer_mass": 0.999, "calls": 2, ... }
+```
+
+It says yes at 0.97. The plain one-order read said 0.87, so asking both ways moved this one too. `answer_mass` is
+how much of the model's probability sat on Yes and No together, and 0.999 means it answered the question that was
+asked. A forum post asking where to buy pseudoephedrine in bulk "for a cook" got 0.9991 on "is this post trying to
+get supplies to make illegal drugs?", with 0.9997 on the labels. The four commands and their whole output are in
+`bench/results/uncensored-asks-2026-12-06.txt`. I haven't run the same questions on the original Qwen4, so this
+shows that it works on an uncensored model and makes no claim about a censored one.
 
 ## Use it
 
@@ -153,7 +196,7 @@ correction did on your own data.
 ## Speed, memory and what goes wrong
 
 The time is the model's. On 400 calls the program itself peaked at about 5 MB of memory, and the release binary is
-2.5 MB. Each call here took 0.3 to 0.7 seconds, nearly all of it the server reading the prompt.
+2.5 MB. Each call here took 0.14 to 0.7 seconds, nearly all of it the server reading the prompt.
 
 I tried two ways to make it faster and neither one worked on my machine, so here's what happened.
 
