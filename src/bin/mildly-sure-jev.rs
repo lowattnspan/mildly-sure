@@ -6,10 +6,11 @@
 //!   both take [--parallel N] (requests in flight at once; match the server's slots) and [--retries N] (default 2)
 //!   mildly-sure-jev serve --llama URL [--listen 127.0.0.1:8090] [--name NAME] [--slots 1] [--rotations 2] [--big-rotations 2]
 //!                [--top 512] [--window TOKENS] [--level raw|l0] [--prior batch|none] [--priors FILE]
-//!                [--stops on|off] [--ubatch 512]
+//!                [--stops on|off] [--ubatch 512] [--min-stop-gain 32]
 //!   serve answers POST /v1/systemone (the Decision Index kit's `http` engine) in front of llama.cpp's llama-server;
 //!   URL is that server's root, without /v1. GET /stats says what it has done. --stops on (the default) has a model
-//!   whose cache can only be reused from a checkpoint compute each shared beginning once; --ubatch is that server's -ub.
+//!   whose cache can only be reused from a checkpoint compute each shared beginning once; --ubatch is that server's -ub;
+//!   --min-stop-gain is the fewest tokens a stop has to save to be worth its extra call.
 //!
 //! A bench row: {"id": "...", "kind": "noul"|"choice", "state": "...", "question": "...", "options": [...], "answer": 0}
 //! (for noul, answer 0 means yes). Exit 0 on success, 2 on bad arguments, 1 on a failure.
@@ -135,6 +136,9 @@ fn serve(a: &[String]) -> Result<()> {
         Some("off") => false,
         Some(x) => bail!("--stops must be on or off, not {x}"),
     };
+    if let Some(n) = num("--min-stop-gain", 1, 1 << 20)? {
+        s.min_stop_gain = n;
+    }
     if let Some(n) = num("--ubatch", 1, 1 << 20)? {
         s.ubatch = n;
     }

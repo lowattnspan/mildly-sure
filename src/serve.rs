@@ -42,7 +42,8 @@ const DIGITS: &str = "0123456789";
 pub const MAX_TWO_LEVEL: usize = LETTERS.len() * DIGITS.len();
 const MAX_REQUEST_BYTES: u64 = 256 << 20;
 /// A stop costs one more request to the model server, about what computing this many tokens costs.
-const MIN_STOP_GAIN: usize = 32;
+/// The default for `Options::min_stop_gain`.
+pub const MIN_STOP_GAIN: usize = 32;
 
 /// A request that is not a System One request (no questions, an unknown question type).
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -297,13 +298,17 @@ pub struct Options {
     pub stops: bool,
     /// The model server's physical batch (its -ub).
     pub ubatch: usize,
+    /// A stop is placed only where it saves the coming prompts at least this many tokens. A stop is one more call to
+    /// the server, and on a mixture-of-experts model a call of a few dozen tokens already reads most of the experts,
+    /// so on such a model it should be about what that call costs, counted in tokens of reading.
+    pub min_stop_gain: usize,
 }
 
 impl Options {
     pub fn new(llama: &str) -> Self {
         Options { llama: llama.to_string(), listen: "127.0.0.1:8090".into(), name: None, slots: 1, rotations: 2, big_rotations: 2,
                   top: 512, window: None, level: Level::L0, prior: Prior::Batch, priors_file: None,
-                  save_every: Duration::from_secs(300), max_questions: 2_000_000, stops: true, ubatch: 512 }
+                  save_every: Duration::from_secs(300), max_questions: 2_000_000, stops: true, ubatch: 512, min_stop_gain: MIN_STOP_GAIN }
     }
 }
 
@@ -491,7 +496,7 @@ pub fn start(o: Options) -> Result<Running> {
         backend.slot = Some(slot as u32);
         backend.window = window;
         backend.ubatch = o.ubatch.max(1);
-        backend.min_stop_gain = stops.then_some(MIN_STOP_GAIN);
+        backend.min_stop_gain = stops.then_some(o.min_stop_gain);
         let mut engine = Engine::new(backend, &name, letters.clone());
         // every prompt begins with the system text and "State:" (`build_prompt`)
         let system = engine.decider.system.clone();

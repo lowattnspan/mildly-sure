@@ -228,7 +228,7 @@ correction did on your own data.
 ```
 mildly-sure-jev serve --llama http://127.0.0.1:8080 [--listen 127.0.0.1:8090] [--name NAME] [--slots 1] [--priors FILE]
            [--rotations 2] [--big-rotations 2] [--top 512] [--window TOKENS] [--level raw|l0] [--prior batch|none]
-           [--stops on|off] [--ubatch 512]
+           [--stops on|off] [--ubatch 512] [--min-stop-gain 32]
 ```
 
 `serve` answers `POST /v1/systemone` (a state and a set of typed `noul` and `choice` questions in, a probability for
@@ -253,7 +253,9 @@ not where the next prompt parts from this one. Asked naively, every question aft
 whole state again: in one test a question that changed only its last 20 tokens recomputed 516 of its 1,016. So
 before reading a prompt, `serve` first has the server read just the part the coming prompts share, plus four tokens,
 which leaves a checkpoint exactly there. The answers don't change (a test checks it); the work about halves. It
-finds out at start whether the served model needs this, by sending two prompts that part half way.
+finds out at start whether the served model needs this, by sending two prompts that part half way. A stop is one
+more call, though, and on Qwen4 a call of a few dozen tokens already wakes most of the experts and costs about 100 ms
+on an M5 Max before it reads anything, so `--min-stop-gain` sets how many tokens a stop has to save to be placed.
 
 To run the Decision Index's public suite through it with the kit (github.com/apolinario/decision-index), using its
 stock `http` engine:
