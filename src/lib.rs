@@ -21,10 +21,13 @@
 pub mod backend;
 pub mod calibrate;
 pub mod decider;
+pub mod llama;
 pub mod question;
 pub mod readout;
+pub mod serve;
 
 pub use backend::{Ask, Backend, LabelRead, OpenAiChat};
 pub use calibrate::Combine;
-pub use decider::{Decider, Decision, Level, Missing, Prior};
+pub use decider::{Decider, Decision, Level, Missing, Prior, Priors};
+pub use llama::{LlamaServer, Unsupported};
 pub use question::{Kind, Question};

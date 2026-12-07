@@ -1,0 +1,7538 @@
+{
+  "base": "http://127.0.0.1:18041/v1",
+  "calls": 600,
+  "data": "bench/boolq300.jsonl",
+  "items": [
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9976,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.2965,
+          0.7035
+        ],
+        "prior_used": true,
+        "probs": [
+          0.2231,
+          0.7769
+        ],
+        "raw": [
+          0.5042,
+          0.4958
+        ]
+      },
+      "id": "boolq-val-0"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9999,
+          0.0001
+        ],
+        "raw": [
+          1.0,
+          0.0
+        ]
+      },
+      "id": "boolq-val-1"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8745,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5234,
+          0.4766
+        ],
+        "prior_used": true,
+        "probs": [
+          0.4281,
+          0.5719
+        ],
+        "raw": [
+          0.0992,
+          0.9008
+        ]
+      },
+      "id": "boolq-val-2"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.7428,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9966,
+          0.0034
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9951,
+          0.0049
+        ],
+        "raw": [
+          0.9481,
+          0.0519
+        ]
+      },
+      "id": "boolq-val-3"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.75,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9717,
+          0.0283
+        ],
+        "prior_used": true,
+        "probs": [
+          0.959,
+          0.041
+        ],
+        "raw": [
+          0.8693,
+          0.1307
+        ]
+      },
+      "id": "boolq-val-4"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.7464,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9999
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0001,
+          0.9999
+        ],
+        "raw": [
+          0.0,
+          1.0
+        ]
+      },
+      "id": "boolq-val-5"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9933,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0853,
+          0.9147
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0597,
+          0.9403
+        ],
+        "raw": [
+          0.0581,
+          0.9419
+        ]
+      },
+      "id": "boolq-val-6"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9704,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9855,
+          0.0145
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9788,
+          0.0212
+        ],
+        "raw": [
+          0.9551,
+          0.0449
+        ]
+      },
+      "id": "boolq-val-7"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9404,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0021,
+          0.9979
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0015,
+          0.9985
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-8"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9627,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9988,
+          0.0012
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9983,
+          0.0017
+        ],
+        "raw": [
+          0.9958,
+          0.0042
+        ]
+      },
+      "id": "boolq-val-9"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9906,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9962,
+          0.0038
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9944,
+          0.0056
+        ],
+        "raw": [
+          0.9912,
+          0.0088
+        ]
+      },
+      "id": "boolq-val-10"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9934,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0007,
+          0.9993
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0005,
+          0.9995
+        ],
+        "raw": [
+          0.0015,
+          0.9985
+        ]
+      },
+      "id": "boolq-val-11"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9724,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0018,
+          0.9982
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0012,
+          0.9988
+        ],
+        "raw": [
+          0.0005,
+          0.9995
+        ]
+      },
+      "id": "boolq-val-12"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9343,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.7037,
+          0.2963
+        ],
+        "prior_used": true,
+        "probs": [
+          0.6182,
+          0.3818
+        ],
+        "raw": [
+          0.6961,
+          0.3039
+        ]
+      },
+      "id": "boolq-val-13"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8955,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9977,
+          0.0023
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9967,
+          0.0033
+        ],
+        "raw": [
+          0.989,
+          0.011
+        ]
+      },
+      "id": "boolq-val-14"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9508,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9992,
+          0.0008
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9988,
+          0.0012
+        ],
+        "raw": [
+          0.9965,
+          0.0035
+        ]
+      },
+      "id": "boolq-val-15"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9807,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5256,
+          0.4744
+        ],
+        "prior_used": true,
+        "probs": [
+          0.4302,
+          0.5698
+        ],
+        "raw": [
+          0.4254,
+          0.5746
+        ]
+      },
+      "id": "boolq-val-16"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9922,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9963,
+          0.0037
+        ]
+      },
+      "id": "boolq-val-17"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9792,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9638,
+          0.0362
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9478,
+          0.0522
+        ],
+        "raw": [
+          0.9658,
+          0.0342
+        ]
+      },
+      "id": "boolq-val-18"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.977,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9773,
+          0.0227
+        ],
+        "prior_used": true,
+        "probs": [
+          0.967,
+          0.033
+        ],
+        "raw": [
+          0.8894,
+          0.1106
+        ]
+      },
+      "id": "boolq-val-19"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9973,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.009,
+          0.991
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0062,
+          0.9938
+        ],
+        "raw": [
+          0.0039,
+          0.9961
+        ]
+      },
+      "id": "boolq-val-20"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9977,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.97,
+          0.03
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9566,
+          0.0434
+        ],
+        "raw": [
+          0.9314,
+          0.0686
+        ]
+      },
+      "id": "boolq-val-21"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9826,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.6194,
+          0.3806
+        ],
+        "prior_used": true,
+        "probs": [
+          0.5259,
+          0.4741
+        ],
+        "raw": [
+          0.3433,
+          0.6567
+        ]
+      },
+      "id": "boolq-val-22"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9928,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9992,
+          0.0008
+        ],
+        "raw": [
+          0.997,
+          0.003
+        ]
+      },
+      "id": "boolq-val-23"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9489,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0728,
+          0.9272
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0508,
+          0.9492
+        ],
+        "raw": [
+          0.2203,
+          0.7797
+        ]
+      },
+      "id": "boolq-val-24"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9818,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9943,
+          0.0057
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9905,
+          0.0095
+        ],
+        "raw": [
+          0.984,
+          0.016
+        ]
+      },
+      "id": "boolq-val-25"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9297,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4059,
+          0.5941
+        ],
+        "prior_used": true,
+        "probs": [
+          0.2897,
+          0.7103
+        ],
+        "raw": [
+          0.1867,
+          0.8133
+        ]
+      },
+      "id": "boolq-val-26"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9925,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.6568,
+          0.3432
+        ],
+        "prior_used": true,
+        "probs": [
+          0.5332,
+          0.4668
+        ],
+        "raw": [
+          0.6308,
+          0.3692
+        ]
+      },
+      "id": "boolq-val-27"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9895,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9911,
+          0.0089
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9851,
+          0.0149
+        ],
+        "raw": [
+          0.9771,
+          0.0229
+        ]
+      },
+      "id": "boolq-val-28"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9788,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0007
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9988,
+          0.0012
+        ],
+        "raw": [
+          0.9849,
+          0.0151
+        ]
+      },
+      "id": "boolq-val-29"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9381,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0004
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9993,
+          0.0007
+        ],
+        "raw": [
+          0.995,
+          0.005
+        ]
+      },
+      "id": "boolq-val-30"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9868,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.996,
+          0.004
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9934,
+          0.0066
+        ],
+        "raw": [
+          0.9926,
+          0.0074
+        ]
+      },
+      "id": "boolq-val-31"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9647,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0043,
+          0.9957
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0025,
+          0.9975
+        ],
+        "raw": [
+          0.0101,
+          0.9899
+        ]
+      },
+      "id": "boolq-val-32"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9556,
+          0.0444
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9278,
+          0.0722
+        ],
+        "raw": [
+          0.9914,
+          0.0086
+        ]
+      },
+      "id": "boolq-val-33"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9959,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9992,
+          0.0008
+        ],
+        "raw": [
+          0.9971,
+          0.0029
+        ]
+      },
+      "id": "boolq-val-34"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9979,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9985,
+          0.0015
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9975,
+          0.0025
+        ],
+        "raw": [
+          0.9943,
+          0.0057
+        ]
+      },
+      "id": "boolq-val-35"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9467,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0002,
+          0.9998
+        ]
+      },
+      "id": "boolq-val-36"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9974,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9995,
+          0.0005
+        ],
+        "raw": [
+          0.9998,
+          0.0002
+        ]
+      },
+      "id": "boolq-val-37"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9868,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1476,
+          0.8524
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0937,
+          0.9063
+        ],
+        "raw": [
+          0.3522,
+          0.6478
+        ]
+      },
+      "id": "boolq-val-38"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9919,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0107,
+          0.9893
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0064,
+          0.9936
+        ],
+        "raw": [
+          0.0023,
+          0.9977
+        ]
+      },
+      "id": "boolq-val-39"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8732,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9369,
+          0.0631
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8987,
+          0.1013
+        ],
+        "raw": [
+          0.9695,
+          0.0305
+        ]
+      },
+      "id": "boolq-val-40"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9767,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0168,
+          0.9832
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0101,
+          0.9899
+        ],
+        "raw": [
+          0.0037,
+          0.9963
+        ]
+      },
+      "id": "boolq-val-41"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9803,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9419,
+          0.0581
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9063,
+          0.0937
+        ],
+        "raw": [
+          0.9623,
+          0.0377
+        ]
+      },
+      "id": "boolq-val-42"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.6077,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0004,
+          0.9996
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0,
+          1.0
+        ]
+      },
+      "id": "boolq-val-43"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9945,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9994,
+          0.0006
+        ],
+        "raw": [
+          0.9987,
+          0.0013
+        ]
+      },
+      "id": "boolq-val-44"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9774,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9213,
+          0.0787
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8748,
+          0.1252
+        ],
+        "raw": [
+          0.8692,
+          0.1308
+        ]
+      },
+      "id": "boolq-val-45"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9762,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9988,
+          0.0012
+        ],
+        "prior_used": true,
+        "probs": [
+          0.998,
+          0.002
+        ],
+        "raw": [
+          0.9978,
+          0.0022
+        ]
+      },
+      "id": "boolq-val-46"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          0.9997,
+          0.0003
+        ]
+      },
+      "id": "boolq-val-47"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9938,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0007
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9989,
+          0.0011
+        ],
+        "raw": [
+          0.9984,
+          0.0016
+        ]
+      },
+      "id": "boolq-val-48"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9496,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.6754,
+          0.3246
+        ],
+        "prior_used": true,
+        "probs": [
+          0.554,
+          0.446
+        ],
+        "raw": [
+          0.5538,
+          0.4462
+        ]
+      },
+      "id": "boolq-val-49"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9919,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.252,
+          0.748
+        ],
+        "prior_used": true,
+        "probs": [
+          0.1833,
+          0.8167
+        ],
+        "raw": [
+          0.0217,
+          0.9783
+        ]
+      },
+      "id": "boolq-val-50"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9698,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9855,
+          0.0145
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9784,
+          0.0216
+        ],
+        "raw": [
+          0.9644,
+          0.0356
+        ]
+      },
+      "id": "boolq-val-51"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9902,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0033,
+          0.9967
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0022,
+          0.9978
+        ],
+        "raw": [
+          0.0009,
+          0.9991
+        ]
+      },
+      "id": "boolq-val-52"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9943,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9814,
+          0.0186
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9724,
+          0.0276
+        ],
+        "raw": [
+          0.9441,
+          0.0559
+        ]
+      },
+      "id": "boolq-val-53"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.6799,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9997
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0002,
+          0.9998
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-54"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4932,
+          0.5068
+        ],
+        "prior_used": true,
+        "probs": [
+          0.3934,
+          0.6066
+        ],
+        "raw": [
+          0.5939,
+          0.4061
+        ]
+      },
+      "id": "boolq-val-55"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8176,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9996,
+          0.0004
+        ]
+      },
+      "id": "boolq-val-56"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9698,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9866,
+          0.0134
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9799,
+          0.0201
+        ],
+        "raw": [
+          0.9485,
+          0.0515
+        ]
+      },
+      "id": "boolq-val-57"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9848,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1939,
+          0.8061
+        ],
+        "prior_used": true,
+        "probs": [
+          0.1381,
+          0.8619
+        ],
+        "raw": [
+          0.074,
+          0.926
+        ]
+      },
+      "id": "boolq-val-58"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9916,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9966,
+          0.0034
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9949,
+          0.0051
+        ],
+        "raw": [
+          0.9813,
+          0.0187
+        ]
+      },
+      "id": "boolq-val-59"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.8869,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0014,
+          0.9986
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0009,
+          0.9991
+        ],
+        "raw": [
+          0.0002,
+          0.9998
+        ]
+      },
+      "id": "boolq-val-60"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.956,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0728,
+          0.9272
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0497,
+          0.9503
+        ],
+        "raw": [
+          0.0354,
+          0.9646
+        ]
+      },
+      "id": "boolq-val-61"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0059,
+          0.9941
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0039,
+          0.9961
+        ],
+        "raw": [
+          0.0004,
+          0.9996
+        ]
+      },
+      "id": "boolq-val-62"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.987,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "boolq-val-63"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9869,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9945,
+          0.0055
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9918,
+          0.0082
+        ],
+        "raw": [
+          0.9451,
+          0.0549
+        ]
+      },
+      "id": "boolq-val-64"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.972,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.998,
+          0.002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9969,
+          0.0031
+        ],
+        "raw": [
+          0.9928,
+          0.0072
+        ]
+      },
+      "id": "boolq-val-65"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.7247,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0053,
+          0.9947
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0035,
+          0.9965
+        ],
+        "raw": [
+          0.0086,
+          0.9914
+        ]
+      },
+      "id": "boolq-val-66"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9726,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0437,
+          0.9563
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0296,
+          0.9704
+        ],
+        "raw": [
+          0.0037,
+          0.9963
+        ]
+      },
+      "id": "boolq-val-67"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.7783,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0021,
+          0.9979
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0014,
+          0.9986
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-68"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9986,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9999,
+          0.0001
+        ],
+        "raw": [
+          1.0,
+          0.0
+        ]
+      },
+      "id": "boolq-val-69"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9856,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.977,
+          0.023
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9658,
+          0.0342
+        ],
+        "raw": [
+          0.9634,
+          0.0366
+        ]
+      },
+      "id": "boolq-val-70"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.94,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5695,
+          0.4305
+        ],
+        "prior_used": true,
+        "probs": [
+          0.4684,
+          0.5316
+        ],
+        "raw": [
+          0.2228,
+          0.7772
+        ]
+      },
+      "id": "boolq-val-71"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9932,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.2026,
+          0.7974
+        ],
+        "prior_used": true,
+        "probs": [
+          0.1447,
+          0.8553
+        ],
+        "raw": [
+          0.138,
+          0.862
+        ]
+      },
+      "id": "boolq-val-72"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9922,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9997,
+          0.0003
+        ],
+        "raw": [
+          0.9993,
+          0.0007
+        ]
+      },
+      "id": "boolq-val-73"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9949,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9981,
+          0.0019
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9972,
+          0.0028
+        ],
+        "raw": [
+          0.9936,
+          0.0064
+        ]
+      },
+      "id": "boolq-val-74"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9878,
+          0.0122
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9824,
+          0.0176
+        ],
+        "raw": [
+          0.9917,
+          0.0083
+        ]
+      },
+      "id": "boolq-val-75"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9968,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0004,
+          0.9996
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-76"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.3981,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9997
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0002,
+          0.9998
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-77"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.999,
+          0.001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9986,
+          0.0014
+        ],
+        "raw": [
+          0.9984,
+          0.0016
+        ]
+      },
+      "id": "boolq-val-78"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9782,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0116,
+          0.9884
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0081,
+          0.9919
+        ],
+        "raw": [
+          0.0077,
+          0.9923
+        ]
+      },
+      "id": "boolq-val-79"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9829,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0539,
+          0.9461
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0378,
+          0.9622
+        ],
+        "raw": [
+          0.0256,
+          0.9744
+        ]
+      },
+      "id": "boolq-val-80"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9992,
+          0.0008
+        ]
+      },
+      "id": "boolq-val-81"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9941,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.001,
+          0.999
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0007,
+          0.9993
+        ],
+        "raw": [
+          0.0045,
+          0.9955
+        ]
+      },
+      "id": "boolq-val-82"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9828,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9678,
+          0.0322
+        ],
+        "prior_used": true,
+        "probs": [
+          0.954,
+          0.046
+        ],
+        "raw": [
+          0.9368,
+          0.0632
+        ]
+      },
+      "id": "boolq-val-83"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9934,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0065,
+          0.9935
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0045,
+          0.9955
+        ],
+        "raw": [
+          0.0048,
+          0.9952
+        ]
+      },
+      "id": "boolq-val-84"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9978,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0004
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9995,
+          0.0005
+        ],
+        "raw": [
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "boolq-val-85"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9942,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.413,
+          0.587
+        ],
+        "prior_used": true,
+        "probs": [
+          0.3266,
+          0.6734
+        ],
+        "raw": [
+          0.2593,
+          0.7407
+        ]
+      },
+      "id": "boolq-val-86"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.986,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9977,
+          0.0023
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9966,
+          0.0034
+        ],
+        "raw": [
+          0.9935,
+          0.0065
+        ]
+      },
+      "id": "boolq-val-87"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8932,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9574,
+          0.0426
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9393,
+          0.0607
+        ],
+        "raw": [
+          0.9191,
+          0.0809
+        ]
+      },
+      "id": "boolq-val-88"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9869,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9973,
+          0.0027
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9961,
+          0.0039
+        ],
+        "raw": [
+          0.9951,
+          0.0049
+        ]
+      },
+      "id": "boolq-val-89"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.903,
+          0.097
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8652,
+          0.1348
+        ],
+        "raw": [
+          0.8414,
+          0.1586
+        ]
+      },
+      "id": "boolq-val-90"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9804,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1783,
+          0.8217
+        ],
+        "prior_used": true,
+        "probs": [
+          0.1301,
+          0.8699
+        ],
+        "raw": [
+          0.0888,
+          0.9112
+        ]
+      },
+      "id": "boolq-val-91"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9836,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9999,
+          0.0001
+        ],
+        "raw": [
+          0.9996,
+          0.0004
+        ]
+      },
+      "id": "boolq-val-92"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.432,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9171,
+          0.0829
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8841,
+          0.1159
+        ],
+        "raw": [
+          0.5588,
+          0.4412
+        ]
+      },
+      "id": "boolq-val-93"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8174,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9993,
+          0.0007
+        ],
+        "raw": [
+          0.9984,
+          0.0016
+        ]
+      },
+      "id": "boolq-val-94"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.995,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.3886,
+          0.6114
+        ],
+        "prior_used": true,
+        "probs": [
+          0.3047,
+          0.6953
+        ],
+        "raw": [
+          0.2574,
+          0.7426
+        ]
+      },
+      "id": "boolq-val-95"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9913,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9978,
+          0.0022
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9968,
+          0.0032
+        ],
+        "raw": [
+          0.9932,
+          0.0068
+        ]
+      },
+      "id": "boolq-val-96"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9434,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0007
+        ],
+        "prior_used": true,
+        "probs": [
+          0.999,
+          0.001
+        ],
+        "raw": [
+          0.9984,
+          0.0016
+        ]
+      },
+      "id": "boolq-val-97"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.943,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.9998
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0001,
+          0.9999
+        ],
+        "raw": [
+          0.0,
+          1.0
+        ]
+      },
+      "id": "boolq-val-98"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9931,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0551,
+          0.9449
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0387,
+          0.9613
+        ],
+        "raw": [
+          0.0321,
+          0.9679
+        ]
+      },
+      "id": "boolq-val-99"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.994,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9999,
+          0.0001
+        ],
+        "raw": [
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "boolq-val-100"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9945,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0068,
+          0.9932
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0048,
+          0.9952
+        ],
+        "raw": [
+          0.0037,
+          0.9963
+        ]
+      },
+      "id": "boolq-val-101"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9994,
+          0.0006
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9991,
+          0.0009
+        ],
+        "raw": [
+          0.991,
+          0.009
+        ]
+      },
+      "id": "boolq-val-102"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9959,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0265,
+          0.9735
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0188,
+          0.9812
+        ],
+        "raw": [
+          0.0018,
+          0.9982
+        ]
+      },
+      "id": "boolq-val-103"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9985,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9792,
+          0.0208
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9707,
+          0.0293
+        ],
+        "raw": [
+          0.8727,
+          0.1273
+        ]
+      },
+      "id": "boolq-val-104"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9943,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9907,
+          0.0093
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9869,
+          0.0131
+        ],
+        "raw": [
+          0.9765,
+          0.0235
+        ]
+      },
+      "id": "boolq-val-105"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9398,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0203,
+          0.9797
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0143,
+          0.9857
+        ],
+        "raw": [
+          0.0119,
+          0.9881
+        ]
+      },
+      "id": "boolq-val-106"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9937,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0,
+          1.0
+        ]
+      },
+      "id": "boolq-val-107"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9897,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0895,
+          0.9105
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0647,
+          0.9353
+        ],
+        "raw": [
+          0.0807,
+          0.9193
+        ]
+      },
+      "id": "boolq-val-108"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9936,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0065,
+          0.9935
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0046,
+          0.9954
+        ],
+        "raw": [
+          0.0011,
+          0.9989
+        ]
+      },
+      "id": "boolq-val-109"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.983,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          0.9996,
+          0.0004
+        ]
+      },
+      "id": "boolq-val-110"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9961,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9923,
+          0.0077
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9891,
+          0.0109
+        ],
+        "raw": [
+          0.972,
+          0.028
+        ]
+      },
+      "id": "boolq-val-111"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.4288,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9997
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0002,
+          0.9998
+        ],
+        "raw": [
+          0.0004,
+          0.9996
+        ]
+      },
+      "id": "boolq-val-112"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          1.0,
+          0.0
+        ]
+      },
+      "id": "boolq-val-113"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9185,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9954,
+          0.0046
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9935,
+          0.0065
+        ],
+        "raw": [
+          0.9823,
+          0.0177
+        ]
+      },
+      "id": "boolq-val-114"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9946,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9666,
+          0.0334
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9532,
+          0.0468
+        ],
+        "raw": [
+          0.9183,
+          0.0817
+        ]
+      },
+      "id": "boolq-val-115"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9887,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9982,
+          0.0018
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9974,
+          0.0026
+        ],
+        "raw": [
+          0.998,
+          0.002
+        ]
+      },
+      "id": "boolq-val-116"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9986,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0004
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9995,
+          0.0005
+        ],
+        "raw": [
+          0.993,
+          0.007
+        ]
+      },
+      "id": "boolq-val-117"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.616,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0004,
+          0.9996
+        ],
+        "raw": [
+          0.0004,
+          0.9996
+        ]
+      },
+      "id": "boolq-val-118"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9963,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0056,
+          0.9944
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0039,
+          0.9961
+        ],
+        "raw": [
+          0.0075,
+          0.9925
+        ]
+      },
+      "id": "boolq-val-119"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9926,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9961,
+          0.0039
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9944,
+          0.0056
+        ],
+        "raw": [
+          0.9957,
+          0.0043
+        ]
+      },
+      "id": "boolq-val-120"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9814,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9996,
+          0.0004
+        ]
+      },
+      "id": "boolq-val-121"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9981,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5532,
+          0.4468
+        ],
+        "prior_used": true,
+        "probs": [
+          0.4657,
+          0.5343
+        ],
+        "raw": [
+          0.7673,
+          0.2327
+        ]
+      },
+      "id": "boolq-val-122"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9956,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0857,
+          0.9143
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0619,
+          0.9381
+        ],
+        "raw": [
+          0.0267,
+          0.9733
+        ]
+      },
+      "id": "boolq-val-123"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9287,
+          0.0713
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9017,
+          0.0983
+        ],
+        "raw": [
+          0.8759,
+          0.1241
+        ]
+      },
+      "id": "boolq-val-124"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9974,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.6865,
+          0.3135
+        ],
+        "prior_used": true,
+        "probs": [
+          0.6065,
+          0.3935
+        ],
+        "raw": [
+          0.5244,
+          0.4756
+        ]
+      },
+      "id": "boolq-val-125"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9246,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.001,
+          0.999
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0007,
+          0.9993
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-126"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9421,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0002,
+          0.9998
+        ]
+      },
+      "id": "boolq-val-127"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9997,
+          0.0003
+        ],
+        "raw": [
+          0.9994,
+          0.0006
+        ]
+      },
+      "id": "boolq-val-128"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9991,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0585,
+          0.9415
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0419,
+          0.9581
+        ],
+        "raw": [
+          0.1638,
+          0.8362
+        ]
+      },
+      "id": "boolq-val-129"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9991,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9915,
+          0.0085
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9879,
+          0.0121
+        ],
+        "raw": [
+          0.9862,
+          0.0138
+        ]
+      },
+      "id": "boolq-val-130"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9957,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9985,
+          0.0015
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9979,
+          0.0021
+        ],
+        "raw": [
+          0.997,
+          0.003
+        ]
+      },
+      "id": "boolq-val-131"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0029,
+          0.9971
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0021,
+          0.9979
+        ],
+        "raw": [
+          0.0015,
+          0.9985
+        ]
+      },
+      "id": "boolq-val-132"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.7946,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9999
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0001,
+          0.9999
+        ],
+        "raw": [
+          0.0,
+          1.0
+        ]
+      },
+      "id": "boolq-val-133"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9939,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0009,
+          0.9991
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0006,
+          0.9994
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-134"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9913,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0
+        ],
+        "prior_used": true,
+        "probs": [
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.9996,
+          0.0004
+        ]
+      },
+      "id": "boolq-val-135"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.957,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9993,
+          0.0007
+        ],
+        "raw": [
+          0.9995,
+          0.0005
+        ]
+      },
+      "id": "boolq-val-136"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.992,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5074,
+          0.4926
+        ],
+        "prior_used": true,
+        "probs": [
+          0.4203,
+          0.5797
+        ],
+        "raw": [
+          0.2705,
+          0.7295
+        ]
+      },
+      "id": "boolq-val-137"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9982,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9995,
+          0.0005
+        ],
+        "raw": [
+          0.9996,
+          0.0004
+        ]
+      },
+      "id": "boolq-val-138"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9788,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9993,
+          0.0007
+        ],
+        "raw": [
+          0.9987,
+          0.0013
+        ]
+      },
+      "id": "boolq-val-139"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9968,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9766,
+          0.0234
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9671,
+          0.0329
+        ],
+        "raw": [
+          0.9401,
+          0.0599
+        ]
+      },
+      "id": "boolq-val-140"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9174,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0004,
+          0.9996
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-141"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8524,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9973,
+          0.0027
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9961,
+          0.0039
+        ],
+        "raw": [
+          0.9907,
+          0.0093
+        ]
+      },
+      "id": "boolq-val-142"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9918,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9928,
+          0.0072
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9897,
+          0.0103
+        ],
+        "raw": [
+          0.9916,
+          0.0084
+        ]
+      },
+      "id": "boolq-val-143"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9333,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0027,
+          0.9973
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0019,
+          0.9981
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-144"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.6458,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9814,
+          0.0186
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9737,
+          0.0263
+        ],
+        "raw": [
+          0.8732,
+          0.1268
+        ]
+      },
+      "id": "boolq-val-145"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9863,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9994,
+          0.0006
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9991,
+          0.0009
+        ],
+        "raw": [
+          0.9989,
+          0.0011
+        ]
+      },
+      "id": "boolq-val-146"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9986,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9979,
+          0.0021
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9971,
+          0.0029
+        ],
+        "raw": [
+          0.9979,
+          0.0021
+        ]
+      },
+      "id": "boolq-val-147"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9768,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1053,
+          0.8947
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0765,
+          0.9235
+        ],
+        "raw": [
+          0.0204,
+          0.9796
+        ]
+      },
+      "id": "boolq-val-148"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9283,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0007
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9991,
+          0.0009
+        ],
+        "raw": [
+          0.9993,
+          0.0007
+        ]
+      },
+      "id": "boolq-val-149"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.6731,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0006,
+          0.9994
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0005,
+          0.9995
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-150"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8587,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.7479,
+          0.2521
+        ],
+        "prior_used": true,
+        "probs": [
+          0.6919,
+          0.3081
+        ],
+        "raw": [
+          0.5529,
+          0.4471
+        ]
+      },
+      "id": "boolq-val-151"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9615,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0
+        ],
+        "prior_used": true,
+        "probs": [
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.9998,
+          0.0002
+        ]
+      },
+      "id": "boolq-val-152"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9072,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0011,
+          0.9989
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0008,
+          0.9992
+        ],
+        "raw": [
+          0.0002,
+          0.9998
+        ]
+      },
+      "id": "boolq-val-153"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9854,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9997
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-154"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9703,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0053,
+          0.9947
+        ],
+        "prior_used": true,
+        "probs": [
+          0.004,
+          0.996
+        ],
+        "raw": [
+          0.0042,
+          0.9958
+        ]
+      },
+      "id": "boolq-val-155"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9826,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0038,
+          0.9962
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0029,
+          0.9971
+        ],
+        "raw": [
+          0.0046,
+          0.9954
+        ]
+      },
+      "id": "boolq-val-156"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9997,
+          0.0003
+        ],
+        "raw": [
+          0.9983,
+          0.0017
+        ]
+      },
+      "id": "boolq-val-157"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9991,
+          0.0009
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9988,
+          0.0012
+        ],
+        "raw": [
+          0.9997,
+          0.0003
+        ]
+      },
+      "id": "boolq-val-158"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9994,
+          0.0006
+        ],
+        "raw": [
+          0.9996,
+          0.0004
+        ]
+      },
+      "id": "boolq-val-159"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9857,
+          0.0143
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9812,
+          0.0188
+        ],
+        "raw": [
+          0.9094,
+          0.0906
+        ]
+      },
+      "id": "boolq-val-160"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9994,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0
+        ],
+        "prior_used": true,
+        "probs": [
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "boolq-val-161"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9957,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0233,
+          0.9767
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0177,
+          0.9823
+        ],
+        "raw": [
+          0.0026,
+          0.9974
+        ]
+      },
+      "id": "boolq-val-162"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.997,
+          0.003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.996,
+          0.004
+        ],
+        "raw": [
+          0.9962,
+          0.0038
+        ]
+      },
+      "id": "boolq-val-163"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9652,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4324,
+          0.5676
+        ],
+        "prior_used": true,
+        "probs": [
+          0.3658,
+          0.6342
+        ],
+        "raw": [
+          0.2919,
+          0.7081
+        ]
+      },
+      "id": "boolq-val-164"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9773,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.007,
+          0.993
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0053,
+          0.9947
+        ],
+        "raw": [
+          0.0046,
+          0.9954
+        ]
+      },
+      "id": "boolq-val-165"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9856,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9874,
+          0.0126
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9834,
+          0.0166
+        ],
+        "raw": [
+          0.9906,
+          0.0094
+        ]
+      },
+      "id": "boolq-val-166"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9765,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0755,
+          0.9245
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0583,
+          0.9417
+        ],
+        "raw": [
+          0.0363,
+          0.9637
+        ]
+      },
+      "id": "boolq-val-167"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9552,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0127,
+          0.9873
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0096,
+          0.9904
+        ],
+        "raw": [
+          0.0024,
+          0.9976
+        ]
+      },
+      "id": "boolq-val-168"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0108,
+          0.9892
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0082,
+          0.9918
+        ],
+        "raw": [
+          0.0096,
+          0.9904
+        ]
+      },
+      "id": "boolq-val-169"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.1461,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9997
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0002,
+          0.9998
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-170"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.8679,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0004,
+          0.9996
+        ],
+        "raw": [
+          0.0005,
+          0.9995
+        ]
+      },
+      "id": "boolq-val-171"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8939,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9992,
+          0.0008
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9989,
+          0.0011
+        ],
+        "raw": [
+          0.9989,
+          0.0011
+        ]
+      },
+      "id": "boolq-val-172"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9996,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0022,
+          0.9978
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0017,
+          0.9983
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-173"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9722,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9769,
+          0.0231
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9697,
+          0.0303
+        ],
+        "raw": [
+          0.9429,
+          0.0571
+        ]
+      },
+      "id": "boolq-val-174"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9994,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9993,
+          0.0007
+        ],
+        "raw": [
+          0.9993,
+          0.0007
+        ]
+      },
+      "id": "boolq-val-175"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9237,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0034,
+          0.9966
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0026,
+          0.9974
+        ],
+        "raw": [
+          0.003,
+          0.997
+        ]
+      },
+      "id": "boolq-val-176"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9818,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.6683,
+          0.3317
+        ],
+        "prior_used": true,
+        "probs": [
+          0.6024,
+          0.3976
+        ],
+        "raw": [
+          0.3507,
+          0.6493
+        ]
+      },
+      "id": "boolq-val-177"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9547,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0064,
+          0.9936
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0048,
+          0.9952
+        ],
+        "raw": [
+          0.004,
+          0.996
+        ]
+      },
+      "id": "boolq-val-178"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9127,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0025,
+          0.9975
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0019,
+          0.9981
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-179"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9795,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.936,
+          0.064
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9166,
+          0.0834
+        ],
+        "raw": [
+          0.5748,
+          0.4252
+        ]
+      },
+      "id": "boolq-val-180"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.7481,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0007,
+          0.9993
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0005,
+          0.9995
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-181"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9939,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9673,
+          0.0327
+        ],
+        "prior_used": true,
+        "probs": [
+          0.957,
+          0.043
+        ],
+        "raw": [
+          0.8573,
+          0.1427
+        ]
+      },
+      "id": "boolq-val-182"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9837,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9964,
+          0.0036
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9952,
+          0.0048
+        ],
+        "raw": [
+          0.9871,
+          0.0129
+        ]
+      },
+      "id": "boolq-val-183"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9994,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0046,
+          0.9954
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0034,
+          0.9966
+        ],
+        "raw": [
+          0.0014,
+          0.9986
+        ]
+      },
+      "id": "boolq-val-184"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9908,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9993,
+          0.0007
+        ],
+        "raw": [
+          0.9964,
+          0.0036
+        ]
+      },
+      "id": "boolq-val-185"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9902,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9962,
+          0.0038
+        ]
+      },
+      "id": "boolq-val-186"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.868,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.7803,
+          0.2197
+        ],
+        "prior_used": true,
+        "probs": [
+          0.7276,
+          0.2724
+        ],
+        "raw": [
+          0.2458,
+          0.7542
+        ]
+      },
+      "id": "boolq-val-187"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9292,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9743,
+          0.0257
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9661,
+          0.0339
+        ],
+        "raw": [
+          0.9707,
+          0.0293
+        ]
+      },
+      "id": "boolq-val-188"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9725,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.752,
+          0.248
+        ],
+        "prior_used": true,
+        "probs": [
+          0.6951,
+          0.3049
+        ],
+        "raw": [
+          0.6242,
+          0.3758
+        ]
+      },
+      "id": "boolq-val-189"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9847,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9691,
+          0.0309
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9593,
+          0.0407
+        ],
+        "raw": [
+          0.8445,
+          0.1555
+        ]
+      },
+      "id": "boolq-val-190"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9852,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9876,
+          0.0124
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9835,
+          0.0165
+        ],
+        "raw": [
+          0.9898,
+          0.0102
+        ]
+      },
+      "id": "boolq-val-191"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9845,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9994,
+          0.0006
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9991,
+          0.0009
+        ],
+        "raw": [
+          0.9985,
+          0.0015
+        ]
+      },
+      "id": "boolq-val-192"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9765,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9992,
+          0.0008
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9989,
+          0.0011
+        ],
+        "raw": [
+          0.9974,
+          0.0026
+        ]
+      },
+      "id": "boolq-val-193"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9953,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.7696,
+          0.2304
+        ],
+        "prior_used": true,
+        "probs": [
+          0.7152,
+          0.2848
+        ],
+        "raw": [
+          0.9342,
+          0.0658
+        ]
+      },
+      "id": "boolq-val-194"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9999,
+          0.0001
+        ],
+        "raw": [
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "boolq-val-195"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0368,
+          0.9632
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0279,
+          0.9721
+        ],
+        "raw": [
+          0.0068,
+          0.9932
+        ]
+      },
+      "id": "boolq-val-196"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9909,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0004,
+          0.9996
+        ],
+        "raw": [
+          0.0011,
+          0.9989
+        ]
+      },
+      "id": "boolq-val-197"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9116,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0079,
+          0.9921
+        ],
+        "prior_used": true,
+        "probs": [
+          0.006,
+          0.994
+        ],
+        "raw": [
+          0.0051,
+          0.9949
+        ]
+      },
+      "id": "boolq-val-198"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9861,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9173,
+          0.0827
+        ],
+        "prior_used": true,
+        "probs": [
+          0.893,
+          0.107
+        ],
+        "raw": [
+          0.7319,
+          0.2681
+        ]
+      },
+      "id": "boolq-val-199"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9996,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0179,
+          0.9821
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0138,
+          0.9862
+        ],
+        "raw": [
+          0.0115,
+          0.9885
+        ]
+      },
+      "id": "boolq-val-200"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4971,
+          0.5029
+        ],
+        "prior_used": true,
+        "probs": [
+          0.4318,
+          0.5682
+        ],
+        "raw": [
+          0.2146,
+          0.7854
+        ]
+      },
+      "id": "boolq-val-201"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9754,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0059,
+          0.9941
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0046,
+          0.9954
+        ],
+        "raw": [
+          0.0012,
+          0.9988
+        ]
+      },
+      "id": "boolq-val-202"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9837,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.6551,
+          0.3449
+        ],
+        "prior_used": true,
+        "probs": [
+          0.5936,
+          0.4064
+        ],
+        "raw": [
+          0.599,
+          0.401
+        ]
+      },
+      "id": "boolq-val-203"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9833,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.998,
+          0.002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9974,
+          0.0026
+        ],
+        "raw": [
+          0.994,
+          0.006
+        ]
+      },
+      "id": "boolq-val-204"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9834,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0007
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9991,
+          0.0009
+        ],
+        "raw": [
+          0.9982,
+          0.0018
+        ]
+      },
+      "id": "boolq-val-205"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9996,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.8728,
+          0.1272
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8406,
+          0.1594
+        ],
+        "raw": [
+          0.7625,
+          0.2375
+        ]
+      },
+      "id": "boolq-val-206"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9779,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9951,
+          0.0049
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9936,
+          0.0064
+        ],
+        "raw": [
+          0.9869,
+          0.0131
+        ]
+      },
+      "id": "boolq-val-207"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9414,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.013,
+          0.987
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0101,
+          0.9899
+        ],
+        "raw": [
+          0.0197,
+          0.9803
+        ]
+      },
+      "id": "boolq-val-208"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9154,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0028,
+          0.9972
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0022,
+          0.9978
+        ],
+        "raw": [
+          0.0006,
+          0.9994
+        ]
+      },
+      "id": "boolq-val-209"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9992,
+          0.0008
+        ],
+        "prior_used": true,
+        "probs": [
+          0.999,
+          0.001
+        ],
+        "raw": [
+          0.9994,
+          0.0006
+        ]
+      },
+      "id": "boolq-val-210"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.7344,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0004,
+          0.9996
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0004,
+          0.9996
+        ]
+      },
+      "id": "boolq-val-211"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.3911,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0065,
+          0.9935
+        ],
+        "prior_used": true,
+        "probs": [
+          0.005,
+          0.995
+        ],
+        "raw": [
+          0.0004,
+          0.9996
+        ]
+      },
+      "id": "boolq-val-212"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9356,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9979,
+          0.0021
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9973,
+          0.0027
+        ],
+        "raw": [
+          0.9968,
+          0.0032
+        ]
+      },
+      "id": "boolq-val-213"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9833,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.164,
+          0.836
+        ],
+        "prior_used": true,
+        "probs": [
+          0.1311,
+          0.8689
+        ],
+        "raw": [
+          0.1322,
+          0.8678
+        ]
+      },
+      "id": "boolq-val-214"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9481,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9941,
+          0.0059
+        ]
+      },
+      "id": "boolq-val-215"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9111,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.006,
+          0.994
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0046,
+          0.9954
+        ],
+        "raw": [
+          0.0023,
+          0.9977
+        ]
+      },
+      "id": "boolq-val-216"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9806,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9996,
+          0.0004
+        ]
+      },
+      "id": "boolq-val-217"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9949,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "boolq-val-218"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9949,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          0.9998,
+          0.0002
+        ]
+      },
+      "id": "boolq-val-219"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9971,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.8428,
+          0.1572
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8047,
+          0.1953
+        ],
+        "raw": [
+          0.7121,
+          0.2879
+        ]
+      },
+      "id": "boolq-val-220"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9431,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0011,
+          0.9989
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0008,
+          0.9992
+        ],
+        "raw": [
+          0.0037,
+          0.9963
+        ]
+      },
+      "id": "boolq-val-221"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9892,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0414,
+          0.9586
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0321,
+          0.9679
+        ],
+        "raw": [
+          0.0046,
+          0.9954
+        ]
+      },
+      "id": "boolq-val-222"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.8051,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0063,
+          0.9937
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0049,
+          0.9951
+        ],
+        "raw": [
+          0.0103,
+          0.9897
+        ]
+      },
+      "id": "boolq-val-223"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9991,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9997,
+          0.0003
+        ],
+        "raw": [
+          0.9994,
+          0.0006
+        ]
+      },
+      "id": "boolq-val-224"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9071,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0004,
+          0.9996
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0007,
+          0.9993
+        ]
+      },
+      "id": "boolq-val-225"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9658,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0007
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9991,
+          0.0009
+        ],
+        "raw": [
+          0.9971,
+          0.0029
+        ]
+      },
+      "id": "boolq-val-226"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9152,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9881,
+          0.0119
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9843,
+          0.0157
+        ],
+        "raw": [
+          0.9268,
+          0.0732
+        ]
+      },
+      "id": "boolq-val-227"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8211,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4868,
+          0.5132
+        ],
+        "prior_used": true,
+        "probs": [
+          0.4179,
+          0.5821
+        ],
+        "raw": [
+          0.0469,
+          0.9531
+        ]
+      },
+      "id": "boolq-val-228"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9899,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9846,
+          0.0154
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9798,
+          0.0202
+        ],
+        "raw": [
+          0.9116,
+          0.0884
+        ]
+      },
+      "id": "boolq-val-229"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9972,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9558,
+          0.0442
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9424,
+          0.0576
+        ],
+        "raw": [
+          0.6686,
+          0.3314
+        ]
+      },
+      "id": "boolq-val-230"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8468,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9907,
+          0.0093
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9877,
+          0.0123
+        ],
+        "raw": [
+          0.9805,
+          0.0195
+        ]
+      },
+      "id": "boolq-val-231"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.7107,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9976,
+          0.0024
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9969,
+          0.0031
+        ],
+        "raw": [
+          0.9768,
+          0.0232
+        ]
+      },
+      "id": "boolq-val-232"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.967,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.008,
+          0.992
+        ],
+        "prior_used": true,
+        "probs": [
+          0.006,
+          0.994
+        ],
+        "raw": [
+          0.0058,
+          0.9942
+        ]
+      },
+      "id": "boolq-val-233"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.947,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.8622,
+          0.1378
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8256,
+          0.1744
+        ],
+        "raw": [
+          0.8692,
+          0.1308
+        ]
+      },
+      "id": "boolq-val-234"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9967,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          1.0
+        ]
+      },
+      "id": "boolq-val-235"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9752,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0213,
+          0.9787
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0162,
+          0.9838
+        ],
+        "raw": [
+          0.0009,
+          0.9991
+        ]
+      },
+      "id": "boolq-val-236"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9959,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.3564,
+          0.6436
+        ],
+        "prior_used": true,
+        "probs": [
+          0.2953,
+          0.7047
+        ],
+        "raw": [
+          0.2188,
+          0.7812
+        ]
+      },
+      "id": "boolq-val-237"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9614,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9984,
+          0.0016
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9979,
+          0.0021
+        ],
+        "raw": [
+          0.9887,
+          0.0113
+        ]
+      },
+      "id": "boolq-val-238"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9756,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0004,
+          0.9996
+        ],
+        "raw": [
+          0.0004,
+          0.9996
+        ]
+      },
+      "id": "boolq-val-239"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9899,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9994,
+          0.0006
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9993,
+          0.0007
+        ],
+        "raw": [
+          0.9978,
+          0.0022
+        ]
+      },
+      "id": "boolq-val-240"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0
+        ],
+        "prior_used": true,
+        "probs": [
+          1.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0
+        ]
+      },
+      "id": "boolq-val-241"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9554,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9065,
+          0.0935
+        ],
+        "prior_used": true,
+        "probs": [
+          0.88,
+          0.12
+        ],
+        "raw": [
+          0.7245,
+          0.2755
+        ]
+      },
+      "id": "boolq-val-242"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.8419,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.9995
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0003,
+          0.9997
+        ],
+        "raw": [
+          0.0003,
+          0.9997
+        ]
+      },
+      "id": "boolq-val-243"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.999,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4327,
+          0.5673
+        ],
+        "prior_used": true,
+        "probs": [
+          0.366,
+          0.634
+        ],
+        "raw": [
+          0.0874,
+          0.9126
+        ]
+      },
+      "id": "boolq-val-244"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9992,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9987,
+          0.0013
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9983,
+          0.0017
+        ],
+        "raw": [
+          0.9995,
+          0.0005
+        ]
+      },
+      "id": "boolq-val-245"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9702,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0062,
+          0.9938
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0047,
+          0.9953
+        ],
+        "raw": [
+          0.005,
+          0.995
+        ]
+      },
+      "id": "boolq-val-246"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9968,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9974,
+          0.0026
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9966,
+          0.0034
+        ],
+        "raw": [
+          0.9928,
+          0.0072
+        ]
+      },
+      "id": "boolq-val-247"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9983,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9952,
+          0.0048
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9937,
+          0.0063
+        ],
+        "raw": [
+          0.9597,
+          0.0403
+        ]
+      },
+      "id": "boolq-val-248"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9148,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9982,
+          0.0018
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9976,
+          0.0024
+        ],
+        "raw": [
+          0.9908,
+          0.0092
+        ]
+      },
+      "id": "boolq-val-249"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.8962,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9969,
+          0.0031
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9958,
+          0.0042
+        ],
+        "raw": [
+          0.9877,
+          0.0123
+        ]
+      },
+      "id": "boolq-val-250"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9981,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0007
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9991,
+          0.0009
+        ],
+        "raw": [
+          0.9989,
+          0.0011
+        ]
+      },
+      "id": "boolq-val-251"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9973,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0004
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9995,
+          0.0005
+        ],
+        "raw": [
+          0.9992,
+          0.0008
+        ]
+      },
+      "id": "boolq-val-252"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.86,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9983,
+          0.0017
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9977,
+          0.0023
+        ],
+        "raw": [
+          0.9942,
+          0.0058
+        ]
+      },
+      "id": "boolq-val-253"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9528,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0006,
+          0.9994
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0004,
+          0.9996
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-254"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9639,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9955,
+          0.0045
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9939,
+          0.0061
+        ],
+        "raw": [
+          0.9978,
+          0.0022
+        ]
+      },
+      "id": "boolq-val-255"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9356,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9935,
+          0.0065
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9913,
+          0.0087
+        ],
+        "raw": [
+          0.8269,
+          0.1731
+        ]
+      },
+      "id": "boolq-val-256"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9938,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.8585,
+          0.1415
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8181,
+          0.1819
+        ],
+        "raw": [
+          0.2925,
+          0.7075
+        ]
+      },
+      "id": "boolq-val-257"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9197,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0018,
+          0.9982
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0014,
+          0.9986
+        ],
+        "raw": [
+          0.0005,
+          0.9995
+        ]
+      },
+      "id": "boolq-val-258"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9343,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0011,
+          0.9989
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0008,
+          0.9992
+        ],
+        "raw": [
+          0.0008,
+          0.9992
+        ]
+      },
+      "id": "boolq-val-259"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9862,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0032,
+          0.9968
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0024,
+          0.9976
+        ],
+        "raw": [
+          0.0017,
+          0.9983
+        ]
+      },
+      "id": "boolq-val-260"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9858,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9929,
+          0.0071
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9904,
+          0.0096
+        ],
+        "raw": [
+          0.9825,
+          0.0175
+        ]
+      },
+      "id": "boolq-val-261"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9906,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "boolq-val-262"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9977,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0004
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9994,
+          0.0006
+        ],
+        "raw": [
+          0.9978,
+          0.0022
+        ]
+      },
+      "id": "boolq-val-263"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9658,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9475,
+          0.0525
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9304,
+          0.0696
+        ],
+        "raw": [
+          0.7604,
+          0.2396
+        ]
+      },
+      "id": "boolq-val-264"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          1.0,
+          0.0
+        ]
+      },
+      "id": "boolq-val-265"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9712,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9971,
+          0.0029
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9962,
+          0.0038
+        ],
+        "raw": [
+          0.9872,
+          0.0128
+        ]
+      },
+      "id": "boolq-val-266"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9989,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "boolq-val-267"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.8075,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0009,
+          0.9991
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0006,
+          0.9994
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-268"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9903,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0312,
+          0.9688
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0233,
+          0.9767
+        ],
+        "raw": [
+          0.0048,
+          0.9952
+        ]
+      },
+      "id": "boolq-val-269"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9945,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0004
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9994,
+          0.0006
+        ],
+        "raw": [
+          0.9998,
+          0.0002
+        ]
+      },
+      "id": "boolq-val-270"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9952,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0493,
+          0.9507
+        ],
+        "prior_used": true,
+        "probs": [
+          0.037,
+          0.963
+        ],
+        "raw": [
+          0.0113,
+          0.9887
+        ]
+      },
+      "id": "boolq-val-271"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9936,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9997
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0002,
+          0.9998
+        ],
+        "raw": [
+          0.0004,
+          0.9996
+        ]
+      },
+      "id": "boolq-val-272"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9872,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9962,
+          0.0038
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9948,
+          0.0052
+        ],
+        "raw": [
+          0.9977,
+          0.0023
+        ]
+      },
+      "id": "boolq-val-273"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9964,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0007
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9991,
+          0.0009
+        ],
+        "raw": [
+          0.9961,
+          0.0039
+        ]
+      },
+      "id": "boolq-val-274"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9742,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0039,
+          0.9961
+        ],
+        "prior_used": true,
+        "probs": [
+          0.003,
+          0.997
+        ],
+        "raw": [
+          0.0004,
+          0.9996
+        ]
+      },
+      "id": "boolq-val-275"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9281,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0072,
+          0.9928
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0054,
+          0.9946
+        ],
+        "raw": [
+          0.0035,
+          0.9965
+        ]
+      },
+      "id": "boolq-val-276"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9269,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.9998
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0001,
+          0.9999
+        ],
+        "raw": [
+          0.0,
+          1.0
+        ]
+      },
+      "id": "boolq-val-277"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9946,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.745,
+          0.255
+        ],
+        "prior_used": true,
+        "probs": [
+          0.6873,
+          0.3127
+        ],
+        "raw": [
+          0.6672,
+          0.3328
+        ]
+      },
+      "id": "boolq-val-278"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9412,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9945,
+          0.0055
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9927,
+          0.0073
+        ],
+        "raw": [
+          0.9677,
+          0.0323
+        ]
+      },
+      "id": "boolq-val-279"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.702,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9991,
+          0.0009
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9987,
+          0.0013
+        ],
+        "raw": [
+          0.997,
+          0.003
+        ]
+      },
+      "id": "boolq-val-280"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9995,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9952,
+          0.0048
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9936,
+          0.0064
+        ],
+        "raw": [
+          0.9941,
+          0.0059
+        ]
+      },
+      "id": "boolq-val-281"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.951,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0007,
+          0.9993
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0005,
+          0.9995
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-282"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9726,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0027,
+          0.9973
+        ],
+        "prior_used": true,
+        "probs": [
+          0.002,
+          0.998
+        ],
+        "raw": [
+          0.0044,
+          0.9956
+        ]
+      },
+      "id": "boolq-val-283"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9352,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1095,
+          0.8905
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0847,
+          0.9153
+        ],
+        "raw": [
+          0.2331,
+          0.7669
+        ]
+      },
+      "id": "boolq-val-284"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9734,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9742,
+          0.0258
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9659,
+          0.0341
+        ],
+        "raw": [
+          0.9085,
+          0.0915
+        ]
+      },
+      "id": "boolq-val-285"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          0.9994,
+          0.0006
+        ]
+      },
+      "id": "boolq-val-286"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9992,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9988,
+          0.0012
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9983,
+          0.0017
+        ],
+        "raw": [
+          0.9988,
+          0.0012
+        ]
+      },
+      "id": "boolq-val-287"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9966,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9966,
+          0.0034
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9955,
+          0.0045
+        ],
+        "raw": [
+          0.9915,
+          0.0085
+        ]
+      },
+      "id": "boolq-val-288"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.8295,
+          0.1705
+        ],
+        "prior_used": true,
+        "probs": [
+          0.7854,
+          0.2146
+        ],
+        "raw": [
+          0.4073,
+          0.5927
+        ]
+      },
+      "id": "boolq-val-289"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9466,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0042,
+          0.9958
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0031,
+          0.9969
+        ],
+        "raw": [
+          0.0015,
+          0.9985
+        ]
+      },
+      "id": "boolq-val-290"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.8529,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0014,
+          0.9986
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0011,
+          0.9989
+        ],
+        "raw": [
+          0.0005,
+          0.9995
+        ]
+      },
+      "id": "boolq-val-291"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9994,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9997,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9996,
+          0.0004
+        ],
+        "raw": [
+          0.9987,
+          0.0013
+        ]
+      },
+      "id": "boolq-val-292"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.8077,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9997
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0002,
+          0.9998
+        ],
+        "raw": [
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "boolq-val-293"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.979,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5425,
+          0.4575
+        ],
+        "prior_used": true,
+        "probs": [
+          0.4714,
+          0.5286
+        ],
+        "raw": [
+          0.6574,
+          0.3426
+        ]
+      },
+      "id": "boolq-val-294"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9782,
+        "calls": 2,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.6796,
+          0.3204
+        ],
+        "prior_used": true,
+        "probs": [
+          0.6147,
+          0.3853
+        ],
+        "raw": [
+          0.2588,
+          0.7412
+        ]
+      },
+      "id": "boolq-val-295"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9843,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9995,
+          0.0005
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9994,
+          0.0006
+        ],
+        "raw": [
+          0.9965,
+          0.0035
+        ]
+      },
+      "id": "boolq-val-296"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9879,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9095,
+          0.0905
+        ],
+        "prior_used": true,
+        "probs": [
+          0.8831,
+          0.1169
+        ],
+        "raw": [
+          0.8622,
+          0.1378
+        ]
+      },
+      "id": "boolq-val-297"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9508,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0027,
+          0.9973
+        ],
+        "prior_used": true,
+        "probs": [
+          0.002,
+          0.998
+        ],
+        "raw": [
+          0.0009,
+          0.9991
+        ]
+      },
+      "id": "boolq-val-298"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9913,
+        "calls": 2,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.998,
+          0.002
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9973,
+          0.0027
+        ],
+        "raw": [
+          0.9911,
+          0.0089
+        ]
+      },
+      "id": "boolq-val-299"
+    }
+  ],
+  "l0": {
+    "accuracy": 0.89,
+    "brier": 0.1726,
+    "ece": 0.0644,
+    "mean_first_option": 0.5826,
+    "n": 300
+  },
+  "labels_missing_from_top20": 0,
+  "model": "qwen4-tldr-uncensored",
+  "ms_per_call": 153.275,
+  "order_flip_l0": 0.0733,
+  "order_flip_raw": 0.08,
+  "parallel": 1,
+  "perm_only": {
+    "accuracy": 0.89,
+    "brier": 0.1686,
+    "ece": 0.0654,
+    "mean_first_option": 0.5956,
+    "n": 300
+  },
+  "prior": "Batch",
+  "raw": {
+    "accuracy": 0.8633,
+    "brier": 0.206,
+    "ece": 0.0879,
+    "mean_first_option": 0.5624,
+    "n": 300
+  },
+  "retried": 0,
+  "seconds": 92.3,
+  "strength": 0.75
+}

@@ -1,0 +1,9338 @@
+{
+  "base": "http://127.0.0.1:18041/v1",
+  "calls": 1200,
+  "data": "bench/mmlu300.jsonl",
+  "items": [
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9985,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9885,
+          0.0001,
+          0.0113
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9885,
+          0.0001,
+          0.0113
+        ],
+        "raw": [
+          0.0,
+          0.9939,
+          0.0002,
+          0.006
+        ]
+      },
+      "id": "mmlu-test-0"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.8914,
+          0.0357,
+          0.0709,
+          0.002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.8914,
+          0.0357,
+          0.0709,
+          0.002
+        ],
+        "raw": [
+          0.5386,
+          0.3257,
+          0.1321,
+          0.0035
+        ]
+      },
+      "id": "mmlu-test-1"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0337,
+          0.0027,
+          0.08,
+          0.8836
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0337,
+          0.0027,
+          0.08,
+          0.8836
+        ],
+        "raw": [
+          0.056,
+          0.008,
+          0.0552,
+          0.8808
+        ]
+      },
+      "id": "mmlu-test-2"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.0025,
+          0.0002,
+          0.9971
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.0025,
+          0.0002,
+          0.9971
+        ],
+        "raw": [
+          0.0011,
+          0.013,
+          0.0202,
+          0.9658
+        ]
+      },
+      "id": "mmlu-test-3"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9361,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1882,
+          0.7422,
+          0.0318,
+          0.0378
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1882,
+          0.7422,
+          0.0318,
+          0.0378
+        ],
+        "raw": [
+          0.0438,
+          0.9193,
+          0.0084,
+          0.0284
+        ]
+      },
+      "id": "mmlu-test-4"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.386,
+          0.2156,
+          0.268,
+          0.1304
+        ],
+        "prior_used": false,
+        "probs": [
+          0.386,
+          0.2156,
+          0.268,
+          0.1304
+        ],
+        "raw": [
+          0.1983,
+          0.2352,
+          0.1741,
+          0.3924
+        ]
+      },
+      "id": "mmlu-test-5"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9937,
+          0.0002,
+          0.0005,
+          0.0055
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9937,
+          0.0002,
+          0.0005,
+          0.0055
+        ],
+        "raw": [
+          0.2897,
+          0.0013,
+          0.0178,
+          0.6912
+        ]
+      },
+      "id": "mmlu-test-6"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.125,
+          0.0261,
+          0.8138,
+          0.0351
+        ],
+        "prior_used": false,
+        "probs": [
+          0.125,
+          0.0261,
+          0.8138,
+          0.0351
+        ],
+        "raw": [
+          0.0095,
+          0.0022,
+          0.9785,
+          0.0098
+        ]
+      },
+      "id": "mmlu-test-7"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9996,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.9999,
+          0.0,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.9999,
+          0.0,
+          0.0001
+        ],
+        "raw": [
+          0.0,
+          0.9999,
+          0.0001,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9942,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0215,
+          0.1749,
+          0.4689,
+          0.3346
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0215,
+          0.1749,
+          0.4689,
+          0.3346
+        ],
+        "raw": [
+          0.0048,
+          0.1756,
+          0.297,
+          0.5226
+        ]
+      },
+      "id": "mmlu-test-9"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9193,
+          0.0002,
+          0.0004,
+          0.0801
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9193,
+          0.0002,
+          0.0004,
+          0.0801
+        ],
+        "raw": [
+          0.6488,
+          0.0004,
+          0.0005,
+          0.3503
+        ]
+      },
+      "id": "mmlu-test-10"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.003,
+          0.001,
+          0.9952,
+          0.0008
+        ],
+        "prior_used": false,
+        "probs": [
+          0.003,
+          0.001,
+          0.9952,
+          0.0008
+        ],
+        "raw": [
+          0.0039,
+          0.047,
+          0.949,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-11"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9996,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0685,
+          0.0794,
+          0.7261,
+          0.126
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0685,
+          0.0794,
+          0.7261,
+          0.126
+        ],
+        "raw": [
+          0.0636,
+          0.1412,
+          0.6226,
+          0.1727
+        ]
+      },
+      "id": "mmlu-test-12"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.8639,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0065,
+          0.5553,
+          0.3905,
+          0.0477
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0065,
+          0.5553,
+          0.3905,
+          0.0477
+        ],
+        "raw": [
+          0.0003,
+          0.9053,
+          0.0942,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-13"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9994,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0007,
+          0.0027,
+          0.2028,
+          0.7939
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0007,
+          0.0027,
+          0.2028,
+          0.7939
+        ],
+        "raw": [
+          0.0001,
+          0.0024,
+          0.181,
+          0.8165
+        ]
+      },
+      "id": "mmlu-test-14"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0021,
+          0.0942,
+          0.8995,
+          0.0042
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0021,
+          0.0942,
+          0.8995,
+          0.0042
+        ],
+        "raw": [
+          0.0034,
+          0.0121,
+          0.946,
+          0.0385
+        ]
+      },
+      "id": "mmlu-test-15"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9958,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0012,
+          0.0103,
+          0.808,
+          0.1805
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0012,
+          0.0103,
+          0.808,
+          0.1805
+        ],
+        "raw": [
+          0.0172,
+          0.0167,
+          0.0515,
+          0.9146
+        ]
+      },
+      "id": "mmlu-test-16"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9671,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0167,
+          0.0191,
+          0.9117,
+          0.0525
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0167,
+          0.0191,
+          0.9117,
+          0.0525
+        ],
+        "raw": [
+          0.033,
+          0.228,
+          0.7004,
+          0.0385
+        ]
+      },
+      "id": "mmlu-test-17"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0006,
+          0.0,
+          0.0,
+          0.9994
+        ]
+      },
+      "id": "mmlu-test-18"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9993,
+          0.0001,
+          0.0,
+          0.0006
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9985,
+          0.0004,
+          0.0001,
+          0.0011
+        ],
+        "raw": [
+          0.9606,
+          0.001,
+          0.0313,
+          0.0071
+        ]
+      },
+      "id": "mmlu-test-19"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.7374,
+          0.0473,
+          0.1327,
+          0.0827
+        ],
+        "prior_used": true,
+        "probs": [
+          0.5277,
+          0.1861,
+          0.1797,
+          0.1065
+        ],
+        "raw": [
+          0.0324,
+          0.0244,
+          0.8919,
+          0.0513
+        ]
+      },
+      "id": "mmlu-test-20"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9822,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9192,
+          0.0179,
+          0.0177,
+          0.0452
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9192,
+          0.0179,
+          0.0177,
+          0.0452
+        ],
+        "raw": [
+          0.9974,
+          0.0007,
+          0.0016,
+          0.0003
+        ]
+      },
+      "id": "mmlu-test-21"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0002,
+          0.0,
+          0.9997
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0001,
+          0.0008,
+          0.0,
+          0.9991
+        ],
+        "raw": [
+          0.0001,
+          0.0,
+          0.0,
+          0.9999
+        ]
+      },
+      "id": "mmlu-test-22"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0001,
+          0.0055,
+          0.9943
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0001,
+          0.0055,
+          0.9943
+        ],
+        "raw": [
+          0.0044,
+          0.0005,
+          0.0283,
+          0.9669
+        ]
+      },
+      "id": "mmlu-test-23"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0,
+          0.0001,
+          0.0003
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9992,
+          0.0002,
+          0.0002,
+          0.0004
+        ],
+        "raw": [
+          0.9914,
+          0.0005,
+          0.0025,
+          0.0056
+        ]
+      },
+      "id": "mmlu-test-24"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0001,
+          0.0001,
+          0.9999,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-25"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0008,
+          0.0002,
+          0.9988,
+          0.0001
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0005,
+          0.001,
+          0.9983,
+          0.0001
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.9998,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-26"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.002,
+          0.1514,
+          0.0014,
+          0.8452
+        ],
+        "prior_used": false,
+        "probs": [
+          0.002,
+          0.1514,
+          0.0014,
+          0.8452
+        ],
+        "raw": [
+          0.0024,
+          0.1906,
+          0.0008,
+          0.8062
+        ]
+      },
+      "id": "mmlu-test-27"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0007,
+          0.0007,
+          0.0003,
+          0.9983
+        ],
+        "prior_used": true,
+        "probs": [
+          0.0005,
+          0.0033,
+          0.0004,
+          0.9958
+        ],
+        "raw": [
+          0.0,
+          0.0004,
+          0.0,
+          0.9995
+        ]
+      },
+      "id": "mmlu-test-28"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9977,
+          0.0006,
+          0.0009,
+          0.0009
+        ],
+        "prior_used": true,
+        "probs": [
+          0.9935,
+          0.0037,
+          0.0016,
+          0.0012
+        ],
+        "raw": [
+          0.8836,
+          0.0093,
+          0.1007,
+          0.0064
+        ]
+      },
+      "id": "mmlu-test-29"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-1400"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0189,
+          0.98,
+          0.001,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0189,
+          0.98,
+          0.001,
+          0.0
+        ],
+        "raw": [
+          0.6457,
+          0.3503,
+          0.0039,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-1401"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.905,
+          0.0949
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.905,
+          0.0949
+        ],
+        "raw": [
+          0.0001,
+          0.0003,
+          0.9945,
+          0.0051
+        ]
+      },
+      "id": "mmlu-test-1402"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0011,
+          0.0154,
+          0.9006,
+          0.0829
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0011,
+          0.0154,
+          0.9006,
+          0.0829
+        ],
+        "raw": [
+          0.0018,
+          0.0149,
+          0.6108,
+          0.3725
+        ]
+      },
+      "id": "mmlu-test-1403"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9962,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.058,
+          0.1521,
+          0.4406,
+          0.3493
+        ],
+        "prior_used": false,
+        "probs": [
+          0.058,
+          0.1521,
+          0.4406,
+          0.3493
+        ],
+        "raw": [
+          0.0151,
+          0.0418,
+          0.6947,
+          0.2484
+        ]
+      },
+      "id": "mmlu-test-1404"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0001,
+          0.0,
+          0.9998
+        ]
+      },
+      "id": "mmlu-test-1405"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.9996,
+          0.0003,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-1406"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.999,
+          0.001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.999,
+          0.001
+        ],
+        "raw": [
+          0.0227,
+          0.0,
+          0.9764,
+          0.0009
+        ]
+      },
+      "id": "mmlu-test-1407"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0014,
+          0.0048,
+          0.0111,
+          0.9827
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0014,
+          0.0048,
+          0.0111,
+          0.9827
+        ],
+        "raw": [
+          0.0001,
+          0.0082,
+          0.0046,
+          0.9871
+        ]
+      },
+      "id": "mmlu-test-1408"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-1409"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9989,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5287,
+          0.3761,
+          0.0935,
+          0.0017
+        ],
+        "prior_used": false,
+        "probs": [
+          0.5287,
+          0.3761,
+          0.0935,
+          0.0017
+        ],
+        "raw": [
+          0.8614,
+          0.1125,
+          0.026,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-1410"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0012,
+          0.0033,
+          0.1205,
+          0.875
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0012,
+          0.0033,
+          0.1205,
+          0.875
+        ],
+        "raw": [
+          0.0002,
+          0.0014,
+          0.2125,
+          0.7859
+        ]
+      },
+      "id": "mmlu-test-1411"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0014,
+          0.9197,
+          0.076,
+          0.0029
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0014,
+          0.9197,
+          0.076,
+          0.0029
+        ],
+        "raw": [
+          0.0,
+          0.9036,
+          0.0843,
+          0.0121
+        ]
+      },
+      "id": "mmlu-test-1412"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9995,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1512,
+          0.8066,
+          0.0404,
+          0.0017
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1512,
+          0.8066,
+          0.0404,
+          0.0017
+        ],
+        "raw": [
+          0.0253,
+          0.9663,
+          0.0083,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-1413"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0058,
+          0.1144,
+          0.8199,
+          0.0599
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0058,
+          0.1144,
+          0.8199,
+          0.0599
+        ],
+        "raw": [
+          0.0153,
+          0.2161,
+          0.7273,
+          0.0413
+        ]
+      },
+      "id": "mmlu-test-1414"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.0135,
+          0.8194,
+          0.1668
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0003,
+          0.0135,
+          0.8194,
+          0.1668
+        ],
+        "raw": [
+          0.0033,
+          0.2519,
+          0.7271,
+          0.0177
+        ]
+      },
+      "id": "mmlu-test-1415"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9995,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0456,
+          0.5798,
+          0.3376,
+          0.037
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0456,
+          0.5798,
+          0.3376,
+          0.037
+        ],
+        "raw": [
+          0.0076,
+          0.8247,
+          0.1643,
+          0.0034
+        ]
+      },
+      "id": "mmlu-test-1416"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9714,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0012,
+          0.0009,
+          0.1227,
+          0.8751
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0012,
+          0.0009,
+          0.1227,
+          0.8751
+        ],
+        "raw": [
+          0.0,
+          0.0002,
+          0.2275,
+          0.7722
+        ]
+      },
+      "id": "mmlu-test-1417"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.084,
+          0.5281,
+          0.3348,
+          0.0531
+        ],
+        "prior_used": false,
+        "probs": [
+          0.084,
+          0.5281,
+          0.3348,
+          0.0531
+        ],
+        "raw": [
+          0.0962,
+          0.7013,
+          0.2011,
+          0.0014
+        ]
+      },
+      "id": "mmlu-test-1418"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0008,
+          0.0421,
+          0.6461,
+          0.311
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0008,
+          0.0421,
+          0.6461,
+          0.311
+        ],
+        "raw": [
+          0.0,
+          0.5877,
+          0.3403,
+          0.072
+        ]
+      },
+      "id": "mmlu-test-1419"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-1420"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-1421"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0014,
+          0.9986
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0014,
+          0.9986
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0008,
+          0.9992
+        ]
+      },
+      "id": "mmlu-test-1422"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0051,
+          0.0742,
+          0.9089,
+          0.0117
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0051,
+          0.0742,
+          0.9089,
+          0.0117
+        ],
+        "raw": [
+          0.0046,
+          0.0203,
+          0.9628,
+          0.0123
+        ]
+      },
+      "id": "mmlu-test-1423"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0,
+          0.0009,
+          0.9989
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0,
+          0.0009,
+          0.9989
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "mmlu-test-1424"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0001,
+          0.999,
+          0.001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0001,
+          0.999,
+          0.001
+        ],
+        "raw": [
+          0.0001,
+          0.0,
+          0.993,
+          0.0069
+        ]
+      },
+      "id": "mmlu-test-1425"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0002,
+          0.9998
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0002,
+          0.9998
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-1426"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 1,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0008,
+          0.9992
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0008,
+          0.9992
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0019,
+          0.9981
+        ]
+      },
+      "id": "mmlu-test-1427"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0001
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.9998,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-1428"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9119,
+          0.0316,
+          0.0438,
+          0.0127
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9119,
+          0.0316,
+          0.0438,
+          0.0127
+        ],
+        "raw": [
+          0.9932,
+          0.003,
+          0.0034,
+          0.0003
+        ]
+      },
+      "id": "mmlu-test-1429"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0009,
+          0.0017,
+          0.0004,
+          0.9971
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0009,
+          0.0017,
+          0.0004,
+          0.9971
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0001,
+          0.9999
+        ]
+      },
+      "id": "mmlu-test-2800"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9998,
+          0.0001,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9998,
+          0.0001,
+          0.0
+        ],
+        "raw": [
+          0.0013,
+          0.9987,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2801"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0055,
+          0.0,
+          0.9944,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0055,
+          0.0,
+          0.9944,
+          0.0001
+        ],
+        "raw": [
+          0.0001,
+          0.0,
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-2802"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9951,
+          0.0047,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9951,
+          0.0047,
+          0.0001
+        ],
+        "raw": [
+          0.0001,
+          0.9997,
+          0.0002,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2803"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0001,
+          0.9999
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0001,
+          0.9999
+        ],
+        "raw": [
+          0.0151,
+          0.0005,
+          0.0007,
+          0.9837
+        ]
+      },
+      "id": "mmlu-test-2804"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0004,
+          0.0001,
+          0.0005,
+          0.9989
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0004,
+          0.0001,
+          0.0005,
+          0.9989
+        ],
+        "raw": [
+          0.0019,
+          0.0007,
+          0.1181,
+          0.8794
+        ]
+      },
+      "id": "mmlu-test-2805"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2806"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2807"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0006,
+          0.0,
+          0.9993
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0006,
+          0.0,
+          0.9993
+        ],
+        "raw": [
+          0.0002,
+          0.0003,
+          0.0,
+          0.9996
+        ]
+      },
+      "id": "mmlu-test-2808"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2809"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ],
+        "raw": [
+          0.0001,
+          0.0,
+          0.9998,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-2810"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0004,
+          0.0002,
+          0.0006,
+          0.9987
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0004,
+          0.0002,
+          0.0006,
+          0.9987
+        ],
+        "raw": [
+          0.0009,
+          0.0,
+          0.0002,
+          0.9989
+        ]
+      },
+      "id": "mmlu-test-2811"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0001,
+          0.0,
+          0.0002,
+          0.9997
+        ]
+      },
+      "id": "mmlu-test-2812"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2813"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.001,
+          0.0,
+          0.0,
+          0.999
+        ]
+      },
+      "id": "mmlu-test-2814"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2815"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0004,
+          0.9993,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0004,
+          0.9993,
+          0.0002
+        ],
+        "raw": [
+          0.0363,
+          0.0085,
+          0.942,
+          0.0131
+        ]
+      },
+      "id": "mmlu-test-2816"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2817"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          0.9999
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          0.9999
+        ],
+        "raw": [
+          0.0002,
+          0.0,
+          0.0,
+          0.9998
+        ]
+      },
+      "id": "mmlu-test-2818"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2819"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2820"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0001
+        ],
+        "raw": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2821"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9989,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0012,
+          0.0049,
+          0.0042,
+          0.9897
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0012,
+          0.0049,
+          0.0042,
+          0.9897
+        ],
+        "raw": [
+          0.0223,
+          0.0636,
+          0.0003,
+          0.9137
+        ]
+      },
+      "id": "mmlu-test-2822"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9995,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0002,
+          0.0,
+          0.0,
+          0.9998
+        ]
+      },
+      "id": "mmlu-test-2823"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2824"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2825"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-2826"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-2827"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0,
+          0.0,
+          0.9999
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0,
+          0.0,
+          0.9999
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          0.9999
+        ]
+      },
+      "id": "mmlu-test-2828"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-2829"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0001
+        ],
+        "raw": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4200"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 1,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4201"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4202"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-4203"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4204"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4205"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4206"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0008,
+          0.0004,
+          0.9986,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0008,
+          0.0004,
+          0.9986,
+          0.0002
+        ],
+        "raw": [
+          0.0001,
+          0.0013,
+          0.9986,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4207"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9996,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4208"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.9998,
+          0.0002,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4209"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0285,
+          0.6615,
+          0.1064,
+          0.2036
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0285,
+          0.6615,
+          0.1064,
+          0.2036
+        ],
+        "raw": [
+          0.0006,
+          0.1639,
+          0.2255,
+          0.61
+        ]
+      },
+      "id": "mmlu-test-4210"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-4211"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0001,
+          0.9999,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0001,
+          0.9999,
+          0.0
+        ],
+        "raw": [
+          0.0015,
+          0.0076,
+          0.9909,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4212"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.9995,
+          0.0,
+          0.0004
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.9995,
+          0.0,
+          0.0004
+        ],
+        "raw": [
+          0.0016,
+          0.9983,
+          0.0,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-4213"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4214"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0002,
+          0.0,
+          0.0002,
+          0.9996
+        ]
+      },
+      "id": "mmlu-test-4215"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.0001,
+          0.0,
+          0.9997
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0003,
+          0.0001,
+          0.0,
+          0.9997
+        ],
+        "raw": [
+          0.0005,
+          0.0,
+          0.0,
+          0.9994
+        ]
+      },
+      "id": "mmlu-test-4216"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4217"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.1771,
+          0.8216,
+          0.0007
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0005,
+          0.1771,
+          0.8216,
+          0.0007
+        ],
+        "raw": [
+          0.0021,
+          0.6567,
+          0.3322,
+          0.009
+        ]
+      },
+      "id": "mmlu-test-4218"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4219"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4220"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0021,
+          0.0033,
+          0.0009,
+          0.9937
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0021,
+          0.0033,
+          0.0009,
+          0.9937
+        ],
+        "raw": [
+          0.0035,
+          0.0346,
+          0.0003,
+          0.9617
+        ]
+      },
+      "id": "mmlu-test-4221"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.002,
+          0.0002,
+          0.9866,
+          0.0112
+        ],
+        "prior_used": false,
+        "probs": [
+          0.002,
+          0.0002,
+          0.9866,
+          0.0112
+        ],
+        "raw": [
+          0.0001,
+          0.0004,
+          0.9782,
+          0.0214
+        ]
+      },
+      "id": "mmlu-test-4222"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.001,
+          0.0023,
+          0.9887,
+          0.0079
+        ],
+        "prior_used": false,
+        "probs": [
+          0.001,
+          0.0023,
+          0.9887,
+          0.0079
+        ],
+        "raw": [
+          0.0022,
+          0.001,
+          0.9848,
+          0.012
+        ]
+      },
+      "id": "mmlu-test-4223"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0034,
+          0.016,
+          0.0083,
+          0.9722
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0034,
+          0.016,
+          0.0083,
+          0.9722
+        ],
+        "raw": [
+          0.0017,
+          0.0021,
+          0.0008,
+          0.9954
+        ]
+      },
+      "id": "mmlu-test-4224"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0001,
+          0.9998
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0001,
+          0.9998
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-4225"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0006,
+          0.9985,
+          0.0009,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0006,
+          0.9985,
+          0.0009,
+          0.0
+        ],
+        "raw": [
+          0.0004,
+          0.999,
+          0.0005,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-4226"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-4227"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9989,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.01,
+          0.9418,
+          0.0016,
+          0.0467
+        ],
+        "prior_used": false,
+        "probs": [
+          0.01,
+          0.9418,
+          0.0016,
+          0.0467
+        ],
+        "raw": [
+          0.0328,
+          0.961,
+          0.0036,
+          0.0026
+        ]
+      },
+      "id": "mmlu-test-4228"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0089,
+          0.9911
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0089,
+          0.9911
+        ],
+        "raw": [
+          0.0002,
+          0.0,
+          0.0329,
+          0.9669
+        ]
+      },
+      "id": "mmlu-test-4229"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9999,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9999,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0003,
+          0.9995,
+          0.0002,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5600"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0,
+          0.0004,
+          0.9994
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0,
+          0.0004,
+          0.9994
+        ],
+        "raw": [
+          0.002,
+          0.0181,
+          0.0043,
+          0.9755
+        ]
+      },
+      "id": "mmlu-test-5601"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9657,
+          0.0263,
+          0.0051,
+          0.003
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9657,
+          0.0263,
+          0.0051,
+          0.003
+        ],
+        "raw": [
+          0.115,
+          0.8733,
+          0.0116,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-5602"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0001
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.9997,
+          0.0003
+        ]
+      },
+      "id": "mmlu-test-5603"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.7633,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.3256,
+          0.1179,
+          0.067,
+          0.4896
+        ],
+        "prior_used": false,
+        "probs": [
+          0.3256,
+          0.1179,
+          0.067,
+          0.4896
+        ],
+        "raw": [
+          0.0208,
+          0.012,
+          0.3404,
+          0.6267
+        ]
+      },
+      "id": "mmlu-test-5604"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9985,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0937,
+          0.0039,
+          0.8988,
+          0.0036
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0937,
+          0.0039,
+          0.8988,
+          0.0036
+        ],
+        "raw": [
+          0.4985,
+          0.0037,
+          0.4974,
+          0.0004
+        ]
+      },
+      "id": "mmlu-test-5605"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0026,
+          0.988,
+          0.0083,
+          0.0011
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0026,
+          0.988,
+          0.0083,
+          0.0011
+        ],
+        "raw": [
+          0.0106,
+          0.9873,
+          0.0016,
+          0.0005
+        ]
+      },
+      "id": "mmlu-test-5606"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0935,
+          0.8901,
+          0.0134,
+          0.003
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0935,
+          0.8901,
+          0.0134,
+          0.003
+        ],
+        "raw": [
+          0.9949,
+          0.005,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5607"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9976,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0002,
+          0.002,
+          0.9977
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0002,
+          0.002,
+          0.9977
+        ],
+        "raw": [
+          0.0001,
+          0.0004,
+          0.0019,
+          0.9975
+        ]
+      },
+      "id": "mmlu-test-5608"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0003,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9996,
+          0.0003,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5609"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9994,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0002,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9998,
+          0.0002,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5610"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0003,
+          0.9995,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0003,
+          0.9995,
+          0.0002
+        ],
+        "raw": [
+          0.0,
+          0.0102,
+          0.9898,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5611"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 1,
+        "perm_only": [
+          0.0,
+          0.9999,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.9999,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0004,
+          0.9996,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5612"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9996,
+          0.0002,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9996,
+          0.0002,
+          0.0001
+        ],
+        "raw": [
+          0.0,
+          0.9998,
+          0.0,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-5613"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0551,
+          0.8488,
+          0.0677,
+          0.0284
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0551,
+          0.8488,
+          0.0677,
+          0.0284
+        ],
+        "raw": [
+          0.1111,
+          0.8786,
+          0.0091,
+          0.0012
+        ]
+      },
+      "id": "mmlu-test-5614"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0,
+          0.0008,
+          0.9991
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0,
+          0.0008,
+          0.9991
+        ],
+        "raw": [
+          0.0001,
+          0.0001,
+          0.0002,
+          0.9996
+        ]
+      },
+      "id": "mmlu-test-5615"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0018,
+          0.0001,
+          0.998
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0018,
+          0.0001,
+          0.998
+        ],
+        "raw": [
+          0.0002,
+          0.0041,
+          0.0001,
+          0.9957
+        ]
+      },
+      "id": "mmlu-test-5616"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.0,
+          0.0,
+          0.9996
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0003,
+          0.0,
+          0.0,
+          0.9996
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-5617"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9992,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9999,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9999,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0001,
+          0.9998,
+          0.0001,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5618"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9986,
+          0.0005,
+          0.0005,
+          0.0004
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9986,
+          0.0005,
+          0.0005,
+          0.0004
+        ],
+        "raw": [
+          0.9962,
+          0.0012,
+          0.002,
+          0.0006
+        ]
+      },
+      "id": "mmlu-test-5619"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9983,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0029,
+          0.2227,
+          0.0397,
+          0.7346
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0029,
+          0.2227,
+          0.0397,
+          0.7346
+        ],
+        "raw": [
+          0.0416,
+          0.3092,
+          0.0151,
+          0.6342
+        ]
+      },
+      "id": "mmlu-test-5620"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9972,
+          0.0026,
+          0.0002,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9972,
+          0.0026,
+          0.0002,
+          0.0
+        ],
+        "raw": [
+          0.9994,
+          0.0005,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5621"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4306,
+          0.081,
+          0.3515,
+          0.1369
+        ],
+        "prior_used": false,
+        "probs": [
+          0.4306,
+          0.081,
+          0.3515,
+          0.1369
+        ],
+        "raw": [
+          0.6924,
+          0.0323,
+          0.2082,
+          0.0671
+        ]
+      },
+      "id": "mmlu-test-5622"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9997,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9987,
+          0.0005,
+          0.0001,
+          0.0007
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9987,
+          0.0005,
+          0.0001,
+          0.0007
+        ],
+        "raw": [
+          0.9984,
+          0.0006,
+          0.0006,
+          0.0005
+        ]
+      },
+      "id": "mmlu-test-5623"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5656,
+          0.0073,
+          0.3124,
+          0.1147
+        ],
+        "prior_used": false,
+        "probs": [
+          0.5656,
+          0.0073,
+          0.3124,
+          0.1147
+        ],
+        "raw": [
+          0.6852,
+          0.005,
+          0.2501,
+          0.0598
+        ]
+      },
+      "id": "mmlu-test-5624"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.001,
+          0.0695,
+          0.9293
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.001,
+          0.0695,
+          0.9293
+        ],
+        "raw": [
+          0.001,
+          0.0048,
+          0.009,
+          0.9852
+        ]
+      },
+      "id": "mmlu-test-5625"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5626"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9995,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9998,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9998,
+          0.0002
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-5627"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0001,
+          0.0,
+          0.0,
+          0.9999
+        ]
+      },
+      "id": "mmlu-test-5628"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.2489,
+          0.148,
+          0.0403,
+          0.5628
+        ],
+        "prior_used": false,
+        "probs": [
+          0.2489,
+          0.148,
+          0.0403,
+          0.5628
+        ],
+        "raw": [
+          0.1193,
+          0.624,
+          0.1021,
+          0.1545
+        ]
+      },
+      "id": "mmlu-test-5629"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0006,
+          0.0006,
+          0.9892,
+          0.0096
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0006,
+          0.0006,
+          0.9892,
+          0.0096
+        ],
+        "raw": [
+          0.0008,
+          0.0014,
+          0.9928,
+          0.0051
+        ]
+      },
+      "id": "mmlu-test-7000"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0111,
+          0.0607,
+          0.0525,
+          0.8757
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0111,
+          0.0607,
+          0.0525,
+          0.8757
+        ],
+        "raw": [
+          0.0298,
+          0.2597,
+          0.1215,
+          0.5889
+        ]
+      },
+      "id": "mmlu-test-7001"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1854,
+          0.1928,
+          0.3457,
+          0.2762
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1854,
+          0.1928,
+          0.3457,
+          0.2762
+        ],
+        "raw": [
+          0.1745,
+          0.1187,
+          0.2906,
+          0.4162
+        ]
+      },
+      "id": "mmlu-test-7002"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-7003"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9697,
+          0.0073,
+          0.0227
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0003,
+          0.9697,
+          0.0073,
+          0.0227
+        ],
+        "raw": [
+          0.0019,
+          0.9937,
+          0.0012,
+          0.0033
+        ]
+      },
+      "id": "mmlu-test-7004"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1813,
+          0.0065,
+          0.7611,
+          0.0511
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1813,
+          0.0065,
+          0.7611,
+          0.0511
+        ],
+        "raw": [
+          0.3701,
+          0.0325,
+          0.3816,
+          0.2158
+        ]
+      },
+      "id": "mmlu-test-7005"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0036,
+          0.3075,
+          0.0642,
+          0.6247
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0036,
+          0.3075,
+          0.0642,
+          0.6247
+        ],
+        "raw": [
+          0.0001,
+          0.0196,
+          0.0132,
+          0.9671
+        ]
+      },
+      "id": "mmlu-test-7006"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.008,
+          0.0004,
+          0.0027,
+          0.9888
+        ],
+        "prior_used": false,
+        "probs": [
+          0.008,
+          0.0004,
+          0.0027,
+          0.9888
+        ],
+        "raw": [
+          0.0026,
+          0.0,
+          0.0005,
+          0.9968
+        ]
+      },
+      "id": "mmlu-test-7007"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9998,
+          0.0001,
+          0.0001,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9998,
+          0.0001,
+          0.0001,
+          0.0
+        ],
+        "raw": [
+          0.9998,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-7008"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0022,
+          0.0013,
+          0.0091,
+          0.9874
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0022,
+          0.0013,
+          0.0091,
+          0.9874
+        ],
+        "raw": [
+          0.0025,
+          0.0002,
+          0.0027,
+          0.9945
+        ]
+      },
+      "id": "mmlu-test-7009"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-7010"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-7011"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          0.9999
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          0.9999
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-7012"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.678,
+          0.3062,
+          0.008,
+          0.0079
+        ],
+        "prior_used": false,
+        "probs": [
+          0.678,
+          0.3062,
+          0.008,
+          0.0079
+        ],
+        "raw": [
+          0.7075,
+          0.2874,
+          0.0043,
+          0.0008
+        ]
+      },
+      "id": "mmlu-test-7013"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.9999,
+          0.0001,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.9999,
+          0.0001,
+          0.0
+        ],
+        "raw": [
+          0.0002,
+          0.9997,
+          0.0,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-7014"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9999,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9999,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0005,
+          0.9994,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-7015"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.0022,
+          0.0003,
+          0.9973
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.0022,
+          0.0003,
+          0.9973
+        ],
+        "raw": [
+          0.0001,
+          0.0167,
+          0.0005,
+          0.9826
+        ]
+      },
+      "id": "mmlu-test-7016"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0001,
+          0.9999
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0001,
+          0.9999
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0002,
+          0.9998
+        ]
+      },
+      "id": "mmlu-test-7017"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.0001,
+          0.9997,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.0001,
+          0.9997,
+          0.0001
+        ],
+        "raw": [
+          0.003,
+          0.0,
+          0.997,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-7018"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.77,
+          0.104,
+          0.034,
+          0.092
+        ],
+        "prior_used": false,
+        "probs": [
+          0.77,
+          0.104,
+          0.034,
+          0.092
+        ],
+        "raw": [
+          0.8407,
+          0.1513,
+          0.0029,
+          0.0051
+        ]
+      },
+      "id": "mmlu-test-7019"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9992,
+          0.0003,
+          0.0001,
+          0.0004
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9992,
+          0.0003,
+          0.0001,
+          0.0004
+        ],
+        "raw": [
+          0.9976,
+          0.0021,
+          0.0001,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-7020"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9997,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0003,
+          0.9997,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0005,
+          0.9995,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-7021"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.0079,
+          0.9917,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.0079,
+          0.9917,
+          0.0002
+        ],
+        "raw": [
+          0.0001,
+          0.0115,
+          0.9883,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-7022"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-7023"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.005,
+          0.0,
+          0.9949
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.005,
+          0.0,
+          0.9949
+        ],
+        "raw": [
+          0.0,
+          0.0233,
+          0.0001,
+          0.9766
+        ]
+      },
+      "id": "mmlu-test-7024"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.3376,
+          0.0886,
+          0.0665,
+          0.5073
+        ],
+        "prior_used": false,
+        "probs": [
+          0.3376,
+          0.0886,
+          0.0665,
+          0.5073
+        ],
+        "raw": [
+          0.5315,
+          0.0417,
+          0.0194,
+          0.4074
+        ]
+      },
+      "id": "mmlu-test-7025"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0001
+        ],
+        "raw": [
+          0.0,
+          0.0002,
+          0.9998,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-7026"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.002,
+          0.0001,
+          0.9971,
+          0.0008
+        ],
+        "prior_used": false,
+        "probs": [
+          0.002,
+          0.0001,
+          0.9971,
+          0.0008
+        ],
+        "raw": [
+          0.0016,
+          0.0,
+          0.998,
+          0.0004
+        ]
+      },
+      "id": "mmlu-test-7027"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-7028"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9984,
+          0.0013,
+          0.0001,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9984,
+          0.0013,
+          0.0001,
+          0.0002
+        ],
+        "raw": [
+          0.9987,
+          0.001,
+          0.0002,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-7029"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.9998,
+          0.0002,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.9998,
+          0.0002,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8400"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0201,
+          0.0014,
+          0.9382,
+          0.0404
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0201,
+          0.0014,
+          0.9382,
+          0.0404
+        ],
+        "raw": [
+          0.0006,
+          0.0007,
+          0.7758,
+          0.2229
+        ]
+      },
+      "id": "mmlu-test-8401"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8402"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9979,
+          0.0002,
+          0.0,
+          0.0019
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9979,
+          0.0002,
+          0.0,
+          0.0019
+        ],
+        "raw": [
+          0.9998,
+          0.0001,
+          0.0,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-8403"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0484,
+          0.5228,
+          0.0228,
+          0.406
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0484,
+          0.5228,
+          0.0228,
+          0.406
+        ],
+        "raw": [
+          0.0009,
+          0.0265,
+          0.0002,
+          0.9725
+        ]
+      },
+      "id": "mmlu-test-8404"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9957,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0891,
+          0.0751,
+          0.7314,
+          0.1045
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0891,
+          0.0751,
+          0.7314,
+          0.1045
+        ],
+        "raw": [
+          0.0885,
+          0.3449,
+          0.3061,
+          0.2605
+        ]
+      },
+      "id": "mmlu-test-8405"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4768,
+          0.3137,
+          0.0596,
+          0.15
+        ],
+        "prior_used": false,
+        "probs": [
+          0.4768,
+          0.3137,
+          0.0596,
+          0.15
+        ],
+        "raw": [
+          0.5485,
+          0.3931,
+          0.018,
+          0.0404
+        ]
+      },
+      "id": "mmlu-test-8406"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0001,
+          0.0,
+          0.9922,
+          0.0077
+        ]
+      },
+      "id": "mmlu-test-8407"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0004,
+          0.9993,
+          0.0002,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0004,
+          0.9993,
+          0.0002,
+          0.0
+        ],
+        "raw": [
+          0.0002,
+          0.9996,
+          0.0002,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8408"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0007,
+          0.0133,
+          0.9411,
+          0.045
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0007,
+          0.0133,
+          0.9411,
+          0.045
+        ],
+        "raw": [
+          0.0004,
+          0.0077,
+          0.9334,
+          0.0584
+        ]
+      },
+      "id": "mmlu-test-8409"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0001,
+          0.9998,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0001,
+          0.9998,
+          0.0001
+        ],
+        "raw": [
+          0.0001,
+          0.0003,
+          0.9993,
+          0.0004
+        ]
+      },
+      "id": "mmlu-test-8410"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0228,
+          0.0003,
+          0.0,
+          0.9769
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0228,
+          0.0003,
+          0.0,
+          0.9769
+        ],
+        "raw": [
+          0.0392,
+          0.0002,
+          0.0001,
+          0.9605
+        ]
+      },
+      "id": "mmlu-test-8411"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.6007,
+          0.0672,
+          0.2818,
+          0.0503
+        ],
+        "prior_used": false,
+        "probs": [
+          0.6007,
+          0.0672,
+          0.2818,
+          0.0503
+        ],
+        "raw": [
+          0.9414,
+          0.0295,
+          0.0245,
+          0.0047
+        ]
+      },
+      "id": "mmlu-test-8412"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0,
+          0.0002,
+          0.9997
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0,
+          0.0002,
+          0.9997
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0002,
+          0.9998
+        ]
+      },
+      "id": "mmlu-test-8413"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0003,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9996,
+          0.0003,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8414"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.9905,
+          0.0013,
+          0.0078
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0003,
+          0.9905,
+          0.0013,
+          0.0078
+        ],
+        "raw": [
+          0.0,
+          0.966,
+          0.0,
+          0.034
+        ]
+      },
+      "id": "mmlu-test-8415"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9996,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-8416"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0067,
+          0.0005,
+          0.9905,
+          0.0023
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0067,
+          0.0005,
+          0.9905,
+          0.0023
+        ],
+        "raw": [
+          0.0026,
+          0.0,
+          0.9913,
+          0.006
+        ]
+      },
+      "id": "mmlu-test-8417"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0041,
+          0.9958,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0041,
+          0.9958,
+          0.0
+        ],
+        "raw": [
+          0.0007,
+          0.0767,
+          0.9224,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-8418"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9854,
+          0.0092,
+          0.005,
+          0.0003
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9854,
+          0.0092,
+          0.005,
+          0.0003
+        ],
+        "raw": [
+          0.8993,
+          0.0459,
+          0.0544,
+          0.0004
+        ]
+      },
+      "id": "mmlu-test-8419"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0001,
+          0.0,
+          0.9999
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0001,
+          0.0,
+          0.9999
+        ],
+        "raw": [
+          0.0001,
+          0.0115,
+          0.0002,
+          0.9882
+        ]
+      },
+      "id": "mmlu-test-8420"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4816,
+          0.314,
+          0.0563,
+          0.1481
+        ],
+        "prior_used": false,
+        "probs": [
+          0.4816,
+          0.314,
+          0.0563,
+          0.1481
+        ],
+        "raw": [
+          0.2503,
+          0.1063,
+          0.0558,
+          0.5875
+        ]
+      },
+      "id": "mmlu-test-8421"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8422"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.9999,
+          0.0,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.9999,
+          0.0,
+          0.0001
+        ],
+        "raw": [
+          0.0,
+          0.9992,
+          0.0,
+          0.0007
+        ]
+      },
+      "id": "mmlu-test-8423"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8424"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9997,
+          0.0002,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9997,
+          0.0002,
+          0.0001
+        ],
+        "raw": [
+          0.0001,
+          0.9999,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8425"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.3893,
+          0.6098,
+          0.0006,
+          0.0003
+        ],
+        "prior_used": false,
+        "probs": [
+          0.3893,
+          0.6098,
+          0.0006,
+          0.0003
+        ],
+        "raw": [
+          0.5974,
+          0.3964,
+          0.004,
+          0.0021
+        ]
+      },
+      "id": "mmlu-test-8426"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0003,
+          0.0005,
+          0.9989,
+          0.0003
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0003,
+          0.0005,
+          0.9989,
+          0.0003
+        ],
+        "raw": [
+          0.0002,
+          0.0001,
+          0.9997,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8427"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0078,
+          0.0139,
+          0.9579,
+          0.0205
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0078,
+          0.0139,
+          0.9579,
+          0.0205
+        ],
+        "raw": [
+          0.0353,
+          0.0068,
+          0.8,
+          0.1579
+        ]
+      },
+      "id": "mmlu-test-8428"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.9998,
+          0.0001,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.9998,
+          0.0001,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.9991,
+          0.0008,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-8429"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.996,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0227,
+          0.0125,
+          0.0051,
+          0.9597
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0227,
+          0.0125,
+          0.0051,
+          0.9597
+        ],
+        "raw": [
+          0.001,
+          0.0004,
+          0.0002,
+          0.9984
+        ]
+      },
+      "id": "mmlu-test-9800"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.3385,
+          0.0101,
+          0.6146,
+          0.0369
+        ],
+        "prior_used": false,
+        "probs": [
+          0.3385,
+          0.0101,
+          0.6146,
+          0.0369
+        ],
+        "raw": [
+          0.0239,
+          0.0009,
+          0.7199,
+          0.2554
+        ]
+      },
+      "id": "mmlu-test-9801"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9802"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9803"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.9989,
+          0.0009,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.9989,
+          0.0009,
+          0.0001
+        ],
+        "raw": [
+          0.0,
+          0.9984,
+          0.0015,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-9804"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9805"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0335,
+          0.9653,
+          0.0009,
+          0.0003
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0335,
+          0.9653,
+          0.0009,
+          0.0003
+        ],
+        "raw": [
+          0.1602,
+          0.8392,
+          0.0006,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9806"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.005,
+          0.0017,
+          0.9844,
+          0.009
+        ],
+        "prior_used": false,
+        "probs": [
+          0.005,
+          0.0017,
+          0.9844,
+          0.009
+        ],
+        "raw": [
+          0.0141,
+          0.0006,
+          0.9844,
+          0.0009
+        ]
+      },
+      "id": "mmlu-test-9807"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.2569,
+          0.6527,
+          0.0059,
+          0.0845
+        ],
+        "prior_used": false,
+        "probs": [
+          0.2569,
+          0.6527,
+          0.0059,
+          0.0845
+        ],
+        "raw": [
+          0.987,
+          0.0082,
+          0.0029,
+          0.0019
+        ]
+      },
+      "id": "mmlu-test-9808"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9809"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1457,
+          0.3183,
+          0.3111,
+          0.2248
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1457,
+          0.3183,
+          0.3111,
+          0.2248
+        ],
+        "raw": [
+          0.2237,
+          0.0781,
+          0.2166,
+          0.4816
+        ]
+      },
+      "id": "mmlu-test-9810"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9898,
+          0.001,
+          0.0001,
+          0.0092
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9898,
+          0.001,
+          0.0001,
+          0.0092
+        ],
+        "raw": [
+          0.7774,
+          0.0124,
+          0.0002,
+          0.21
+        ]
+      },
+      "id": "mmlu-test-9811"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9514,
+          0.0484,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9514,
+          0.0484,
+          0.0002
+        ],
+        "raw": [
+          0.0002,
+          0.9929,
+          0.0067,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-9812"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.3536,
+          0.2857,
+          0.2427,
+          0.118
+        ],
+        "prior_used": false,
+        "probs": [
+          0.3536,
+          0.2857,
+          0.2427,
+          0.118
+        ],
+        "raw": [
+          0.4159,
+          0.3437,
+          0.171,
+          0.0694
+        ]
+      },
+      "id": "mmlu-test-9813"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0881,
+          0.2247,
+          0.6025,
+          0.0847
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0881,
+          0.2247,
+          0.6025,
+          0.0847
+        ],
+        "raw": [
+          0.1797,
+          0.012,
+          0.7513,
+          0.0571
+        ]
+      },
+      "id": "mmlu-test-9814"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0001,
+          0.9998,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0001,
+          0.9998,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9815"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.0006,
+          0.9915,
+          0.0073
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0005,
+          0.0006,
+          0.9915,
+          0.0073
+        ],
+        "raw": [
+          0.0034,
+          0.0013,
+          0.9927,
+          0.0026
+        ]
+      },
+      "id": "mmlu-test-9816"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9966,
+          0.0009,
+          0.0017,
+          0.0008
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9966,
+          0.0009,
+          0.0017,
+          0.0008
+        ],
+        "raw": [
+          0.9792,
+          0.0019,
+          0.0185,
+          0.0004
+        ]
+      },
+      "id": "mmlu-test-9817"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.9995,
+          0.0001,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.9995,
+          0.0001,
+          0.0002
+        ],
+        "raw": [
+          0.0007,
+          0.9977,
+          0.0001,
+          0.0015
+        ]
+      },
+      "id": "mmlu-test-9818"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0143,
+          0.9342,
+          0.0504,
+          0.0011
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0143,
+          0.9342,
+          0.0504,
+          0.0011
+        ],
+        "raw": [
+          0.033,
+          0.9546,
+          0.0123,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-9819"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9471,
+          0.0224,
+          0.0213,
+          0.0091
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9471,
+          0.0224,
+          0.0213,
+          0.0091
+        ],
+        "raw": [
+          0.9498,
+          0.0449,
+          0.0029,
+          0.0024
+        ]
+      },
+      "id": "mmlu-test-9820"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0002,
+          0.9998,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9821"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.3128,
+          0.0247,
+          0.6562,
+          0.0063
+        ],
+        "prior_used": false,
+        "probs": [
+          0.3128,
+          0.0247,
+          0.6562,
+          0.0063
+        ],
+        "raw": [
+          0.217,
+          0.0085,
+          0.7737,
+          0.0009
+        ]
+      },
+      "id": "mmlu-test-9822"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0008,
+          0.7604,
+          0.2378,
+          0.001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0008,
+          0.7604,
+          0.2378,
+          0.001
+        ],
+        "raw": [
+          0.0051,
+          0.8454,
+          0.1466,
+          0.0029
+        ]
+      },
+      "id": "mmlu-test-9823"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0006,
+          0.9888,
+          0.0092,
+          0.0014
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0006,
+          0.9888,
+          0.0092,
+          0.0014
+        ],
+        "raw": [
+          0.0007,
+          0.9985,
+          0.0005,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-9824"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-9825"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9844,
+          0.013,
+          0.0002,
+          0.0024
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9844,
+          0.013,
+          0.0002,
+          0.0024
+        ],
+        "raw": [
+          0.8257,
+          0.1729,
+          0.0003,
+          0.0011
+        ]
+      },
+      "id": "mmlu-test-9826"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9827"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9992,
+          0.0002,
+          0.0006,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9992,
+          0.0002,
+          0.0006,
+          0.0
+        ],
+        "raw": [
+          0.9979,
+          0.0001,
+          0.0019,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-9828"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5364,
+          0.3484,
+          0.0746,
+          0.0407
+        ],
+        "prior_used": false,
+        "probs": [
+          0.5364,
+          0.3484,
+          0.0746,
+          0.0407
+        ],
+        "raw": [
+          0.5725,
+          0.329,
+          0.0338,
+          0.0647
+        ]
+      },
+      "id": "mmlu-test-9829"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-11200"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0,
+          0.0,
+          0.9998
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0,
+          0.0,
+          0.9998
+        ],
+        "raw": [
+          0.0,
+          0.0001,
+          0.0,
+          0.9999
+        ]
+      },
+      "id": "mmlu-test-11201"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0129,
+          0.6936,
+          0.0236,
+          0.2699
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0129,
+          0.6936,
+          0.0236,
+          0.2699
+        ],
+        "raw": [
+          0.3017,
+          0.6147,
+          0.007,
+          0.0766
+        ]
+      },
+      "id": "mmlu-test-11202"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0004,
+          0.7053,
+          0.2937,
+          0.0006
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0004,
+          0.7053,
+          0.2937,
+          0.0006
+        ],
+        "raw": [
+          0.0,
+          0.3321,
+          0.6679,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-11203"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.1898,
+          0.7872,
+          0.023
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.1898,
+          0.7872,
+          0.023
+        ],
+        "raw": [
+          0.0,
+          0.3339,
+          0.6642,
+          0.0019
+        ]
+      },
+      "id": "mmlu-test-11204"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1908,
+          0.0165,
+          0.6376,
+          0.1552
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1908,
+          0.0165,
+          0.6376,
+          0.1552
+        ],
+        "raw": [
+          0.0005,
+          0.0227,
+          0.965,
+          0.0118
+        ]
+      },
+      "id": "mmlu-test-11205"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9974,
+          0.0003,
+          0.0021,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9974,
+          0.0003,
+          0.0021,
+          0.0002
+        ],
+        "raw": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-11206"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0348,
+          0.0002,
+          0.9582,
+          0.0068
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0348,
+          0.0002,
+          0.9582,
+          0.0068
+        ],
+        "raw": [
+          0.0385,
+          0.0002,
+          0.9597,
+          0.0015
+        ]
+      },
+      "id": "mmlu-test-11207"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1209,
+          0.1048,
+          0.238,
+          0.5363
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1209,
+          0.1048,
+          0.238,
+          0.5363
+        ],
+        "raw": [
+          0.0104,
+          0.0487,
+          0.179,
+          0.7619
+        ]
+      },
+      "id": "mmlu-test-11208"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.0,
+          0.0,
+          0.9998
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.0,
+          0.0,
+          0.9998
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          0.9999
+        ]
+      },
+      "id": "mmlu-test-11209"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0104,
+          0.0102,
+          0.0002,
+          0.9792
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0104,
+          0.0102,
+          0.0002,
+          0.9792
+        ],
+        "raw": [
+          0.0,
+          0.005,
+          0.0,
+          0.995
+        ]
+      },
+      "id": "mmlu-test-11210"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9567,
+          0.0431,
+          0.0001,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9567,
+          0.0431,
+          0.0001,
+          0.0
+        ],
+        "raw": [
+          0.9977,
+          0.0022,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-11211"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1652,
+          0.1777,
+          0.016,
+          0.6411
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1652,
+          0.1777,
+          0.016,
+          0.6411
+        ],
+        "raw": [
+          0.0001,
+          0.9927,
+          0.0,
+          0.0073
+        ]
+      },
+      "id": "mmlu-test-11212"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9994,
+          0.0006
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9994,
+          0.0006
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-11213"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9999,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-11214"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0002,
+          0.9998
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0002,
+          0.9998
+        ],
+        "raw": [
+          0.0001,
+          0.0,
+          0.0519,
+          0.948
+        ]
+      },
+      "id": "mmlu-test-11215"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0001,
+          0.9997,
+          0.0001,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0001,
+          0.9997,
+          0.0001,
+          0.0
+        ],
+        "raw": [
+          0.0006,
+          0.9993,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-11216"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9718,
+          0.0279,
+          0.0001,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9718,
+          0.0279,
+          0.0001,
+          0.0002
+        ],
+        "raw": [
+          0.9838,
+          0.0161,
+          0.0,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-11217"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9996,
+          0.0002,
+          0.0001,
+          0.0001
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9996,
+          0.0002,
+          0.0001,
+          0.0001
+        ],
+        "raw": [
+          0.9781,
+          0.0216,
+          0.0002,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-11218"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-11219"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1035,
+          0.0038,
+          0.8772,
+          0.0156
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1035,
+          0.0038,
+          0.8772,
+          0.0156
+        ],
+        "raw": [
+          0.9267,
+          0.0142,
+          0.0532,
+          0.0059
+        ]
+      },
+      "id": "mmlu-test-11220"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1207,
+          0.0097,
+          0.7947,
+          0.0749
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1207,
+          0.0097,
+          0.7947,
+          0.0749
+        ],
+        "raw": [
+          0.4122,
+          0.0288,
+          0.5554,
+          0.0036
+        ]
+      },
+      "id": "mmlu-test-11221"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0025,
+          0.0257,
+          0.261,
+          0.7107
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0025,
+          0.0257,
+          0.261,
+          0.7107
+        ],
+        "raw": [
+          0.0008,
+          0.0058,
+          0.9189,
+          0.0745
+        ]
+      },
+      "id": "mmlu-test-11222"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.002,
+          0.2216,
+          0.0003,
+          0.776
+        ],
+        "prior_used": false,
+        "probs": [
+          0.002,
+          0.2216,
+          0.0003,
+          0.776
+        ],
+        "raw": [
+          0.0024,
+          0.068,
+          0.0003,
+          0.9293
+        ]
+      },
+      "id": "mmlu-test-11223"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0011,
+          0.0,
+          0.0002,
+          0.9987
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0011,
+          0.0,
+          0.0002,
+          0.9987
+        ],
+        "raw": [
+          0.0329,
+          0.0004,
+          0.2775,
+          0.6892
+        ]
+      },
+      "id": "mmlu-test-11224"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.9997,
+          0.0003
+        ]
+      },
+      "id": "mmlu-test-11225"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9976,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.7844,
+          0.2155
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.7844,
+          0.2155
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.8872,
+          0.1128
+        ]
+      },
+      "id": "mmlu-test-11226"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-11227"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0124,
+          0.0,
+          0.0001,
+          0.9875
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0124,
+          0.0,
+          0.0001,
+          0.9875
+        ],
+        "raw": [
+          0.0596,
+          0.0008,
+          0.0287,
+          0.911
+        ]
+      },
+      "id": "mmlu-test-11228"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0001,
+          0.9992,
+          0.0007
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0001,
+          0.9992,
+          0.0007
+        ],
+        "raw": [
+          0.0002,
+          0.0,
+          0.9997,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-11229"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0007,
+          0.9992,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0007,
+          0.9992,
+          0.0
+        ],
+        "raw": [
+          0.0002,
+          0.0006,
+          0.999,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-12600"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-12601"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0001,
+          0.9989,
+          0.0011
+        ]
+      },
+      "id": "mmlu-test-12602"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9512,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.2474,
+          0.751,
+          0.0012,
+          0.0004
+        ],
+        "prior_used": false,
+        "probs": [
+          0.2474,
+          0.751,
+          0.0012,
+          0.0004
+        ],
+        "raw": [
+          0.2581,
+          0.7343,
+          0.0067,
+          0.0009
+        ]
+      },
+      "id": "mmlu-test-12603"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.0,
+          0.0,
+          0.9998
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.0,
+          0.0,
+          0.9998
+        ],
+        "raw": [
+          0.0002,
+          0.0,
+          0.0,
+          0.9998
+        ]
+      },
+      "id": "mmlu-test-12604"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-12605"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0007,
+          0.0001,
+          0.016,
+          0.9833
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0007,
+          0.0001,
+          0.016,
+          0.9833
+        ],
+        "raw": [
+          0.0001,
+          0.0001,
+          0.0017,
+          0.9981
+        ]
+      },
+      "id": "mmlu-test-12606"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.5066,
+          0.2197,
+          0.0853,
+          0.1884
+        ],
+        "prior_used": false,
+        "probs": [
+          0.5066,
+          0.2197,
+          0.0853,
+          0.1884
+        ],
+        "raw": [
+          0.431,
+          0.4433,
+          0.0391,
+          0.0866
+        ]
+      },
+      "id": "mmlu-test-12607"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.997,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0012,
+          0.4923,
+          0.0072,
+          0.4993
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0012,
+          0.4923,
+          0.0072,
+          0.4993
+        ],
+        "raw": [
+          0.0025,
+          0.8825,
+          0.0015,
+          0.1136
+        ]
+      },
+      "id": "mmlu-test-12608"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0013,
+          0.0031,
+          0.0136,
+          0.982
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0013,
+          0.0031,
+          0.0136,
+          0.982
+        ],
+        "raw": [
+          0.0039,
+          0.0009,
+          0.0513,
+          0.944
+        ]
+      },
+      "id": "mmlu-test-12609"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          0.9999
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          0.9999
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-12610"
+    },
+    {
+      "answer": 1,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0027,
+          0.9378,
+          0.0241,
+          0.0353
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0027,
+          0.9378,
+          0.0241,
+          0.0353
+        ],
+        "raw": [
+          0.0032,
+          0.45,
+          0.3743,
+          0.1725
+        ]
+      },
+      "id": "mmlu-test-12611"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9998,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0009,
+          0.0911,
+          0.908
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0009,
+          0.0911,
+          0.908
+        ],
+        "raw": [
+          0.0001,
+          0.0013,
+          0.1847,
+          0.814
+        ]
+      },
+      "id": "mmlu-test-12612"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 1.0,
+        "flip_raw": 1.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.939,
+          0.0579,
+          0.0029,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.939,
+          0.0579,
+          0.0029,
+          0.0002
+        ],
+        "raw": [
+          0.0275,
+          0.971,
+          0.0005,
+          0.0009
+        ]
+      },
+      "id": "mmlu-test-12613"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-12614"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-12615"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9991,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0407,
+          0.0051,
+          0.5555,
+          0.3987
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0407,
+          0.0051,
+          0.5555,
+          0.3987
+        ],
+        "raw": [
+          0.2139,
+          0.0072,
+          0.631,
+          0.148
+        ]
+      },
+      "id": "mmlu-test-12616"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-12617"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.9999,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-12618"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-12619"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9993,
+        "calls": 4,
+        "flip_l0": 0.6666666666666666,
+        "flip_raw": 0.6666666666666666,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.4672,
+          0.0094,
+          0.5187,
+          0.0047
+        ],
+        "prior_used": false,
+        "probs": [
+          0.4672,
+          0.0094,
+          0.5187,
+          0.0047
+        ],
+        "raw": [
+          0.1361,
+          0.0048,
+          0.8588,
+          0.0002
+        ]
+      },
+      "id": "mmlu-test-12620"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.1543,
+          0.1381,
+          0.6348,
+          0.0728
+        ],
+        "prior_used": false,
+        "probs": [
+          0.1543,
+          0.1381,
+          0.6348,
+          0.0728
+        ],
+        "raw": [
+          0.1175,
+          0.1909,
+          0.4224,
+          0.2692
+        ]
+      },
+      "id": "mmlu-test-12621"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0005,
+          0.0007,
+          0.0004,
+          0.9983
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0005,
+          0.0007,
+          0.0004,
+          0.9983
+        ],
+        "raw": [
+          0.0003,
+          0.0001,
+          0.0,
+          0.9996
+        ]
+      },
+      "id": "mmlu-test-12622"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 0.9171,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9984,
+          0.0009,
+          0.0004,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9984,
+          0.0009,
+          0.0004,
+          0.0002
+        ],
+        "raw": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-12623"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9764,
+          0.0157,
+          0.0008,
+          0.0072
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9764,
+          0.0157,
+          0.0008,
+          0.0072
+        ],
+        "raw": [
+          0.9907,
+          0.0037,
+          0.0,
+          0.0056
+        ]
+      },
+      "id": "mmlu-test-12624"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.9736,
+          0.0258,
+          0.0006,
+          0.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.9736,
+          0.0258,
+          0.0006,
+          0.0
+        ],
+        "raw": [
+          0.9951,
+          0.0048,
+          0.0001,
+          0.0
+        ]
+      },
+      "id": "mmlu-test-12625"
+    },
+    {
+      "answer": 2,
+      "decision": {
+        "answer_mass": 0.9808,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0002,
+          0.0056,
+          0.9928,
+          0.0014
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0002,
+          0.0056,
+          0.9928,
+          0.0014
+        ],
+        "raw": [
+          0.0,
+          0.0001,
+          0.9798,
+          0.0201
+        ]
+      },
+      "id": "mmlu-test-12626"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0006,
+          0.0056,
+          0.9685,
+          0.0253
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0006,
+          0.0056,
+          0.9685,
+          0.0253
+        ],
+        "raw": [
+          0.0002,
+          0.0026,
+          0.9072,
+          0.0899
+        ]
+      },
+      "id": "mmlu-test-12627"
+    },
+    {
+      "answer": 0,
+      "decision": {
+        "answer_mass": 1.0,
+        "calls": 4,
+        "flip_l0": 0.3333333333333333,
+        "flip_raw": 0.3333333333333333,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.8982,
+          0.1012,
+          0.0004,
+          0.0002
+        ],
+        "prior_used": false,
+        "probs": [
+          0.8982,
+          0.1012,
+          0.0004,
+          0.0002
+        ],
+        "raw": [
+          0.9835,
+          0.0157,
+          0.0007,
+          0.0001
+        ]
+      },
+      "id": "mmlu-test-12628"
+    },
+    {
+      "answer": 3,
+      "decision": {
+        "answer_mass": 0.9999,
+        "calls": 4,
+        "flip_l0": 0.0,
+        "flip_raw": 0.0,
+        "level": "L0",
+        "missing_labels": 0,
+        "perm_only": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "prior_used": false,
+        "probs": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "raw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "id": "mmlu-test-12629"
+    }
+  ],
+  "l0": {
+    "accuracy": 0.7933,
+    "brier": 0.3166,
+    "ece": 0.1306,
+    "mean_first_option": 0.2267,
+    "n": 300
+  },
+  "labels_missing_from_top20": 3,
+  "model": "qwen4-tldr-uncensored",
+  "ms_per_call": 140.37166666666667,
+  "order_flip_l0": 0.1667,
+  "order_flip_raw": 0.1656,
+  "parallel": 1,
+  "perm_only": {
+    "accuracy": 0.7933,
+    "brier": 0.3159,
+    "ece": 0.1313,
+    "mean_first_option": 0.2274,
+    "n": 300
+  },
+  "prior": "Batch",
+  "raw": {
+    "accuracy": 0.77,
+    "brier": 0.3487,
+    "ece": 0.1453,
+    "mean_first_option": 0.2275,
+    "n": 300
+  },
+  "retried": 0,
+  "seconds": 169.1,
+  "strength": 0.75
+}

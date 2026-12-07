@@ -1,0 +1,36 @@
+{
+  "base": "http://127.0.0.1:18041/v1",
+  "calls": 600,
+  "data": "bench/boolq300.jsonl",
+  "l0": {
+    "accuracy": 0.89,
+    "brier": 0.1726,
+    "ece": 0.0644,
+    "mean_first_option": 0.5826,
+    "n": 300
+  },
+  "labels_missing_from_top20": 0,
+  "model": "qwen4-tldr-uncensored",
+  "ms_per_call": 153.275,
+  "order_flip_l0": 0.0733,
+  "order_flip_raw": 0.08,
+  "parallel": 1,
+  "perm_only": {
+    "accuracy": 0.89,
+    "brier": 0.1686,
+    "ece": 0.0654,
+    "mean_first_option": 0.5956,
+    "n": 300
+  },
+  "prior": "Batch",
+  "raw": {
+    "accuracy": 0.8633,
+    "brier": 0.206,
+    "ece": 0.0879,
+    "mean_first_option": 0.5624,
+    "n": 300
+  },
+  "retried": 0,
+  "seconds": 92.3,
+  "strength": 0.75
+}

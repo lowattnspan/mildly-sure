@@ -11,6 +11,7 @@ use crate::readout::{answer_labels, build_prompt, labels_for_perm, DEFAULT_SYSTE
 use anyhow::{bail, Result};
 use serde_json::{json, Value};
 use std::collections::HashMap;
+use std::sync::{Arc, Mutex, MutexGuard};
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Level {
@@ -75,6 +76,55 @@ impl Decision {
     }
 }
 
+/// The running priors: question key -> (sum of position-space distributions [P][K], count). Behind a lock and cheap
+/// to clone, so several deciders (a server's slots, each with its own connection) can keep one table between them.
+#[derive(Clone, Default)]
+pub struct Priors(Arc<Mutex<Table>>);
+
+type Table = HashMap<String, (Vec<Vec<f64>>, usize)>;
+
+impl Priors {
+    fn lock(&self) -> MutexGuard<'_, Table> {
+        // a thread that panicked while holding the lock left sums that are still sums: carry on with them
+        self.0.lock().unwrap_or_else(|e| e.into_inner())
+    }
+
+    pub fn len(&self) -> usize {
+        self.lock().len()
+    }
+
+    pub fn is_empty(&self) -> bool {
+        self.len() == 0
+    }
+
+    /// Every question seen at least `min_n` times, to keep across restarts.
+    pub fn to_json(&self, min_n: usize) -> Value {
+        json!(self.lock().iter().filter(|(_, e)| e.1 >= min_n).map(|(k, (sum, n))| (k.clone(), json!({"sum": sum, "n": n})))
+            .collect::<serde_json::Map<_, _>>())
+    }
+
+    /// Loads what `to_json` wrote, up to `max` questions in the table. Returns how many were taken.
+    pub fn load_json(&self, v: &Value, max: usize) -> usize {
+        let (mut table, mut taken) = (self.lock(), 0);
+        if let Some(m) = v.as_object() {
+            for (k, e) in m {
+                let sum: Option<Vec<Vec<f64>>> = serde_json::from_value(e["sum"].clone()).ok();
+                if let (Some(sum), Some(n)) = (sum, e["n"].as_u64()) {
+                    // a prior is sums of probabilities: a rectangle of finite numbers from 0 to n. Anything else
+                    // (a file cut short, edited by hand, written by another program) is left out, not trusted.
+                    let cols = sum.first().map_or(0, Vec::len);
+                    let sane = n > 0 && cols >= 2 && sum.iter().all(|row| row.len() == cols && row.iter().all(|x| x.is_finite() && *x >= 0.0 && *x <= n as f64 + 1e-6));
+                    if sane && table.len() < max.max(1) {
+                        table.insert(k.clone(), (sum, n as usize));
+                        taken += 1;
+                    }
+                }
+            }
+        }
+        taken
+    }
+}
+
 pub struct Decider<B: Backend> {
     pub backend: B,
     pub level: Level,
@@ -92,8 +142,8 @@ pub struct Decider<B: Backend> {
     /// The most questions to keep a running prior for. A daemon that builds its question text from its input would
     /// otherwise grow this table for ever; past the limit the question seen least is dropped.
     pub max_questions: usize,
-    /// question key -> (sum of position-space distributions [P][K], count)
-    running: HashMap<String, (Vec<Vec<f64>>, usize)>,
+    /// The running priors. Give two deciders the same table (`b.priors = a.priors.clone()`) and they share it.
+    pub priors: Priors,
     cf_cache: HashMap<String, Vec<Vec<f64>>>,
 }
 
@@ -111,7 +161,7 @@ impl<B: Backend> Decider<B> {
             missing: Missing::Floor,
             cf_probes: vec!["N/A".into(), String::new(), "[MASK]".into()],
             max_questions: 4096,
-            running: HashMap::new(),
+            priors: Priors::default(),
             cf_cache: HashMap::new(),
         }
     }
@@ -209,26 +259,30 @@ impl<B: Backend> Decider<B> {
         if level == Level::L0 {
             let (p, k) = (perms.len(), q.k());
             let key = q.key();
-            if !self.running.contains_key(&key) && self.running.len() >= self.max_questions.max(1) {
-                // full: drop the question seen least (a scan, but only when a new question arrives at the limit)
-                if let Some(least) = self.running.iter().min_by_key(|(_, e)| e.1).map(|(k, _)| k.clone()) {
-                    self.running.remove(&least);
-                }
-            }
-            let entry = self.running.entry(key).or_insert_with(|| (vec![vec![0.0; k]; p], 0));
-            if entry.0.len() != p || entry.0.iter().any(|row| row.len() != k) {
-                *entry = (vec![vec![0.0; k]; p], 0); // the shape changed (or a loaded prior was wrong): start again
-            }
-            for (lps, _) in &reads {
-                for (s, lp) in lps.iter().enumerate() {
-                    for (acc, x) in entry.0[s].iter_mut().zip(softmax(lp)) {
-                        *acc += x;
+            let batch = {
+                // the table is locked only for this fold; the model calls above and below run outside it
+                let mut running = self.priors.lock();
+                if !running.contains_key(&key) && running.len() >= self.max_questions.max(1) {
+                    // full: drop the question seen least (a scan, but only when a new question arrives at the limit)
+                    if let Some(least) = running.iter().min_by_key(|(_, e)| e.1).map(|(k, _)| k.clone()) {
+                        running.remove(&least);
                     }
                 }
-                entry.1 += 1;
-            }
-            let batch = (entry.1 >= self.min_prior_n)
-                .then(|| entry.0.iter().map(|row| mean_prior(&[row.iter().map(|x| x / entry.1 as f64).collect()])).collect::<Vec<_>>());
+                let entry = running.entry(key).or_insert_with(|| (vec![vec![0.0; k]; p], 0));
+                if entry.0.len() != p || entry.0.iter().any(|row| row.len() != k) {
+                    *entry = (vec![vec![0.0; k]; p], 0); // the shape changed (or a loaded prior was wrong): start again
+                }
+                for (lps, _) in &reads {
+                    for (s, lp) in lps.iter().enumerate() {
+                        for (acc, x) in entry.0[s].iter_mut().zip(softmax(lp)) {
+                            *acc += x;
+                        }
+                    }
+                    entry.1 += 1;
+                }
+                (entry.1 >= self.min_prior_n)
+                    .then(|| entry.0.iter().map(|row| mean_prior(&[row.iter().map(|x| x / entry.1 as f64).collect()])).collect::<Vec<_>>())
+            };
             prior_used = match self.prior {
                 Prior::Batch => batch,
                 Prior::ContentFree => Some(self.cf_prior(q, &perms, &labels)?),
@@ -257,28 +311,15 @@ impl<B: Backend> Decider<B> {
 
     /// The running priors, to keep across restarts (a daemon would otherwise start every question uncorrected).
     pub fn priors_json(&self) -> Value {
-        json!(self.running.iter().map(|(k, (sum, n))| (k.clone(), json!({"sum": sum, "n": n}))).collect::<serde_json::Map<_, _>>())
+        self.priors.to_json(1)
     }
 
     pub fn load_priors_json(&mut self, v: &Value) {
-        if let Some(m) = v.as_object() {
-            for (k, e) in m {
-                let sum: Option<Vec<Vec<f64>>> = serde_json::from_value(e["sum"].clone()).ok();
-                if let (Some(sum), Some(n)) = (sum, e["n"].as_u64()) {
-                    // a prior is sums of probabilities: a rectangle of finite numbers from 0 to n. Anything else
-                    // (a file cut short, edited by hand, written by another program) is left out, not trusted.
-                    let cols = sum.first().map_or(0, Vec::len);
-                    let sane = n > 0 && cols >= 2 && sum.iter().all(|row| row.len() == cols && row.iter().all(|x| x.is_finite() && *x >= 0.0 && *x <= n as f64 + 1e-6));
-                    if sane && self.running.len() < self.max_questions.max(1) {
-                        self.running.insert(k.clone(), (sum, n as usize));
-                    }
-                }
-            }
-        }
+        self.priors.load_json(v, self.max_questions);
     }
 
     pub fn seen(&self, q: &Question) -> usize {
-        self.running.get(&q.key()).map_or(0, |e| e.1)
+        self.priors.lock().get(&q.key()).map_or(0, |e| e.1)
     }
 }
 
@@ -348,6 +389,22 @@ mod tests {
         e.load_priors_json(&saved);
         assert_eq!(e.seen(&q), 8);
         assert!(e.decide("s8", &q).unwrap().prior.is_some());
+    }
+
+    #[test]
+    fn two_deciders_can_keep_one_table_of_priors() {
+        let mut a = Decider::new(Leaning { content: |_| 1.0, first_bias: 0.0, calls: 0 });
+        let mut b = Decider::new(Leaning { content: |_| 1.0, first_bias: 0.0, calls: 0 });
+        b.priors = a.priors.clone();
+        let q = Question::noul("Is it?");
+        for i in 0..7 {
+            let d = if i % 2 == 0 { &mut a } else { &mut b };
+            assert!(d.decide(&format!("s{i}"), &q).unwrap().prior.is_none());
+        }
+        assert_eq!((a.seen(&q), b.seen(&q)), (7, 7));
+        assert!(b.decide("s7", &q).unwrap().prior.is_some(), "the eighth input, whichever decider it came through");
+        assert_eq!(a.priors.to_json(9).as_object().unwrap().len(), 0, "seen 8 times, not 9");
+        assert_eq!(a.priors.to_json(8).as_object().unwrap().len(), 1);
     }
 
     #[test]

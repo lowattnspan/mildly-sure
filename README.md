@@ -24,8 +24,11 @@ This is a Rust port of the training-free readout in [AnyJev](https://github.com/
 open-source library from Nokia Applied Research (Apache-2.0). It uses the same prompts, word for word, the same two
 corrections and the same defaults. The difference is where the numbers come from: AnyJev loads the model itself
 (transformers, vLLM, llama-cpp-python), and this crate talks to a server you already run, such as llama.cpp's
-`llama-server`, vLLM or LM Studio, through the OpenAI-style chat endpoint. It's one small binary with three
+`llama-server`, vLLM or LM Studio, through the OpenAI-style chat endpoint. It's one small binary with a handful of
 dependencies and no Python. Not affiliated with Nokia, or with TypeSafe AI, whose Jev model defined the interface.
+
+It can also stand in front of llama.cpp's `llama-server` as a server of its own that speaks Jev's wire format
+(`POST /v1/systemone`), which is what the Jev Decision Index's kit talks to. See "As a System One server" below.
 
 ## Why it exists
 
@@ -144,6 +147,28 @@ bench/run.sh NAME http://127.0.0.1:8080/v1 MODEL
 python3 bench/table.py
 ```
 
+### Against AnyJev itself, on the same server
+
+Is this really AnyJev's readout? I ran Nokia's own Python package (`anyjev` 0.3.0, `Decider(level="L0")`,
+unchanged) and this crate on the same 300 BoolQ and 300 MMLU questions, against the same llama-server and the same
+file of my Qwen4 model, and compared every answer.
+
+| 300 questions | Same answer | Largest gap in probability | Accuracy, raw / every order / L0 | ECE, raw / every order / L0 |
+|---|---|---|---|---|
+| BoolQ, yes/no | 300 of 300 | 0.00006 | 86.3% / 89.0% / 89.0%, the same in both | 0.088 / 0.065 / 0.064 |
+| MMLU, four options | 300 of 300 | 0.0001 at L0 (0.0004 raw) | 77.0% / 79.3% / 79.3%, the same in both | 0.145 / 0.131 / 0.131 |
+
+The two pick the same answer every time and agree to the fourth decimal. The little that's left comes from one
+difference in how they read the labels: AnyJev looks a label up by its exact token id over the whole vocabulary, and
+this crate matches the label's text among the server's top 20 tokens. On the same server answers that difference is
+at most 0.00001 on BoolQ and 0.0004 on MMLU; the biggest case was an MMLU label that sat at rank 221, below the top
+20, and got the floor. Three of the 1,800 reads had a label outside the top 20, all of them MMLU. The rest of the
+gap is this crate's result file rounding to four decimals. AnyJev took 260 seconds for the 600 BoolQ calls and this
+crate 92, against the same server.
+
+`bench/anyjev_side_by_side.py` runs AnyJev's unchanged `Decider` over a llama-server and writes the comparison; the
+files are in `bench/results/qwen4-tldr-uncensored-vs-anyjev-*`.
+
 ### On an uncensored model
 
 All three models above are uncensored ones, and that's the kind I run it on. This is the same
@@ -198,6 +223,49 @@ if x.p_yes() >= 0.5 { /* skip it */ }
 probability sat on the labels at all, and how often the order changed the raw answer, so you can see what each
 correction did on your own data.
 
+## As a System One server
+
+```
+mildly-sure-jev serve --llama http://127.0.0.1:8080 [--listen 127.0.0.1:8090] [--name NAME] [--slots 1] [--priors FILE]
+           [--rotations 2] [--big-rotations 2] [--top 512] [--window TOKENS] [--level raw|l0] [--prior batch|none]
+           [--stops on|off] [--ubatch 512]
+```
+
+`serve` answers `POST /v1/systemone` (a state and a set of typed `noul` and `choice` questions in, a probability for
+every option out) in front of llama.cpp's `llama-server`, given as its root without `/v1`. `GET /health`,
+`GET /v1/models` and `GET /stats` (what it has done so far) answer at once even while every slot is busy. It
+talks to llama-server's own endpoints rather than the OpenAI ones: `/apply-template` with thinking switched off,
+`/tokenize`, and `/completion` for one token with the top 512 next tokens, so a label is almost never outside the
+list, and a prompt can be continued by a token, which more than 26 options need.
+
+How it answers follows AnyJev's own Decision Index engine choice for choice: two cyclic rotations of the options
+(a yes/no asked both ways), averaged in log space, with the running prior once a question has been seen eight
+times; a yes/no shown with its criteria ("Yes means: ... No means: ..."); options shown by their description. Above
+26 options (up to 260) each option gets a letter and a digit, A0 to Z9, read as p(letter) times p(digit given the
+letter), from two rotations half the list apart. Nothing is cut to fit: a prompt longer than the window, or a
+choice with more than 260 options, is refused with HTTP 422 and the reason, in the words the kit counts as
+"unsupported". `--slots N` answers N requests at once, each on its own llama-server slot (its `-np`). `--priors`
+keeps the running priors in a file across restarts.
+
+**Stops.** Some models, Qwen4 among them, keep memory that llama.cpp can't roll back to any token, so the server can
+reuse its cache only from a checkpoint, and it leaves those 4 and 4 + 512 tokens before the end of each prompt,
+not where the next prompt parts from this one. Asked naively, every question after the first in a request read the
+whole state again: in one test a question that changed only its last 20 tokens recomputed 516 of its 1,016. So
+before reading a prompt, `serve` first has the server read just the part the coming prompts share, plus four tokens,
+which leaves a checkpoint exactly there. The answers don't change (a test checks it); the work about halves. It
+finds out at start whether the served model needs this, by sending two prompts that part half way.
+
+To run the Decision Index's public suite through it with the kit (github.com/apolinario/decision-index), using its
+stock `http` engine:
+
+```
+llama-server -m Qwen4-35B-A3B-TLDR-Uncensored-Q4_K_M.gguf -a qwen4-tldr-uncensored --port 18041 \
+    -c 147456 -np 3 --no-kv-unified --cache-ram 0 -ub 512 -ngl 999 -fa on --jinja
+mildly-sure-jev serve --llama http://127.0.0.1:18041 --listen 127.0.0.1:18090 --slots 3 --priors priors.json
+python -m decision_index run --engine http --option base_url=http://127.0.0.1:18090 \
+    --option model=qwen4-tldr-uncensored --rows ROWS.jsonl --out runs/NAME --compact
+```
+
 ## Speed, memory and what goes wrong
 
 The time is the model's. On 400 calls the program itself peaked at about 5 MB of memory, and the release binary is
@@ -210,9 +278,11 @@ I tried two ways to make it faster and neither one worked on my machine, so here
   each request just ran at half speed. The option is still there for a server with room to spare, and I haven't
   measured one.
 - **The state as a message of its own.** My server only picks its prompt cache back up at a message boundary, so
-  it re-reads the whole state for every ordering. Putting the state in its own message cut the second ordering
-  from 222 tokens read to 26. But the full 300 BoolQ questions took 243 seconds that way against 200, and
-  calibration got a little worse (ECE 0.048 to 0.058 with every order). So I took it back out.
+  it re-reads the whole state for every ordering. (`serve` now gets around this without changing the prompt; see
+  "Stops" above. `ask` and `bench`, which go through the OpenAI route, still re-read it.) Putting the state in its
+  own message cut the second ordering from 222 tokens read to 26. But the full 300 BoolQ questions took 243 seconds
+  that way against 200, and calibration got a little worse (ECE 0.048 to 0.058 with every order). So I took it back
+  out.
 
 Another job was interrupting that server while I timed it, so read those seconds as rough. On a shared server the
 same question can also come back up to 0.03 different from one run to the next.
@@ -234,16 +304,19 @@ What it does when things go wrong, each with a test:
 AnyJev also has an adaptive mode that stops reading shifts early, the L1 and L2 levels (calibration from labelled
 examples, and a small head trained on hidden states), its self-distilled Tacit models, and backends that load
 weights directly. None of those are here. Labels are matched by their text after trimming spaces ("Yes" and " Yes"
-count as one answer), where AnyJev reads exact token ids.
+count as one answer), where AnyJev reads exact token ids; `ask` and `bench` look among the server's top 20 tokens and
+`serve` among the top 512.
 
 ## Tests
 
-`cargo test` runs 27 tests with no model and nothing beyond a loopback port, including the cases in AnyJev's own
-`tests/test_calibrate.py` (the prior removes an additive bias exactly, the geometric mean removes an additive
-position bias exactly and ignores the original listing order, the README's worked example gives 0.41). The rest
-are the ways it can go wrong: a server that says 503 and then answers, one that never does, one that sends no
+`cargo test` runs 42 tests and one doc test with no model and nothing beyond a loopback port, including the cases
+in AnyJev's own `tests/test_calibrate.py` (the prior removes an additive bias exactly, the geometric mean removes an
+additive position bias exactly and ignores the original listing order, the README's worked example gives 0.41). The
+rest are the ways it can go wrong: a server that says 503 and then answers, one that never does, one that sends no
 log-probabilities, one that swapped models, a saved prior file that was cut short or edited, and a backend that
-answers fewer labels than it was asked for.
+answers fewer labels than it was asked for. `serve` is tested against a stand-in llama-server that keeps each slot's
+tokens and checkpoints the way a checkpoint-only model does: the kit's warm-up request, more than 26 options read as
+a letter and a digit, the refusals, and that stops change the work and never the answers.
 
 ## License
 

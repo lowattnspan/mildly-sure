@@ -4,6 +4,12 @@
 //!                [--level raw|l0] [--prior batch|cf|none]
 //!   mildly-sure-jev bench --base URL --model M --data FILE.jsonl --out FILE.json [--chunk 25] [--limit N]
 //!   both take [--parallel N] (requests in flight at once; match the server's slots) and [--retries N] (default 2)
+//!   mildly-sure-jev serve --llama URL [--listen 127.0.0.1:8090] [--name NAME] [--slots 1] [--rotations 2] [--big-rotations 2]
+//!                [--top 512] [--window TOKENS] [--level raw|l0] [--prior batch|none] [--priors FILE]
+//!                [--stops on|off] [--ubatch 512]
+//!   serve answers POST /v1/systemone (the Decision Index kit's `http` engine) in front of llama.cpp's llama-server;
+//!   URL is that server's root, without /v1. GET /stats says what it has done. --stops on (the default) has a model
+//!   whose cache can only be reused from a checkpoint compute each shared beginning once; --ubatch is that server's -ub.
 //!
 //! A bench row: {"id": "...", "kind": "noul"|"choice", "state": "...", "question": "...", "options": [...], "answer": 0}
 //! (for noul, answer 0 means yes). Exit 0 on success, 2 on bad arguments, 1 on a failure.
@@ -18,8 +24,9 @@ fn main() {
     let r = match args.first().map(String::as_str) {
         Some("ask") => ask(&args[1..]),
         Some("bench") => bench(&args[1..]),
+        Some("serve") => serve(&args[1..]),
         _ => {
-            eprintln!("usage: mildly-sure-jev ask ... | mildly-sure-jev bench ...   (see the top of src/bin/mildly-sure-jev.rs or README.md)");
+            eprintln!("usage: mildly-sure-jev ask ... | mildly-sure-jev bench ... | mildly-sure-jev serve ...   (see the top of src/bin/mildly-sure-jev.rs or README.md)");
             std::process::exit(2);
         }
     };
@@ -87,6 +94,51 @@ fn ask(a: &[String]) -> Result<()> {
     }
     println!("{}", serde_json::to_string_pretty(&out)?);
     Ok(())
+}
+
+fn serve(a: &[String]) -> Result<()> {
+    let o = Opts(a.to_vec());
+    let mut s = mildly_sure_jev::serve::Options::new(&o.need("--llama")?);
+    if let Some(x) = o.one("--listen") {
+        s.listen = x;
+    }
+    s.name = o.one("--name");
+    let num = |k: &str, lo: usize, hi: usize| -> Result<Option<usize>> {
+        o.one(k).map(|x| x.parse().ok().filter(|n| (lo..=hi).contains(n)).with_context(|| format!("{k} must be {lo} to {hi}"))).transpose()
+    };
+    if let Some(n) = num("--slots", 1, 64)? {
+        s.slots = n;
+    }
+    if let Some(n) = num("--rotations", 0, 26)? {
+        s.rotations = n;
+    }
+    if let Some(n) = num("--big-rotations", 1, 260)? {
+        s.big_rotations = n;
+    }
+    if let Some(n) = num("--top", 20, 1_000_000)? {
+        s.top = n as u32;
+    }
+    s.window = num("--window", 1, usize::MAX)?;
+    s.level = match o.one("--level").as_deref() {
+        None | Some("l0") | Some("L0") => Level::L0,
+        Some("raw") => Level::Raw,
+        Some(x) => bail!("--level must be raw or l0, not {x}"),
+    };
+    s.prior = match o.one("--prior").as_deref() {
+        None | Some("batch") => Prior::Batch,
+        Some("none") => Prior::None,
+        Some(x) => bail!("--prior must be batch or none, not {x}"),
+    };
+    s.priors_file = o.one("--priors").map(std::path::PathBuf::from);
+    s.stops = match o.one("--stops").as_deref() {
+        None | Some("on") => true,
+        Some("off") => false,
+        Some(x) => bail!("--stops must be on or off, not {x}"),
+    };
+    if let Some(n) = num("--ubatch", 1, 1 << 20)? {
+        s.ubatch = n;
+    }
+    mildly_sure_jev::serve::serve(s)
 }
 
 #[derive(Default)]
