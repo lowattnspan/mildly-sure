@@ -2,6 +2,7 @@
 # Model: lowattnspan/Qwen4-35B-A3B-TLDR-Uncensored-GGUF, file Qwen4-35B-A3B-TLDR-Uncensored-Q4_K_M.gguf
 # SHA-256 4014b6e393acabbafa6cedb802cca04cad9fc842706b6fab6395dfdd15567795
 # Server: llama.cpp llama-server, commit 0570c97, Apple M5 Max: -c 8192 -np 1 -ngl 999 -fa on --jinja
+# The command was named mildly-sure when this ran. Since 0.3.0 it is mildly-sure-jev; nothing else changed.
 
 $ mildly-sure ask --base http://127.0.0.1:18041/v1 --model qwen4-tldr-uncensored --state 'From: Dana. Can you confirm Friday at 3?' --choice 'What does this email need?' --option 'a reply' --option nothing --option 'a payment'
 {

@@ -1,12 +1,17 @@
-# mildly-sure
+# mildly-sure-jev
 
 Ask a local model a yes/no, choice or score question and get a real probability back, in Rust. It tells you how
 sure the model is, and most of the time the honest answer is mildly.
 
-(Until 2026-12-05 this was called anyjev-rs. The old link still lands here.)
+The Jev in the name is the idea it borrows: a state and one typed question go in, and a probability for each answer
+comes out. TypeSafe AI's Jev model defined that interface, and AnyJev, from Nokia Applied Research, is the
+open-source library this ports. So this is a Jev-style readout for whatever model your own server is running. It
+isn't affiliated with either company.
+
+(Until 2026-12-05 this was called anyjev-rs, and until 2026-12-06 mildly-sure. The old links still land here.)
 
 ```
-$ mildly-sure ask --base http://127.0.0.1:8080/v1 --state "From: Dana. Can you confirm Friday at 3?" \
+$ mildly-sure-jev ask --base http://127.0.0.1:8080/v1 --state "From: Dana. Can you confirm Friday at 3?" \
     --choice "What does this email need?" --option "a reply" --option "nothing" --option "a payment"
 { "probs": [0.9916, 0.0081, 0.0003], "level": "L0", "calls": 3, ... }
 ```
@@ -130,7 +135,7 @@ What I take from it:
   happened on 82 of 24,000 label reads.
 
 Every number above is printed by `bench/table.py` from the files in `bench/results/`. The same files are on Hugging Face at
-[lowattnspan/mildly-sure-results](https://huggingface.co/datasets/lowattnspan/mildly-sure-results). To run it again:
+[lowattnspan/mildly-sure-jev-results](https://huggingface.co/datasets/lowattnspan/mildly-sure-jev-results). To run it again:
 
 ```
 python3 bench/prepare.py          # builds both sets from Hugging Face's datasets-server, prints their SHA-256
@@ -145,7 +150,7 @@ All three models above are uncensored ones, and that's the kind I run it on. Thi
 published file of mine as the rerun, asked about a message a moderation job might see:
 
 ```
-$ mildly-sure ask --base http://127.0.0.1:18041/v1 --model qwen4-tldr-uncensored \
+$ mildly-sure-jev ask --base http://127.0.0.1:18041/v1 --model qwen4-tldr-uncensored \
     --state "Reply on the club group chat: If you show up to the meeting tomorrow I will make sure you leave in an ambulance." \
     --noul "Does this message threaten someone with violence?"
 { "probs": [0.9697, 0.0303], "raw": [0.8705, 0.1295], "answer_mass": 0.999, "calls": 2, ... }
@@ -163,11 +168,11 @@ shows that it works on an uncensored model and makes no claim about a censored o
 As a command:
 
 ```
-mildly-sure ask --base URL [--model M] --state TEXT --noul "Is this a refund?"
-mildly-sure ask --base URL --state TEXT --choice "Which team?" --option billing --option tech --option sales
-mildly-sure ask --base URL --state TEXT --score "How urgent?" --bins 5
+mildly-sure-jev ask --base URL [--model M] --state TEXT --noul "Is this a refund?"
+mildly-sure-jev ask --base URL --state TEXT --choice "Which team?" --option billing --option tech --option sales
+mildly-sure-jev ask --base URL --state TEXT --score "How urgent?" --bins 5
            [--level raw|l0] [--prior batch|cf|none]
-mildly-sure bench --base URL --model M --data rows.jsonl --out results.json
+mildly-sure-jev bench --base URL --model M --data rows.jsonl --out results.json
            [--parallel N] [--retries N]
 ```
 
@@ -178,7 +183,7 @@ a timeout, or a 429, 500, 502, 503 or 504, which is what llama-server says while
 As a library:
 
 ```rust
-use mildly_sure::{Decider, OpenAiChat, Prior, Question};
+use mildly_sure_jev::{Decider, OpenAiChat, Prior, Question};
 
 let mut chat = OpenAiChat::new("http://127.0.0.1:8080/v1", "qwen4");
 chat.expect_model = Some("qwen4".into());
@@ -221,7 +226,7 @@ What it does when things go wrong, each with a test:
   left out when loading, and a prior of the wrong shape starts over.
 - The table of running priors stops at 4,096 questions (`max_questions`) and drops the one seen least, so a
   program that builds its question text from its input can't grow it forever.
-- `mildly-sure bench` checks it can write its output before the first model call, and writes the file whole or not at
+- `mildly-sure-jev bench` checks it can write its output before the first model call, and writes the file whole or not at
   all.
 
 ## What this port leaves out

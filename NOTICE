@@ -1,4 +1,4 @@
-mildly-sure (until 2026-12-05: anyjev-rs)
+mildly-sure-jev (until 2026-12-06: mildly-sure; until 2026-12-05: anyjev-rs)
 Copyright 2026 Carl Kho (lowattnspan)
 
 This product is a Rust port of the training-free readout of AnyJev

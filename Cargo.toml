@@ -1,22 +1,22 @@
 [package]
-name = "mildly-sure"
-version = "0.2.0"
+name = "mildly-sure-jev"
+version = "0.3.0"
 edition = "2021"
 license = "Apache-2.0"
 description = "Typed yes/no, choice and score decisions with real probabilities from any local LLM server. A Rust port of AnyJev's training-free readout (Nokia Applied Research). Not affiliated with TypeSafe AI or Nokia."
-repository = "https://github.com/lowattnspan/mildly-sure"
+repository = "https://github.com/lowattnspan/mildly-sure-jev"
 readme = "README.md"
 keywords = ["llm", "calibration", "decision", "llama-cpp", "jev"]
 categories = ["science", "command-line-utilities"]
 publish = false
 
 [lib]
-name = "mildly_sure"
+name = "mildly_sure_jev"
 path = "src/lib.rs"
 
 [[bin]]
-name = "mildly-sure"
-path = "src/bin/mildly-sure.rs"
+name = "mildly-sure-jev"
+path = "src/bin/mildly-sure-jev.rs"
 
 [dependencies]
 anyhow = "1"
